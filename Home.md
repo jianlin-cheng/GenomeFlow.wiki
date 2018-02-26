@@ -1,5 +1,5 @@
 # Welcome to the GenomeFlow wiki!
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/gflow_pipeline_50p.jpg)
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/gflow_pipeline.jpg)
 
 ## What is GenomeFlow?
 
