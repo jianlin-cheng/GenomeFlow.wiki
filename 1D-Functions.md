@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="http://sysbio.rnet.missouri.edu/bdm_download/github/Gflow_splash.jpg">
+</p>
 
 # Dependencies
 * The UNIX environment is required in this protocol.
