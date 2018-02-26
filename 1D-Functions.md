@@ -3,7 +3,6 @@
 * It is strongly recommended to work under a UNIX-based operating system, such as Ubuntu, Centos/Red Hat, Solaris, or 
 Mac OS X. 
 * If you are using a Windows operating system, install Cygwin first. Cygwin is a free software that provides a UNIX-like environment on Windows. The Cygwin install package can be found at http://www.cygwin.com/. Once Cygwin is installed, Place your work in the Cygwin directory
- ## External Tools
 * Install Bowtie2 (http://bowtie-bio.sourceforge.net/index.shtml) or Install BWA (http://bio-bwa.sourceforge.net/ )
 * Install Samtools (http://samtools.sourceforge.net/)
 * Pick the specific tool for your OS, and follow the installation instructions for each one of them.
