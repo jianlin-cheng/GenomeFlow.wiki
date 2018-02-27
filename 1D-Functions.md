@@ -2,7 +2,7 @@
   <img src="http://sysbio.rnet.missouri.edu/bdm_download/github/Gflow_splash.jpg">
 </p>
 
-# Dependencies
+# 1D-Functions Dependencies
 * The UNIX environment is required in this protocol.
 * It is strongly recommended to work under a UNIX-based operating system, such as Ubuntu, Centos/Red Hat, Solaris, or 
 Mac OS X. 
@@ -14,4 +14,4 @@ Mac OS X.
 
 * Bowtie2 and Cygwin/MinGW: To use Bowtie2 in Cygwin/MinGW, the absolute path to the input file generated from GenomeFlow might produce a Warning: Could not open read file for some users. Use a relative path to the input file to locate the file by editing the generated GenomeFlow script.
 
-
+# Create an index for a reference genome
