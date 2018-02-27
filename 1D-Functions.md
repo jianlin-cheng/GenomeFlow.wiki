@@ -85,6 +85,7 @@ A BAM binary format (. bam) obtained by converting a SAM file from samtools into
 **F. Test data Output**
 
 The generated bowtie2 and bwa alignment BAM file can be downloaded from the link below for each test data:
+
 1. MiSeq GM12878 in-situ files:
 * Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bowtie2_align_Miseq/
 * Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bwa_align_Miseq/
@@ -121,6 +122,7 @@ The BAM file generated from the mapping step above. For example, by default bwa 
 
 The generated bowtie2 alignment BAM file can be downloaded from the link below for each test data:
 1. MiSeq GM12878 in-situ files:
+
 * Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bowtie2_align_Miseq/
 * Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bwa_align_Miseq/
 
@@ -140,6 +142,7 @@ A BAM binary format (. bam) named bowtie2_mapped.filtered.bam for bowtie2 and bw
 **F. Test Data Output**
 
 The generated filtered bowtie2 and bwa alignment BAM file can be downloaded from the link below for the MiSeq GM12878 in-situ test data
+
 1. MiSeq GM12878 in-situ files:
 * Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bowtie2_Miseq_mapped.filtered.bam
 * Bwa:http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bwa_Miseq_mapped.filtered.bam
@@ -173,6 +176,7 @@ A filtered BAM alignment file. e.g bwa_mapped.filtered.bam
 **C. Test Data**
 
 The generated filtered bowtie2 and bwa alignment BAM file for the MiSeq GM12878 in-situ test data can be downloaded from the link below: 
+
 1.MiSeq GM12878 in-situ files:
 * Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bowtie2_Miseq_mapped.filtered.bam
 * Bwa:http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bwa_Miseq_mapped.filtered.bam
@@ -191,6 +195,7 @@ A medium input file format with 11 columns that can be used to create a .hic fil
 
 **F. Test Data Output**
 The generated input medium file format file for the input test datasets can be downloaded from the link below:
+
 1. MiSeq GM12878 in-situ files:
 * Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/GenomeFlow_Miseq_formatted.bowtie2.input
 * Bwa:http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/GenomeFlow_Miseq_formatted.bwa.input
@@ -241,6 +246,7 @@ An input Medium file format with 11 columns that can be used to create a .hic fi
 **F. Test Data Output**
 
 The generated input medium file format file for the input  test datasets can be downloaded from the link below:
+
 1. MiSeq GM12878 in-situ files:
 * Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/GenomeFlow_Miseq_formatted.bowtie2.input
 * Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/GenomeFlow_Miseq_formatted.bwa.input
