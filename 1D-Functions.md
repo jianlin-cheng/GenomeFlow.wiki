@@ -74,7 +74,7 @@ Test datasets can be found here:
 
 **D. Output**
 
-It generates a shell script with name Mapper_script_bowtie2.sh for bowtie2 tool an Mapper_script_bwa.sh for bwa tool.
+It generates a shell script with name `Mapper_script_bowtie2.sh for bowtie2` tool and `Mapper_script_bwa.sh` for bwa tool.
 
 **E. Output of script**
 
@@ -167,40 +167,95 @@ The generated filtered bowtie2 and bwa alignment BAM file can be downloaded from
 **A. Purpose**
 To generate a medium file format , a text file describing mapped Hi-C reads that can be used as input to create a .hic file. A hic format file is a binary file containing contact matrices at different resolutions and normalized by different methods. 
 
-1.5.2	Input
+**B. Input**
 A filtered BAM alignment file. e.g bwa_mapped.filtered.bam
-Example:
+
+**C. Test Data**
+
 The generated filtered bowtie2 and bwa alignment BAM file for the MiSeq GM12878 in-situ test data can be downloaded from the link below: 
-•	MiSeq GM12878 in-situ files:
-o	Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bowtie2_Miseq_mapped.filtered.bam
-o	Bwa:
-http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bwa_Miseq_mapped.filtered.bam
+1.MiSeq GM12878 in-situ files:
+* Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bowtie2_Miseq_mapped.filtered.bam
+* Bwa:http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bwa_Miseq_mapped.filtered.bam
 
-•	GM06990 Cell line:
-o	Bowtie2:
-http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bowtie2_mapped.filtered.bam
-o	Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bwa_mapped.filtered.bam
+2. GM06990 Cell line:
+* Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bowtie2_mapped.filtered.bam
+* Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bwa_mapped.filtered.bam
 
-1.5.3	Output
-It generates a shell script with name Format_script_samtools.sh
-1.5.4	Output of the script:
+**D. Output**
+
+It generates a shell script with name `Format_script_samtools.sh`
+
+**E. Output of the script**
+
 A medium input file format with 11 columns that can be used to create a .hic file This file format is explained in details here: HiC Input Medium File Format
-Example:
+
+**F. Test Data Output**
 The generated input medium file format file for the input test datasets can be downloaded from the link below:
-•	MiSeq GM12878 in-situ files:
-o	Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/GenomeFlow_Miseq_formatted.bowtie2.input
+1. MiSeq GM12878 in-situ files:
+* Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/GenomeFlow_Miseq_formatted.bowtie2.input
+* Bwa:http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/GenomeFlow_Miseq_formatted.bwa.input
 
-o	Bwa:
+2. GM06990 Cell line:
+* Bowtie2:http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GenomeFlow_formatted.bowtie2.input
+* Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GenomeFlow_formatted.bwa.input
 
-http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/GenomeFlow_Miseq_formatted.bwa.input
+**G. Running**
 
-•	GM06990 Cell line:
-o	Bowtie2:
-http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GenomeFlow_formatted.bowtie2.input
-o	Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GenomeFlow_formatted.bwa.input
+* Access the function from the menu toolbar: 1D-Functions/Convert a BAM file to a HiC input file format
+* Generate a script called `Format_script_samtools.sh `
+* Open a Unix Terminal
+* Execute `Format_script_samtools.sh` in a Unix Terminal
 
-1.5.5	Running
-•	Access the function from the menu toolbar: 1D-Functions/Convert a BAM file to a HiC input file format
-•	Generate a script called Format_script_samtools.sh 
-•	Open a Unix Terminal
-•	Execute Format_script_samtools.sh in a Unix Terminal
+**H. Convert to HiC Input File Format GUI**
+
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/Format.png)
+
+
+***
+
+# HiC-Express
+
+**A. Purpose**
+
+To generate a medium file format , a text file describing mapped Hi-C reads that can be used as input to create a .hic file from a raw fastq files derived from a Hi-C experiment.. A hic format file is a binary file containing contact matrices at different resolutions and normalized by different methods. 
+
+**B. Input**
+
+A FASTQ read files usually with extension, .fq or .fastq. Read more about FASTQ files here: https://en.wikipedia.org/wiki/FASTQ_format
+
+
+**C. Test Data**
+
+Test datasets can be found here:
+1. MiSeq GM12878 in-situ files: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/MiSeq_GM12878_Data/
+2. A karyotypically normal human lymphoblastoid cell line (GM06990) from Aiden et al: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GM06990_Data/
+
+**D. Output**
+
+It generates a shell script with name `HiC-Express.sh`
+
+**E. Output of the script:**
+
+An input Medium file format with 11 columns that can be used to create a .hic file This file format is explained in details here: HiC Input Medium File Format
+
+**F. Test Data Output**
+
+The generated input medium file format file for the input  test datasets can be downloaded from the link below:
+1. MiSeq GM12878 in-situ files:
+* Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/GenomeFlow_Miseq_formatted.bowtie2.input
+* Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/GenomeFlow_Miseq_formatted.bwa.input
+
+2. GM06990 Cell line:
+* Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GenomeFlow_formatted.bowtie2.input
+* Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GenomeFlow_formatted.bwa.input
+
+**G. Running**
+
+* Access the function from the menu toolbar: 1D-Functions/HiC-Express
+* Generate a script called `HiC-Express.sh `
+* Open a Unix Terminal
+* Execute `HiC-Express.sh` in a Unix Terminal.
+
+**H. HiC-Express GUI**
+
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/HicExpress.png)
