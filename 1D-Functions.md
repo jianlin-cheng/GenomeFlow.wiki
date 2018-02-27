@@ -12,29 +12,82 @@ Mac OS X.
 * Pick the specific tool for your OS, and follow the installation instructions for each one of them.
 * We tested on the following versions for each one of the tools: bowtie2-2.3.4-*, bwa-0.7.17, and samtools-1.6
 
-* Bowtie2 and Cygwin/MinGW: To use Bowtie2 in Cygwin/MinGW, the absolute path to the input file generated from GenomeFlow might produce a Warning: Could not open read file for some users. Use a relative path to the input file to locate the file by editing the generated GenomeFlow script.
+* **Bowtie2 and Cygwin/MinGW**: To use Bowtie2 in Cygwin/MinGW, the absolute path to the input file generated from GenomeFlow might produce a Warning: Could not open read file for some users. Use a relative path to the input file to locate the file by editing the generated GenomeFlow script.
 
 # Create an index for a reference genome
 **Purpose**
+
 To build index for the reference genome data. Indexing the reference genome makes querying fast, and can also compress the size of the genome data.
 
 **Input**
+
 The reference input FASTA file (usually having extension fa, mfa,.fna or similar). Read more about FASTA files here: https://en.wikipedia.org/wiki/FASTA.
-_Example:_
-	The human hg19 genome data (.fa) can be downloaded from here: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/hg19_genome/hg19_genome_FASTA/
+``
+Example: The human hg19 genome data (.fa) can be downloaded from here: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/hg19_genome/hg19_genome_FASTA/
+``
 
 **Output**
+
  It generates a shell script with the name Indexer_script.sh.  
 
 **Output of script**
-A list of index files. This varies depending on the tool selected for indexing. BWA output 5 files (NAME.amb, NAME. ann, NAME. bwt, NAME .pac, and NAME.sa), where NAME is a prefix string, and Bowtie outputs 6 files (NAME.1.bt2, NAME.2.bt2, NAME.3.bt2, NAME.4.bt2, NAME.rev.1.bt2, and NAME.rev.2.bt2) where NAME is <bt2_base>.
 
-_Example:_
-Generated index for the hg19 human genome by bowtie2 and bwa tools can be downloaded from here: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/hg19_genome/
+A list of index files. This varies depending on the tool selected for indexing. BWA output 5 files (NAME.amb, NAME. ann, NAME. bwt, NAME .pac, and NAME.sa), where NAME is a prefix string, and Bowtie outputs 6 files (NAME.1.bt2, NAME.2.bt2, NAME.3.bt2, NAME.4.bt2, NAME.rev.1.bt2, and NAME.rev.2.bt2) where NAME is <bt2_base>. 
+``Example
+ Generated index for the hg19 human genome by bowtie2 and bwa tools can be downloaded from here: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/hg19_genome/
+``
 
 **Running**
+
 * Access the function from the menu toolbar: 1D-Functions/Build index for reference genome
 * Generate a script called Indexer_script.sh
 * Open a Unix Terminal
 * Execute Indexer_script.sh in a Unix Terminal
 
+**GUI to create an index for a reference genome**
+
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/Index.png)
+
+# Mapping the raw single or pair read FASTQ files
+
+**Purpose**
+
+To perform alignment of the index and a set of sequencing read files 
+
+**Input**
+
+A FASTQ read files usually with extension .fq or .fastq. Read more about FASTA files here: https://en.wikipedia.org/wiki/FASTQ_format.
+
+**Example Input file**
+
+Test datasets can be found here:
+1. MiSeq GM12878 in-situ files: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/MiSeq_GM12878_Data/
+2. A karyotypically normal human lymphoblastoid cell line (GM06990) from Aiden et al: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GM06990_Data/
+
+
+**Output**
+
+It generates a shell script with name Mapper_script_bowtie2.sh for bowtie2 tool an Mapper_script_bwa.sh for bwa tool.
+
+**Output of script**
+
+The output will be found in a folder bowtie2_align for bowtie2 and bwa_align for bwa. By default, the output BAM file is named bwa_mapped.bam for bwa and named bowtie2_mapped.bam for bowtie2.
+
+A BAM binary format (. bam) obtained by converting a SAM file from samtools into a BAM file. Check http://samtools.sourceforge.net  for the SAM format specification and the tools for post-processing the alignment.
+
+**Example Output**
+The generated bowtie2 and bwa alignment BAM file can be downloaded from the link below for each test data:
+1. MiSeq GM12878 in-situ files:
+* Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bowtie2_align_Miseq/
+* Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bwa_align_Miseq/
+
+2. GM06990 Cell line:
+* Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bowtie2_align/
+* Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bwa_align/
+
+**Running**
+
+* Access the function from the menu toolbar: 1D-Functions/Map the raw FASTQ files
+* Generate a script called Mapper_script_bowtie2.sh or Mapper_script_bwa.sh 
+* Open a Unix Terminal
+* Execute Mapper_script_bowtie2.sh in a Unix Terminal
