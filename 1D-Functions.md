@@ -14,72 +14,75 @@ Mac OS X.
 
 * **Bowtie2 and Cygwin/MinGW**: To use Bowtie2 in Cygwin/MinGW, the absolute path to the input file generated from GenomeFlow might produce a Warning: Could not open read file for some users. Use a relative path to the input file to locate the file by editing the generated GenomeFlow script.
 
+***
+
 # Create an index for a reference genome
-**Purpose**
+**A. Purpose**
 
 To build index for the reference genome data. Indexing the reference genome makes querying fast, and can also compress the size of the genome data.
 
-**Input**
+**B. Input**
 
 The reference input FASTA file (usually having extension fa, mfa,.fna or similar). Read more about FASTA files here: https://en.wikipedia.org/wiki/FASTA.
 
-**Test Data**
+**C. Test Data**
 
 The human hg19 genome data (.fa) can be downloaded from here: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/hg19_genome/hg19_genome_FASTA/
 ``
 
-**Output**
+**D. Output**
 
  It generates a shell script with the name `Indexer_script.sh`.  
 
-**Output of script**
+**E. Output of script**
 
 A list of index files. This varies depending on the tool selected for indexing. BWA output 5 files (NAME.amb, NAME. ann, NAME. bwt, NAME .pac, and NAME.sa), where NAME is a prefix string, and Bowtie outputs 6 files (NAME.1.bt2, NAME.2.bt2, NAME.3.bt2, NAME.4.bt2, NAME.rev.1.bt2, and NAME.rev.2.bt2) where NAME is <bt2_base>. 
 
-**Test Data Output**
+**F. Test Data Output**
 
 Generated index for the hg19 human genome by bowtie2 and bwa tools can be downloaded from here: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/hg19_genome/
 
 
-**Running**
+**G. Running**
 
 * Access the function from the menu toolbar: 1D-Functions/Build index for reference genome
 * Generate a script called `Indexer_script.sh`
 * Open a Unix Terminal
 * Execute `Indexer_script.sh` in a Unix Terminal
 
-**Creating an index for a reference genome GUI**
+**H. Creating an index for a reference genome GUI**
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Index.png)
 
+***
 # Mapping the raw single or pair read FASTQ files
 
-**Purpose**
+**A. Purpose**
 
 To perform alignment of the index and a set of sequencing read files 
 
-**Input**
+**B. Input**
 
 A FASTQ read files usually with extension .fq or .fastq. Read more about FASTA files here: https://en.wikipedia.org/wiki/FASTQ_format.
 
-**Test Data**
+**C. Test Data**
 
 Test datasets can be found here:
 1. MiSeq GM12878 in-situ files: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/MiSeq_GM12878_Data/
 2. A karyotypically normal human lymphoblastoid cell line (GM06990) from Aiden et al: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GM06990_Data/
 
 
-**Output**
+**D. Output**
 
 It generates a shell script with name Mapper_script_bowtie2.sh for bowtie2 tool an Mapper_script_bwa.sh for bwa tool.
 
-**Output of script**
+**E. Output of script**
 
 The output will be found in a folder bowtie2_align for bowtie2 and bwa_align for bwa. By default, the output BAM file is named bwa_mapped.bam for bwa and named bowtie2_mapped.bam for bowtie2.
 
 A BAM binary format (. bam) obtained by converting a SAM file from samtools into a BAM file. Check http://samtools.sourceforge.net  for the SAM format specification and the tools for post-processing the alignment.
 
-**Test data Output**
+**F. Test data Output**
 
 The generated bowtie2 and bwa alignment BAM file can be downloaded from the link below for each test data:
 1. MiSeq GM12878 in-situ files:
@@ -90,29 +93,31 @@ The generated bowtie2 and bwa alignment BAM file can be downloaded from the link
 * Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bowtie2_align/
 * Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bwa_align/
 
-**Running**
+**G. Running**
 
 * Access the function from the menu toolbar: 1D-Functions/Map the raw FASTQ files
-* Generate a script called Mapper_script_bowtie2.sh or Mapper_script_bwa.sh 
+* Generate a script called `Mapper_script_bowtie2.sh` or `Mapper_script_bwa.sh `
 * Open a Unix Terminal
-* Execute Mapper_script_bowtie2.sh in a Unix Terminal
+* Execute `Mapper_script_bowtie2.sh` or `Mapper_script_bwa.sh` in a Unix Terminal
 
-**Mapping the raw FASTQ files GUI**
+**H. Mapping the raw FASTQ files GUI**
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Mapper.png)
 
 
+***
+
 # Filter a BAM alignment file
 
-**Purpose**
+**A. Purpose**
 
 To perform filtering of a BAM file to remove low quality map reads, and unmapped reads among others.
 
-**Input**
+**B. Input**
 
 The BAM file generated from the mapping step above. For example, by default bwa BAM files is named bwa_mapped.bam and bowtie2 BAM files is named bowtie2_mapped.bam
 
-**Test Data**
+**C. Test Data**
 
 The generated bowtie2 alignment BAM file can be downloaded from the link below for each test data:
 1. MiSeq GM12878 in-situ files:
@@ -124,15 +129,15 @@ The generated bowtie2 alignment BAM file can be downloaded from the link below f
 * Bwa:http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bwa_align/
 
 
-**Output**
+**D. Output**
 
 It generates a shell script with name `Filter_script_samtools.sh`
 
-**Output of the script**
+**E. Output of the script**
 
 A BAM binary format (. bam) named bowtie2_mapped.filtered.bam for bowtie2 and bwa_mapped.filtered.bam for bwa
 
-**Test Data**
+**F. Test Data Output**
 
 The generated filtered bowtie2 and bwa alignment BAM file can be downloaded from the link below for the MiSeq GM12878 in-situ test data
 1. MiSeq GM12878 in-situ files:
@@ -143,13 +148,59 @@ The generated filtered bowtie2 and bwa alignment BAM file can be downloaded from
 * Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bowtie2_mapped.filtered.bam
 * Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bwa_mapped.filtered.bam
 
-**Running**
+**G. Running**
 
 * Access the function from the menu toolbar: 1D-Functions/Filter a BAM alignment file
 * Generate a script called `Filter_script_samtools.sh `
 * Open a Unix Terminal
 * Run `Filter_script_samtools.sh` in a Unix Terminal
 
-**Filter a BAM alignment file GUI**
+**H. Filter a BAM alignment file GUI**
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Filter.png)
+
+
+***
+
+# Convert a BAM file to a HiC input file format
+
+**A. Purpose**
+To generate a medium file format , a text file describing mapped Hi-C reads that can be used as input to create a .hic file. A hic format file is a binary file containing contact matrices at different resolutions and normalized by different methods. 
+
+1.5.2	Input
+A filtered BAM alignment file. e.g bwa_mapped.filtered.bam
+Example:
+The generated filtered bowtie2 and bwa alignment BAM file for the MiSeq GM12878 in-situ test data can be downloaded from the link below: 
+•	MiSeq GM12878 in-situ files:
+o	Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bowtie2_Miseq_mapped.filtered.bam
+o	Bwa:
+http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bwa_Miseq_mapped.filtered.bam
+
+•	GM06990 Cell line:
+o	Bowtie2:
+http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bowtie2_mapped.filtered.bam
+o	Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bwa_mapped.filtered.bam
+
+1.5.3	Output
+It generates a shell script with name Format_script_samtools.sh
+1.5.4	Output of the script:
+A medium input file format with 11 columns that can be used to create a .hic file This file format is explained in details here: HiC Input Medium File Format
+Example:
+The generated input medium file format file for the input test datasets can be downloaded from the link below:
+•	MiSeq GM12878 in-situ files:
+o	Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/GenomeFlow_Miseq_formatted.bowtie2.input
+
+o	Bwa:
+
+http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/GenomeFlow_Miseq_formatted.bwa.input
+
+•	GM06990 Cell line:
+o	Bowtie2:
+http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GenomeFlow_formatted.bowtie2.input
+o	Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GenomeFlow_formatted.bwa.input
+
+1.5.5	Running
+•	Access the function from the menu toolbar: 1D-Functions/Convert a BAM file to a HiC input file format
+•	Generate a script called Format_script_samtools.sh 
+•	Open a Unix Terminal
+•	Execute Format_script_samtools.sh in a Unix Terminal
