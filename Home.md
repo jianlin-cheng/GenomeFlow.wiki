@@ -3,7 +3,7 @@
 
 ## What is GenomeFlow?
 
-A comprehensive graphical tool (GenomeFlow) to facilitate the entire process of  3D genome organization, modeling and analyses. GenomeFlow is easy to use and meant for users ranging from beginners to experts in the Bioinformatics field. With GenomeFlow, you can,
+A **comprehensive graphical tool** to facilitate the entire process of  3D genome organization, modeling and analyses. GenomeFlow is easy to use and meant for users ranging from beginners to experts in the Bioinformatics field. With GenomeFlow, you can,
 
 * Use a graphical User Interface (GUI) when processing and analyzing Hi-C data.
 * Process raw fastq files step by step or with one click (HiC-Express)
