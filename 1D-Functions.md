@@ -22,8 +22,10 @@ To build index for the reference genome data. Indexing the reference genome make
 **Input**
 
 The reference input FASTA file (usually having extension fa, mfa,.fna or similar). Read more about FASTA files here: https://en.wikipedia.org/wiki/FASTA.
-``
-Example: The human hg19 genome data (.fa) can be downloaded from here: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/hg19_genome/hg19_genome_FASTA/
+
+**Test Data**
+
+The human hg19 genome data (.fa) can be downloaded from here: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/hg19_genome/hg19_genome_FASTA/
 ``
 
 **Output**
@@ -33,9 +35,11 @@ Example: The human hg19 genome data (.fa) can be downloaded from here: http://sy
 **Output of script**
 
 A list of index files. This varies depending on the tool selected for indexing. BWA output 5 files (NAME.amb, NAME. ann, NAME. bwt, NAME .pac, and NAME.sa), where NAME is a prefix string, and Bowtie outputs 6 files (NAME.1.bt2, NAME.2.bt2, NAME.3.bt2, NAME.4.bt2, NAME.rev.1.bt2, and NAME.rev.2.bt2) where NAME is <bt2_base>. 
-``Example
- Generated index for the hg19 human genome by bowtie2 and bwa tools can be downloaded from here: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/hg19_genome/
-``
+
+**Test Data Output**
+
+Generated index for the hg19 human genome by bowtie2 and bwa tools can be downloaded from here: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/hg19_genome/
+
 
 **Running**
 
@@ -44,7 +48,7 @@ A list of index files. This varies depending on the tool selected for indexing. 
 * Open a Unix Terminal
 * Execute Indexer_script.sh in a Unix Terminal
 
-**GUI to create an index for a reference genome**
+**Creating an index for a reference genome GUI**
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Index.png)
 
@@ -58,7 +62,7 @@ To perform alignment of the index and a set of sequencing read files
 
 A FASTQ read files usually with extension .fq or .fastq. Read more about FASTA files here: https://en.wikipedia.org/wiki/FASTQ_format.
 
-**Example Input file**
+**Test Data**
 
 Test datasets can be found here:
 1. MiSeq GM12878 in-situ files: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/MiSeq_GM12878_Data/
@@ -75,7 +79,8 @@ The output will be found in a folder bowtie2_align for bowtie2 and bwa_align for
 
 A BAM binary format (. bam) obtained by converting a SAM file from samtools into a BAM file. Check http://samtools.sourceforge.net  for the SAM format specification and the tools for post-processing the alignment.
 
-**Example Output**
+**Test data Output**
+
 The generated bowtie2 and bwa alignment BAM file can be downloaded from the link below for each test data:
 1. MiSeq GM12878 in-situ files:
 * Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bowtie2_align_Miseq/
@@ -91,3 +96,7 @@ The generated bowtie2 and bwa alignment BAM file can be downloaded from the link
 * Generate a script called Mapper_script_bowtie2.sh or Mapper_script_bwa.sh 
 * Open a Unix Terminal
 * Execute Mapper_script_bowtie2.sh in a Unix Terminal
+
+**Mapping the raw FASTQ files GUI**
+
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/Mapper.png)
