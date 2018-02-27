@@ -2,7 +2,7 @@
   <img src="http://sysbio.rnet.missouri.edu/bdm_download/github/Gflow_splash.jpg">
 </p>
 
-# 1D-Functions Dependencies
+# 1D Functions Dependencies
 * The UNIX environment is required in this protocol.
 * It is strongly recommended to work under a UNIX-based operating system, such as Ubuntu, Centos/Red Hat, Solaris, or 
 Mac OS X. 
@@ -30,7 +30,7 @@ The human hg19 genome data (.fa) can be downloaded from here: http://sysbio.rnet
 
 **Output**
 
- It generates a shell script with the name Indexer_script.sh.  
+ It generates a shell script with the name `Indexer_script.sh`.  
 
 **Output of script**
 
@@ -44,9 +44,9 @@ Generated index for the hg19 human genome by bowtie2 and bwa tools can be downlo
 **Running**
 
 * Access the function from the menu toolbar: 1D-Functions/Build index for reference genome
-* Generate a script called Indexer_script.sh
+* Generate a script called `Indexer_script.sh`
 * Open a Unix Terminal
-* Execute Indexer_script.sh in a Unix Terminal
+* Execute `Indexer_script.sh` in a Unix Terminal
 
 **Creating an index for a reference genome GUI**
 
@@ -100,3 +100,56 @@ The generated bowtie2 and bwa alignment BAM file can be downloaded from the link
 **Mapping the raw FASTQ files GUI**
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Mapper.png)
+
+
+# Filter a BAM alignment file
+
+**Purpose**
+
+To perform filtering of a BAM file to remove low quality map reads, and unmapped reads among others.
+
+**Input**
+
+The BAM file generated from the mapping step above. For example, by default bwa BAM files is named bwa_mapped.bam and bowtie2 BAM files is named bowtie2_mapped.bam
+
+**Test Data**
+
+The generated bowtie2 alignment BAM file can be downloaded from the link below for each test data:
+1. MiSeq GM12878 in-situ files:
+* Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bowtie2_align_Miseq/
+* Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bwa_align_Miseq/
+
+2. GM06990 Cell line:
+* Bowtie2:http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bowtie2_align/
+* Bwa:http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bwa_align/
+
+
+**Output**
+
+It generates a shell script with name `Filter_script_samtools.sh`
+
+**Output of the script**
+
+A BAM binary format (. bam) named bowtie2_mapped.filtered.bam for bowtie2 and bwa_mapped.filtered.bam for bwa
+
+**Test Data**
+
+The generated filtered bowtie2 and bwa alignment BAM file can be downloaded from the link below for the MiSeq GM12878 in-situ test data
+1. MiSeq GM12878 in-situ files:
+* Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bowtie2_Miseq_mapped.filtered.bam
+* Bwa:http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bwa_Miseq_mapped.filtered.bam
+
+2. GM06990 Cell line:
+* Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bowtie2_mapped.filtered.bam
+* Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bwa_mapped.filtered.bam
+
+**Running**
+
+* Access the function from the menu toolbar: 1D-Functions/Filter a BAM alignment file
+* Generate a script called `Filter_script_samtools.sh `
+* Open a Unix Terminal
+* Run `Filter_script_samtools.sh` in a Unix Terminal
+
+**Filter a BAM alignment file GUI**
+
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/Filter.png)
