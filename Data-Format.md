@@ -35,7 +35,7 @@ To create an hic file, [Convert mapped Hi-C reads to .hic file](https://github.c
 # Sparse contact matrix
 A contact matrix in sparse matrix format contains 3 column of data. Each row line represents a contact by three numbers: position1, postion2, interaction frequency
 
-# Square matrix format
+# Square contact matrix
 A N by N contact matrix derived from Hi-C data, where N is the number of equal-sized regions of a chromosome. A full matrix representing all the contact regions.
 
 # FASTA file
