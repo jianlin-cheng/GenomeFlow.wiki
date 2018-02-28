@@ -1,6 +1,6 @@
 GenomeFlow generates a text file in the [medium file format](https://github.com/jianlin-cheng/GenomeFlow/wiki/_new#medium-format).
 
-# Medium format (most common)
+# Medium format
 
 A whitespace separated file that contains, on each line:
 
