@@ -6,9 +6,9 @@
 * The UNIX environment is required in this protocol.
 * It is strongly recommended to work under a UNIX-based operating system, such as Ubuntu, Centos/Red Hat, Solaris, or 
 Mac OS X. 
-* If you are using a Windows operating system, install Cygwin first. Cygwin is a free software that provides a UNIX-like environment on Windows. The Cygwin install package can be found at http://www.cygwin.com/. Once Cygwin is installed, Place your work in the Cygwin directory
-* Install Bowtie2 (http://bowtie-bio.sourceforge.net/index.shtml) or Install BWA (http://bio-bwa.sourceforge.net/ )
-* Install Samtools (http://samtools.sourceforge.net/)
+* If you are using a Windows operating system, install Cygwin first. Cygwin is a free software that provides a UNIX-like environment on Windows. The Cygwin install package can be found [here](http://www.cygwin.com/). Once Cygwin is installed, Place your work in the Cygwin directory
+* Install [Bowtie2](http://bowtie-bio.sourceforge.net/index.shtml) or Install [BWA](http://bio-bwa.sourceforge.net/)
+* Install [Samtools](http://samtools.sourceforge.net/)
 * Pick the specific tool for your OS, and follow the installation instructions for each one of them.
 * We tested on the following versions for each one of the tools: bowtie2-2.3.4-*, bwa-0.7.17, and samtools-1.6
 
@@ -23,12 +23,12 @@ To build index for the reference genome data. Indexing the reference genome make
 
 **B. Input**
 
-The reference input FASTA file (usually having extension fa, mfa,.fna or similar). Read more about FASTA files here: https://en.wikipedia.org/wiki/FASTA.
+The reference input [FASTA](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#fasta-file) file (usually having extension fa, mfa,.fna or similar). 
 
 **C. Test Data**
 
 The human hg19 genome data (.fa) can be downloaded from here: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/hg19_genome/hg19_genome_FASTA/
-``
+
 
 **D. Output**
 
@@ -63,7 +63,7 @@ To perform alignment of the index and a set of sequencing read files
 
 **B. Input**
 
-A FASTQ read files usually with extension .fq or .fastq. Read more about FASTA files here: https://en.wikipedia.org/wiki/FASTQ_format.
+A [FASTQ](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#fastq-file) read files usually with extension .fq or .fastq. 
 
 **C. Test Data**
 
@@ -78,9 +78,8 @@ It generates a shell script with name `Mapper_script_bowtie2.sh for bowtie2` too
 
 **E. Output of script**
 
-The output will be found in a folder bowtie2_align for bowtie2 and bwa_align for bwa. By default, the output BAM file is named bwa_mapped.bam for bwa and named bowtie2_mapped.bam for bowtie2.
+The output will be found in a folder bowtie2_align for bowtie2 and bwa_align for bwa. By default, the output [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) file is named bwa_mapped.bam for bwa and named bowtie2_mapped.bam for bowtie2.
 
-A BAM binary format (. bam) obtained by converting a SAM file from samtools into a BAM file. Check http://samtools.sourceforge.net  for the SAM format specification and the tools for post-processing the alignment.
 
 **F. Test data Output**
 
@@ -96,7 +95,7 @@ The generated bowtie2 and bwa alignment BAM file can be downloaded from the link
 
 **G. Running**
 
-* Access the function from the menu toolbar: 1D-Functions/Map the raw FASTQ files
+* Access the function from the menu toolbar: 1D-Functions/Map the raw [FASTQ](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#fastq-file) files
 * Generate a script called `Mapper_script_bowtie2.sh` or `Mapper_script_bwa.sh `
 * Open a Unix Terminal
 * Execute `Mapper_script_bowtie2.sh` or `Mapper_script_bwa.sh` in a Unix Terminal
@@ -112,7 +111,7 @@ The generated bowtie2 and bwa alignment BAM file can be downloaded from the link
 
 **A. Purpose**
 
-To perform filtering of a BAM file to remove low quality map reads, and unmapped reads among others.
+To perform filtering of a [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) file to remove low quality map reads, and unmapped reads among others.
 
 **B. Input**
 
@@ -165,13 +164,13 @@ The generated filtered bowtie2 and bwa alignment BAM file can be downloaded from
 
 ***
 
-# Convert a BAM file to a HiC input file format
+# Convert a BAM file to a HiC input file (Medium file format)
 
 **A. Purpose**
-To generate a medium file format , a text file describing mapped Hi-C reads that can be used as input to create a .hic file. A hic format file is a binary file containing contact matrices at different resolutions and normalized by different methods. 
+To generate a [medium file format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#medium-format) , a text file describing mapped Hi-C reads that can be used as input to create a [.hic](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#hic-file) file. A hic format file is a binary file containing contact matrices at different resolutions and normalized by different methods. 
 
 **B. Input**
-A filtered BAM alignment file. e.g bwa_mapped.filtered.bam
+A filtered [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) alignment file. e.g bwa_mapped.filtered.bam
 
 **C. Test Data**
 
@@ -191,7 +190,7 @@ It generates a shell script with name `Format_script_samtools.sh`
 
 **E. Output of the script**
 
-A medium input file format with 11 columns that can be used to create a .hic file This file format is explained in details here: HiC Input Medium File Format
+A medium input file format with 11 columns that can be used to create a .hic file This file format is explained in details [here](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#medium-format).
 
 **F. Test Data Output**
 The generated input medium file format file for the input test datasets can be downloaded from the link below:
@@ -206,7 +205,7 @@ The generated input medium file format file for the input test datasets can be d
 
 **G. Running**
 
-* Access the function from the menu toolbar: 1D-Functions/Convert a BAM file to a HiC input file format
+* Access the function from the menu toolbar: 1D-Functions/Convert a BAM file to a [HiC input file format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#medium-format)
 * Generate a script called `Format_script_samtools.sh `
 * Open a Unix Terminal
 * Execute `Format_script_samtools.sh` in a Unix Terminal
@@ -226,7 +225,7 @@ To generate a medium file format , a text file describing mapped Hi-C reads that
 
 **B. Input**
 
-A FASTQ read files usually with extension, .fq or .fastq. Read more about FASTQ files here: https://en.wikipedia.org/wiki/FASTQ_format
+A [FASTQ](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#fastq-file) read files usually with extension, .fq or .fastq. 
 
 
 **C. Test Data**
@@ -241,7 +240,8 @@ It generates a shell script with name `HiC-Express.sh`
 
 **E. Output of the script:**
 
-An input Medium file format with 11 columns that can be used to create a .hic file This file format is explained in details here: HiC Input Medium File Format
+An input [Medium file format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#medium-format) with 11 columns that can be used to create a [.hic](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#hic-file) file. 
+
 
 **F. Test Data Output**
 
