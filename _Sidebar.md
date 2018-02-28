@@ -6,4 +6,4 @@
 * [HiC-Express](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions#hic-express)
 
 # 1D Functions
-[Create an index for a reference genome](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions#create-an-index-for-a-reference-genome)
+[Create reference genome index ](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions#create-an-index-for-a-reference-genome)
