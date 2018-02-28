@@ -1,6 +1,7 @@
 <p align="center">
   <img src="http://sysbio.rnet.missouri.edu/bdm_download/github/Gflow_splash.jpg">
 </p>
+
 GenomeFlow generates a text file in the [medium file format](https://github.com/jianlin-cheng/GenomeFlow/wiki/_new#medium-format).
 
 # Medium format
