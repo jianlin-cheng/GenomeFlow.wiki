@@ -18,5 +18,5 @@ A **comprehensive graphical tool** to facilitate the entire process of  3D genom
 
 Follow the Tutorial to get started with GenomeFlow
 * [1D-Functions](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions)
-* 2D-Functions
+* [2D-Functions](https://github.com/jianlin-cheng/GenomeFlow/wiki/2D-Functions)
 * 3D-Funcitons
