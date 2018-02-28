@@ -221,7 +221,7 @@ The generated input medium file format file for the input test datasets can be d
 
 **A. Purpose**
 
-To generate a medium file format , a text file describing mapped Hi-C reads that can be used as input to create a .hic file from a raw fastq files derived from a Hi-C experiment.. A hic format file is a binary file containing contact matrices at different resolutions and normalized by different methods. 
+To generate a [medium file format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#medium-format) , a text file describing mapped Hi-C reads that can be used as input to create a [.hic](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#hic-file) file from a raw [fastq](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#fastq-file) files derived from a Hi-C experiment. 
 
 **B. Input**
 
