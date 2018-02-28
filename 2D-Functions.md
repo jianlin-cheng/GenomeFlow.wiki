@@ -1,7 +1,7 @@
 # Convert mapped Hi-C reads to .hic file
 
 **A. Purpose** \
-To create a binary hic format file containing contact matrices at different resolutions and normalized by different methods from a text file describing mapped Hi-C reads
+To create a binary [hic](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#hic-file) format file containing contact matrices at different resolutions and normalized by different methods from a text file describing mapped Hi-C reads
 
 **B.Test Data**\
 An example test data is the GM06990 cell line data, that can be downloaded from link below: 
