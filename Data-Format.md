@@ -49,7 +49,7 @@ FASTQ is another DNA sequence file format that extends the FASTA format with the
 `@Flow cell number: lane number: chip coordinates etc.`\
 `ATTGGCTAATTGGCTAATTGGCTAATTGGCTAATTGGCTAATTGGCTAATTGGCTAATTGGCTA`\
 `+`\
-`!''*((((***+))%%%++)(%%%%).1***-+*''))**55CCF>>>>>>CCCCCCC65`\
+`!''*((((***+))%%%++)(%%%%).1***-+*''))**55CCF>>>>>>CCCCCCC65`
 
 Read more about FASTA files in the [article](https://en.wikipedia.org/wiki/FASTQ_format)
 
