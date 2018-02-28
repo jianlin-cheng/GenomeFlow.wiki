@@ -51,7 +51,7 @@ FASTQ is another DNA sequence file format that extends the FASTA format with the
 `+`\
 `!''*((((***+))%%%++)(%%%%).1***-+*''))**55CCF>>>>>>CCCCCCC65`
 
-Read more about FASTA files in the [article](https://en.wikipedia.org/wiki/FASTQ_format)
+Read more about FASTQ files in the [article](https://en.wikipedia.org/wiki/FASTQ_format)
 
 # SAM file
 
