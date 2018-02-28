@@ -2,7 +2,7 @@ Five formats are acceptable: [short format](https://github.com/jianlin-cheng/Gen
 
 The formats described here are same as the one defined [here](https://github.com/theaidenlab/juicer/wiki/Pre#file-format)
 
-# Medium format 
+# Medium format (most common)
 
 A whitespace separated file that contains, on each line:
 
