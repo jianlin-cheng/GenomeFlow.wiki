@@ -30,8 +30,7 @@ More details about other file formats can be found [here](https://github.com/the
 
 The .hic file is a binary file containing  compressed contact matrices at many resolutions, facilitating visualization and analysis at multiple scales. This binary file  contains contact matrices at different resolutions and normalized by different methods The .hic file format is described extensively in [Durand and Shamim et al., 2016](http://www.cell.com/cell-systems/abstract/S2405-4712(16)30219-8)
 
-To create an hic file, use the GenomeFlow 2D-Function Convert mapped Hi-C reads to hic format file
-
+To create an hic file, [Convert mapped Hi-C reads to .hic file](https://github.com/jianlin-cheng/GenomeFlow/wiki/2D-Functions#convert-mapped-hi-c-reads-to-hic-file)
 
 
 # FASTA file
