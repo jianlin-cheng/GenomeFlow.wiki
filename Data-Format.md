@@ -20,4 +20,11 @@ If not using the restriction site file option, frag will be ignored, but please 
 
 More details about other file formats can be found [here](https://github.com/theaidenlab/juicer/wiki/Pre#file-format)
 
+***
+
 # hic file
+
+The .hic file is a binary file containing  compressed contact matrices at many resolutions, facilitating visualization and analysis at multiple scales. The .hic file format is described extensively in [Durand and Shamim et al., 2016](http://www.cell.com/cell-systems/abstract/S2405-4712(16)30219-8)
+
+To create an hic file use the GenomeFlow Funcions Convert mapped Hi-C reads to hic format file
+
