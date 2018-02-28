@@ -30,5 +30,33 @@ More details about other file formats can be found [here](https://github.com/the
 
 The .hic file is a binary file containing  compressed contact matrices at many resolutions, facilitating visualization and analysis at multiple scales. This binary file  contains contact matrices at different resolutions and normalized by different methods The .hic file format is described extensively in [Durand and Shamim et al., 2016](http://www.cell.com/cell-systems/abstract/S2405-4712(16)30219-8)
 
-To create an hic file use the GenomeFlow Funcions Convert mapped Hi-C reads to hic format file
+To create an hic file, use the GenomeFlow 2D-Function Convert mapped Hi-C reads to hic format file
 
+
+
+# FASTA file
+A FASTA file contains a read name followed by the sequence or read(a string of A,C,T,G, or N). An example of one of these reads for RNASeq might be:
+
+`>Flow cell number: lane number: chip coordinates etc.`\
+`ATTGGCTAATTGGCTAATTGGCTAATTGGCTAATTGGCTAATTGGCTAATTGGCTAATTGGCTA`
+
+Read more about FASTA files in the [article](https://en.wikipedia.org/wiki/FASTA ).
+
+# FASTQ file
+
+FASTQ is another DNA sequence file format that extends the FASTA format with the ability to store the sequence quality. The quality scores are often represented in ASCII characters, '!' being the lowest and '~' being the highest, in increasing ASCII value. It would look something like this
+
+`@Flow cell number: lane number: chip coordinates etc.`\
+`ATTGGCTAATTGGCTAATTGGCTAATTGGCTAATTGGCTAATTGGCTAATTGGCTAATTGGCTA`\
+`+`\
+`!''*((((***+))%%%++)(%%%%).1***-+*''))**55CCF>>>>>>CCCCCCC65`\
+
+Read more about FASTA files in the [article](https://en.wikipedia.org/wiki/FASTQ_format)
+
+# SAM file
+
+SAM is format for representing sequence alignment information from a read aligner. SAM can also  store unaligned sequence information. It represents sequence information in respect to a given reference sequence. The information is stored in a series of tab delimited ascii columns. The full SAM format specification is available at [SAM samtools](http://samtools.sourceforge.net/SAM1.pdf)
+
+
+# BAM file
+BAM files which are just compressed binary versions of SAM files. A BAM binary format (. bam) obtained by converting a SAM file into a BAM file. Check [samtools](http://samtools.sourceforge.net) for the BAM format specification and the tools for post-processing the alignment.
