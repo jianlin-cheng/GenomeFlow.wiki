@@ -71,7 +71,7 @@ Access the function from the menu toolbar: `3D-Functions/Model Annotation`
 **A. Purpose**\
 To display gene expression level along a 3D model
 
-**B. Input**\
+**B. Input**
 * A 3D model in [GSS format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#genome-scale-system-gss-file-format)t to visualize. An sample file can be found here `executable/sample_data/models/chr11_10kb_gm12878_list_60mb_70mb_1514493462531.gss`)
 * A gene expression data file in GCT format ( http://software.broadinstitute.org/cancer/software/genepattern/file-formats-guide#GCT ), an example file is `executable/sample_data/gene_expression/allaml.dataset.gct` .
 * And a text file to specify genomic coordinates of probes/genes in the GCT format file (each line consists of 4 elements separated by space or tab, e.g.: probe_or_gene_name    chr_number    start     end). A sample is `executable/sample_data/gene_expression/probe_coordinates.txt `.\
@@ -80,10 +80,10 @@ These following 3 files are prepared for demo:\
 * `executable/sample_data/gene_expression/allaml.dataset.gct `
 * `executable/sample_data/gene_expression/ probe_coordinates.txt.`
 
-**C. Output**
+**C. Output**\
 Expression levels of genes/probes are annotated in the 3D model. Usually, the GCT file contains several samples and therefore, the median value (across all samples) together with minimum and maximum values (in brackets) are displayed next to probe/gene names. If the 3D model and the gene expression data file have no overlap, no annotation will be added to the 3D model.
 
-**D. Running**
+**D. Running**\
 Access the function from the menu toolbar: `3D-Functions/Model Annotation`. A GCT file must be filled in the “Track File” field.
 
 **E. Model annotation GUI**
