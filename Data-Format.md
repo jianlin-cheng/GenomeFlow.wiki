@@ -64,3 +64,10 @@ SAM is format for representing sequence alignment information from a read aligne
 
 # BAM file
 BAM files which are just compressed binary versions of SAM files. A BAM binary format (. bam) obtained by converting a SAM file into a BAM file. Check [samtools](http://samtools.sourceforge.net) for the BAM format specification and the tools for post-processing the alignment.
+
+# Protein Data Bank (pdb) file format
+The Protein Data Bank (pdb) file format is a textual file format describing the three-dimensional structures of molecules. .pdb format is a standard for files containing atomic coordinates.
+Read more about pdb in this [article](https://en.wikipedia.org/wiki/Protein_Data_Bank_(file_format))
+
+# Genome Scale System (gss) file format
+This format was introduced to allow for the multi-scale system in [GMOL ](https://www.nature.com/articles/srep20802).The gss file format  allows for the visualization of a genome at multiple scales instead of having to view each PDB structure file individually. A description of the gss file is given in this [article](https://sourceforge.net/p/gmol/wiki/%20Description%20of%20the%20GSS%20Format/).
