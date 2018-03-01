@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="http://sysbio.rnet.missouri.edu/bdm_download/github/Gflow_splash.jpg">
+</p>
+
 # 3D model reconstruction by LorDG
 
 **A. Purpose**\
