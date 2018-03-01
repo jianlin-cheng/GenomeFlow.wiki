@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="http://sysbio.rnet.missouri.edu/bdm_download/github/Gflow_splash.jpg">
+</p>
+
 # Convert mapped Hi-C reads to .hic file
 
 **A. Purpose** \
