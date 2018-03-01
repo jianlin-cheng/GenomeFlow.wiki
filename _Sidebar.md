@@ -19,3 +19,11 @@
 * [Identify TAD](https://github.com/jianlin-cheng/GenomeFlow/wiki/2D-Functions#identify-tad)
 * [Check TAD consistency](https://github.com/jianlin-cheng/GenomeFlow/wiki/2D-Functions#check-tad-consistency-between-two-tads-from-different-methods)
 
+
+# 3D-Functions
+* [3D model reconstruction by LorDG](https://github.com/jianlin-cheng/GenomeFlow/wiki/3D-Functions#3d-model-reconstruction-by-lordg)
+* [3D model reconstruction by 3DMax](https://github.com/jianlin-cheng/GenomeFlow/wiki/3D-Functions#3d-model-reconstruction-by-3dmax)
+* [Chromatin loop identification](https://github.com/jianlin-cheng/GenomeFlow/wiki/3D-Functions#chromatin-loop-identification)
+* [Model annotation](https://github.com/jianlin-cheng/GenomeFlow/wiki/3D-Functions#model-annotation)
+* [Gene expression data visualization](https://github.com/jianlin-cheng/GenomeFlow/wiki/3D-Functions#gene-expression-data-visualization-a-special-case-of-model-annotation)
+* [Comparing 2 models](https://github.com/jianlin-cheng/GenomeFlow/wiki/3D-Functions#comparing-2-models)
