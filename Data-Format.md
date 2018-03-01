@@ -4,7 +4,7 @@
 
 GenomeFlow generates a text file in the [medium file format](https://github.com/jianlin-cheng/GenomeFlow/wiki/_new#medium-format).
 
-# Medium format
+# Medium file format
 
 A whitespace separated file that contains, on each line:
 
