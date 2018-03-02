@@ -11,8 +11,8 @@ To create a binary [hic](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-F
 An example test data is the GM06990 cell line data, that can be downloaded from link below: 
 1. GM06990 Cell line:
 
-* Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GenomeFlow_formatted.bowtie2.input\
-* Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GenomeFlow_formatted.bwa.input.\
+* Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GenomeFlow_formatted.bowtie2.input
+* Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GenomeFlow_formatted.bwa.input
 
 **C. Output**\
 A binary [.hic](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#hic-file) file containing contact matrices 
