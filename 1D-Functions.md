@@ -34,14 +34,13 @@ The human hg19 genome data (.fa) can be downloaded from here: http://sysbio.rnet
 
  It generates a shell script with the name `Indexer_script.sh`.  
 
-## E. Output of script
+**E. Output of script**
 
 A list of index files. This varies depending on the tool selected for indexing. BWA output 5 files (NAME.amb, NAME. ann, NAME. bwt, NAME .pac, and NAME.sa), where NAME is a prefix string, and Bowtie outputs 6 files (NAME.1.bt2, NAME.2.bt2, NAME.3.bt2, NAME.4.bt2, NAME.rev.1.bt2, and NAME.rev.2.bt2) where NAME is <bt2_base>. 
 
 **F. Test Data Output**
 
 Generated index for the hg19 human genome by bowtie2 and bwa tools can be downloaded from here: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/hg19_genome/
-
 
 **G. Running**
 
@@ -53,6 +52,18 @@ Generated index for the hg19 human genome by bowtie2 and bwa tools can be downlo
 **H. Creating an index for a reference genome GUI**
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Index.png)
+
+
+| Field	|  Description	| Default |
+| --- | --- |--- |
+| Input Reference Genome file |	A reference genome file having extension. fa, .mfa, .fna or similar. For example human genome(GRCh37/hg19) | NA |
+|Output Directory |	The output directory path to output the script	| NA |
+|Choose tool to use | Two options are made available for indexing. Select bwa- Burrows-Wheeler alignment or Bowtie2.|bwa |
+|Binary file |	Browse and select the binary file for the chosen tool, `bwa`: Select the bwa binary you compiled from the dependency section. `Bowtie2`: Select the bowtie2-biuild indexer |NA |
+|Number of threads |	This Option is Only available for the bowtie2-biuild indexer, Specify the number of threads to use for this task. More threads means less processing time taken.|	8 |
+|Generate Scripts |	This button generates a shell script (.sh) that can be used be run on a UNIX terminal by the use. This basic parameters required by each tool for genome indexing.| |	
+
+
 
 ***
 # Mapping the raw single or pair read FASTQ files
