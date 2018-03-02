@@ -102,6 +102,20 @@ The generated bowtie2 and bwa alignment BAM file can be downloaded from the link
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Mapper.png)
 
+| Field	|  Description	| Default |
+| --- | --- |--- |
+| Created Index Directory |	A path to the index created using bwa or bowtie2 | NA |
+| Output Directory | The output directory path to output the script	| NA |
+| Load Read-1(.fastq) |	The file containing mate 1, or file for a single read e.g HIC003_S2_L001_R1_001.fastq |	NA |
+| Load Read-2(.fastq) |	The file containing mate 2 e.g HIC003_S2_L001_R2_001.fastq |	NA |
+| Is Pair-End Read |	Check if the data is a pair end read data	| unchecked |
+| Choose tool to use	 | Two options are made available for indexing. Select [bwa ](http://bio-bwa.sourceforge.net/)or [ Bowtie2](http://bowtie-bio.sourceforge.net/index.shtml). **Important** : Only select the tool which was used to generated the reference genome Index. bwa can only be used to Map bwa index, and bowtie2 can only be used to map bowtie2 index. |	bwa |
+| Binary file	| Browse and select the binary file for the chosen tool. `Bwa`: Select the bwa binary you compiled from the dependency section. `Bowtie2`: Select the bowtie2 file to align 	| NA |
+| Number of threads	| This Option is Only available for the bowtie2-biuild indexer, Specify the number of threads to use for this task. More threads means less processing time taken. |	8 |
+| Samtools binary file	| SAMtools is a collection of tools for manipulating and analyzing SAM and BAM alignment files. Using these tools together allows you to get from alignments in SAM format. Browse and select the samtools binary file | 	NA |
+| Generate Scripts	| This button generates a shell script (.sh) that can be used be run on a Unix terminal by the user. This scripts contains the  basic parameters required by each tool for Mapping the pair reads to a reference index. | |	
+
+
 
 ***
 
