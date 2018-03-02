@@ -25,7 +25,7 @@ To build index for the reference genome data. Indexing the reference genome make
 
 The reference input [FASTA](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#fasta-file) file (usually having extension fa, mfa,.fna or similar). 
 
-**C. Test Data**
+## **C. Test Data**
 
 The human hg19 genome data (.fa) can be downloaded from here: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/hg19_genome/hg19_genome_FASTA/
 
