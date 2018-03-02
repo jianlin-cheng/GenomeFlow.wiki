@@ -11,17 +11,17 @@ Mac OS X.
 * Install [Samtools](http://samtools.sourceforge.net/)
 * Pick the specific tool for your OS, and follow the installation instructions for each one of them.
 * We tested on the following versions for each one of the tools: bowtie2-2.3.4-*, bwa-0.7.17, and samtools-1.6
-
+* You can also download the installation files these tools from this [link](http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/External_Tools/)
 * **Bowtie2 and Cygwin/MinGW**: To use Bowtie2 in Cygwin/MinGW, the absolute path to the input file generated from GenomeFlow might produce a Warning: Could not open read file for some users. Use a relative path to the input file to locate the file by editing the generated GenomeFlow script.
 
 ***
 
 # Create an index for a reference genome
-**A. Purpose**
+## **A. Purpose**
 
 To build index for the reference genome data. Indexing the reference genome makes querying fast, and can also compress the size of the genome data.
 
-**B. Input**
+## **B. Input**
 
 The reference input [FASTA](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#fasta-file) file (usually having extension fa, mfa,.fna or similar). 
 
