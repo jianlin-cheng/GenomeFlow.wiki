@@ -17,20 +17,20 @@ Mac OS X.
 ***
 
 # Create an index for a reference genome
-## A. Purpose
+**A. Purpose**
 
 To build index for the reference genome data. Indexing the reference genome makes querying fast, and can also compress the size of the genome data.
 
-## B. Input
+**B. Input**
 
 The reference input [FASTA](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#fasta-file) file (usually having extension fa, mfa,.fna or similar). 
 
-## C. Test Data
+**C. Test Data**
 
 The human hg19 genome data (.fa) can be downloaded from here: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/hg19_genome/hg19_genome_FASTA/
 
 
-## D. Output
+**D. Output**
 
  It generates a shell script with the name `Indexer_script.sh`.  
 
@@ -38,19 +38,19 @@ The human hg19 genome data (.fa) can be downloaded from here: http://sysbio.rnet
 
 A list of index files. This varies depending on the tool selected for indexing. BWA output 5 files (NAME.amb, NAME. ann, NAME. bwt, NAME .pac, and NAME.sa), where NAME is a prefix string, and Bowtie outputs 6 files (NAME.1.bt2, NAME.2.bt2, NAME.3.bt2, NAME.4.bt2, NAME.rev.1.bt2, and NAME.rev.2.bt2) where NAME is <bt2_base>. 
 
-## F. Test Data Output
+**F. Test Data Output**
 
 Generated index for the hg19 human genome by bowtie2 and bwa tools can be downloaded from here: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/hg19_genome/
 
 
-## G. Running
+**G. Running**
 
 * Access the function from the menu toolbar: 1D-Functions/Build index for reference genome
 * Generate a script called `Indexer_script.sh`
 * Open a Unix Terminal
 * Execute `Indexer_script.sh` in a Unix Terminal
 
-## H. Creating an index for a reference genome GUI
+**H. Creating an index for a reference genome GUI**
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Index.png)
 
