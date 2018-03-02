@@ -2,9 +2,6 @@
 * [Dependencies](https://github.com/jianlin-cheng/GenomeFlow/wiki/Dependencies)
 * [Download](https://github.com/jianlin-cheng/GenomeFlow/releases)
 * [Introduction](https://github.com/jianlin-cheng/GenomeFlow/wiki#what-is-genomeflow)
-* [Medium File Format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format/#medium-format)
-* [hic file](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#hic-file)
-
 
 # 1D Functions
 * [Create reference genome index ](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions#create-an-index-for-a-reference-genome)
