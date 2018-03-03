@@ -40,7 +40,6 @@ Generated index for the hg19 human genome by bowtie2 and bwa tools can be downlo
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Index.png)
 
-
 | Field	|  Description	| Default |
 | --- | --- |--- |
 | Input Reference Genome file |	A reference genome file having extension. fa, .mfa, .fna or similar. For example human genome(GRCh37/hg19) | NA |
