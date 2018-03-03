@@ -38,7 +38,7 @@ Generated index for the hg19 human genome by bowtie2 and bwa tools can be downlo
 
 **H. Creating an index for a reference genome GUI**
 
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/Index.png)
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/Index1.png)
 
 | Field	|  Description	| Default |
 | --- | --- |--- |
@@ -99,7 +99,7 @@ The generated bowtie2 and bwa alignment BAM file can be downloaded from the link
 
 **H. Mapping the raw FASTQ files GUI**
 
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/Mapper.png)
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/Mapper1.png)
 
 | Field	|  Description	| Default |
 | --- | --- |--- |
@@ -170,7 +170,7 @@ The generated filtered bowtie2 and bwa alignment BAM file can be downloaded from
 
 **H. Filter a BAM alignment file GUI**
 
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/Filter.png)
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/Filter1.png)
 
 | Field	|  Description	| Default |
 | --- | --- |--- |
@@ -232,7 +232,7 @@ The generated input medium file format file for the input test datasets can be d
 
 **H. Convert to HiC Input File Format GUI**
 
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/Format.png)
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/Format1.png)
 
 | Field	|  Description	| Default |
 | --- | --- |--- |
@@ -290,7 +290,7 @@ The generated input medium file format file for the input  test datasets can be 
 
 **H. HiC-Express GUI**
 
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/HicExpress.png)
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/HicExpress1.png)
 
 | Field	|  Description	| Default |
 | --- | --- |--- |
