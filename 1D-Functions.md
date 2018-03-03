@@ -173,6 +173,15 @@ The generated filtered bowtie2 and bwa alignment BAM file can be downloaded from
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Filter.png)
 
+| Field	|  Description	| Default |
+| --- | --- |--- |
+| Created .bam file | Select the BAM file generated using either [bwa ](http://bio-bwa.sourceforge.net/)or [ Bowtie2](http://bowtie-bio.sourceforge.net/index.shtml). Select the BAM file named bwa_mapped.bam for bwa and BAM file named bowtie2_mapped.bam for bowtie2 |	NA |
+| Output Directory	| The output directory path to output the script	 | NA |
+| Samtools binary file | [Samtools](http://samtools.sourceforge.net/) is a collection of tools for manipulating and analyzing [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) and [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) alignment files. Using these tools together allows you to get from alignments in [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) format. Browse and select the samtools binary file |	NA |
+| [Samtools](http://samtools.sourceforge.net/)  Flag (-F)	| samtools allows you to sort based on certain flags that are specified on [page 5 on the SAM format specification](http://samtools.github.io/hts-specs/SAMv1.pdf) | 0x4 |
+| [Samtools](http://samtools.sourceforge.net/) MAPQ (-q) |	An integer value to Skip alignments with MAPQ smaller than INT. The lowest score is a mapping quality of zero, or mq0 for short. The reads map to multiple places on the genome, and we can't be sure of where the reads originated. To improve the quality of our data, we can remove these low quality reads. Generally, we select reads with MAPQ > 1.|	1 |
+| Generate Scripts	| This button generates a shell script (.sh) that can be used be run on a Unix terminal by the user. This scripts contains the  basic parameters required by each tool for filtering. | |	
+
 
 ***
 
@@ -226,6 +235,12 @@ The generated input medium file format file for the input test datasets can be d
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Format.png)
 
+| Field	|  Description	| Default |
+| --- | --- |--- |
+| Created .bam file |	Select the [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) file generated from the filtering. By default, bwa filtered [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file)file is named bwa_mapped.filtered.bam and bowtie2 filtered BAM file is named bowtie2_mapped.filtered.bam	| NA |
+| Output Directory |	The output directory path to output the script	| NA |
+| Samtools binary file | [Samtools](http://samtools.sourceforge.net/) is a collection of tools for manipulating and analyzing [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) and [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) alignment files. Using these tools together allows you to get from alignments in [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) format. Browse and select the samtools binary file |	NA |
+| Generate Scripts	| This button generates a shell script (.sh) that can be used be run on a Unix terminal by the user. This scripts contains the  basic parameters required by each tool for filtering. | |	
 
 ***
 
@@ -277,3 +292,17 @@ The generated input medium file format file for the input  test datasets can be 
 **H. HiC-Express GUI**
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/HicExpress.png)
+
+| Field	|  Description	| Default |
+| --- | --- |--- |
+| Created Index Directory |	A path to the index created using bwa or bowtie2 | NA |
+| Output Directory | The output directory path to output the script	| NA |
+| Load Read-1(.fastq) |	The file containing mate 1, or file for a single read e.g HIC003_S2_L001_R1_001.fastq |	NA |
+| Load Read-2(.fastq) |	The file containing mate 2 e.g HIC003_S2_L001_R2_001.fastq |	NA |
+| Is Pair-End Read |	Check if the data is a pair end read data	| unchecked |
+| Choose tool to use	 | Two options are made available for indexing. Select [bwa ](http://bio-bwa.sourceforge.net/)or [ Bowtie2](http://bowtie-bio.sourceforge.net/index.shtml). **Important** : Only select the tool which was used to generated the reference genome Index. bwa can only be used to Map bwa index, and bowtie2 can only be used to map bowtie2 index. |	bwa |
+| Binary file	| Browse and select the binary file for the chosen tool. `Bwa`: Select the bwa binary you compiled from the dependency section. `Bowtie2`: Select the bowtie2 file to align 	| NA |
+| Number of threads	| This Option is Only available for the bowtie2-biuild indexer, Specify the number of threads to use for this task. More threads means less processing time taken. |	8 |
+| Samtools binary file	| SAMtools is a collection of tools for manipulating and analyzing SAM and BAM alignment files. Using these tools together allows you to get from alignments in SAM format. Browse and select the samtools binary file | 	NA |
+| [Samtools](http://samtools.sourceforge.net/)  Flag (-F)	| samtools allows you to sort based on certain flags that are specified on [page 5 on the SAM format specification](http://samtools.github.io/hts-specs/SAMv1.pdf) | 0x4 |
+| [Samtools](http://samtools.sourceforge.net/) MAPQ (-q) |	An integer value to Skip alignments with MAPQ smaller than INT. The lowest score is a mapping quality of zero, or mq0 for short. The reads map to multiple places on the genome, and we can't be sure of where the reads originated. To improve the quality of our data, we can remove these low quality reads. Generally, we select reads with MAPQ > 1.|	1 |
