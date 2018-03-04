@@ -191,11 +191,12 @@ Method-2 = `/executable/sample_data/TAD_annotation/mESC_TAD_bed/ DI /chr17.bed`.
 
 **C. Output**\
 A report of the consistency of the Method-1 with Method-2. The output reports the following cases:
-
-Case 1 = The number of Exact TADs found in both Method-1 and Method-2\
-Case 2 = The number of Sub-TADs that exist between Method-1 and Method-2\
-Case 3 = The number of Conflicting TADs.\
-Case 4 = The number of TADs in Method-1 but not found in Method-2
+| Field	|  Description	|
+| --- | --- |
+|Case 1 | The number of Exact TADs found in both Method-1 and Method-2|
+|Case 2 | The number of Sub-TADs that exist between Method-1 and Method-2|
+|Case 3 | The number of Conflicting TADs.|
+|Case 4 | The number of TADs in Method-1 but not found in Method-2|
 
 **D. Running**\
 Access the function from the menu toolbar: `2D-Functions/Check TAD Consistency`.
@@ -203,3 +204,5 @@ Access the function from the menu toolbar: `2D-Functions/Check TAD Consistency`.
 **E. Check TAD consistency GUI**
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/CheckTAD.png)
+| Field	|  Description	|Default|
+| --- | --- |---|
