@@ -24,6 +24,17 @@ Access the function from the menu toolbar: `2D-Functions/Convert to HiC`
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/CreateHic.png)
 
+Field	Description	Default
+Input file	A text file describes mapped Hi-C reads (format described above)	NA
+Genome ID	Version genome of Hi-C data	hg19
+Output File	 A name of the output hic format file	NA
+Contact Threshold	Number of interaction threshold for contacts to be used in creating contact matrices.	0
+MAPQ Score Threshold	Mapping quality score threshold for reads to be considered in creating contact matrices.	0
+Chromosomes	Chromosomes for which their contact matrices need to be created. When left blank, all chromosomes will be considered. Chromosomes must be separated by a comma (,).	All (when left blank)
+Resolutions	List of resolutions of contact matrices to be created. Resolutions are separated by a comma (,)	2500000, 1000000, 500000, 250000, 100000, 50000, 25000,10000,5000
+Restriction Site File	Each line starts with a chromosome number followed by positions of restriction sites on that chromosome, in numeric order, and ending with the size of the chromosome. When provided, 8 additional fragment-delimited resolutions are added: 500f, 250f, 100f, 50f, 20f, 5f, 2f, 1f	blank
+
+
 # Extract contact matrices from a hic file
 
 **A. Purpose**\
