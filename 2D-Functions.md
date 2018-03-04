@@ -24,15 +24,16 @@ Access the function from the menu toolbar: `2D-Functions/Convert to HiC`
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/CreateHic.png)
 
-Field	Description	Default
-Input file	A text file describes mapped Hi-C reads (format described above)	NA
-Genome ID	Version genome of Hi-C data	hg19
-Output File	 A name of the output hic format file	NA
-Contact Threshold	Number of interaction threshold for contacts to be used in creating contact matrices.	0
-MAPQ Score Threshold	Mapping quality score threshold for reads to be considered in creating contact matrices.	0
-Chromosomes	Chromosomes for which their contact matrices need to be created. When left blank, all chromosomes will be considered. Chromosomes must be separated by a comma (,).	All (when left blank)
-Resolutions	List of resolutions of contact matrices to be created. Resolutions are separated by a comma (,)	2500000, 1000000, 500000, 250000, 100000, 50000, 25000,10000,5000
-Restriction Site File	Each line starts with a chromosome number followed by positions of restriction sites on that chromosome, in numeric order, and ending with the size of the chromosome. When provided, 8 additional fragment-delimited resolutions are added: 500f, 250f, 100f, 50f, 20f, 5f, 2f, 1f	blank
+| Field	|  Description	| Default |
+| --- | --- |--- |
+| Input file |	A text file describes mapped Hi-C reads (format described above) |	NA |
+| Genome ID |	Version genome of Hi-C data	| hg19 |
+| Output File |	 A name of the output hic format file |	NA |
+| Contact Threshold	| Number of interaction threshold for contacts to be used in creating contact matrices. |  0 |
+| MAPQ Score Threshold	| Mapping quality score threshold for reads to be considered in creating contact matrices.| 0 |
+| Chromosomes	| Chromosomes for which their contact matrices need to be created. When left blank, all chromosomes will be considered. Chromosomes must be separated by a comma (,).	| All (when left blank)  |
+| Resolutions	| List of resolutions of contact matrices to be created. Resolutions are separated by a comma (,)	| 2500000, 1000000, 500000, 250000, 100000, 50000, 25000,10000,5000 |
+| Restriction Site File |	Each line starts with a chromosome number followed by positions of restriction sites on that chromosome, in numeric order, and ending with the size of the chromosome. When provided, 8 additional fragment-delimited resolutions are added: 500f, 250f, 100f, 50f, 20f, 5f, 2f, 1f	| blank |
 
 
 # Extract contact matrices from a hic file
@@ -53,6 +54,20 @@ Access the function from the menu toolbar: `2D-Functions/Extract HiC`
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Extractfile.png)
 
+| Field	|  Description	| Default |
+| --- | --- |--- |
+| Path to .hic File |	An online link or local path to a hic format file |	NA |
+| Load	| Click this button to fetch information from the header of the hic file. |	NA |
+| Genome	| Genome version of the hic file |	NA |
+| Chromosomes	 | List of resolutions of contact matrices in the hic file	| NA |
+|From	| Start of a fragment (to extract its contact matrix). When From and To are left blank, the whole chromosome is considered.	| Blank |
+| To	| End of a fragment (to extract its contact matrix). When From and To are left blank, the whole chromosome is considered.|	Blank|
+| Resolution	| List of resolutions of contact matrices in the hic file |	NA |
+|Normalization|	List of normalization methods used to normalize contact matrices	|NA|
+|Extract Contac Data|	Click this button to initiate extracting contact data|	NA|
+
+
+
 # Normalize an unnormalized HiC contact matrices 
 **A. Purpose**\
 To normalize a un-normalized contact matrices in sparse matrix format.
@@ -69,6 +84,8 @@ Access the function from the menu toolbar: `2D-Functions/Normalized HiC Data`
 **E. Normalize an unnormalized HiC contact matrices GUI**
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Normalize.png)
+
+
 
 # Visualizing Dataset in 2D format
 **A. Purpose**\
