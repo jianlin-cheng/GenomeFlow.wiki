@@ -35,7 +35,6 @@ Access the function from the menu toolbar: `2D-Functions/Convert to HiC`
 | Resolutions	| List of resolutions of contact matrices to be created. Resolutions are separated by a comma (,)	| 2500000, 1000000, 500000, 250000, 100000, 50000, 25000,10000,5000 |
 | Restriction Site File |	Each line starts with a chromosome number followed by positions of restriction sites on that chromosome, in numeric order, and ending with the size of the chromosome. When provided, 8 additional fragment-delimited resolutions are added: 500f, 250f, 100f, 50f, 20f, 5f, 2f, 1f	| blank |
 
-
 # Extract contact matrices from a hic file
 
 **A. Purpose**\
@@ -86,7 +85,6 @@ Access the function from the menu toolbar: `2D-Functions/Normalized HiC Data`
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Normalize.png)
 
 
-
 # Visualizing Dataset in 2D format
 **A. Purpose**\
 To create a two dimensional (2D) graphical representation of a contact matrix from an input file.
@@ -109,6 +107,47 @@ Access the function from the menu toolbar: 2D-Functions/Visualize Dataset.
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Visualize.png)
 
+
+| Field	|  Description	| Default |
+| --- | --- |--- |
+| Draw Title	| It shows or hides the Heatmap title	| checked| 
+| Draw Legend| 	It shows or hides the color legend	| checked| 
+| Draw X-Axis Title	| It shows or hides the X-axis title label on the 2D display window	| checked| 
+| Draw X-Axis Ticks	| It shows or hides the X-axis ticks label on the 2D display window| 	checked| 
+| Draw Y-Axis Title| 	It shows or hides the Y-axis title label on the 2D display window| 	checked| 
+| Draw Y-Axis Ticks	| It shows or hides the Y-axis ticks label on the 2D display window| 	checked| 
+| Heatmap Direction(Left/Right)	| It changes the Y-axis origin of the heatmap matrix from the Bottom-Left to Top-Left and vice versa	| checked| 
+| Enable Zoom Mode	| It allows the user to zoom in/out of the heat map matrix| 	unchecked| 
+| Is Square Matrix?(Input contact file)	| Allows the user to specify if the input is a Square matrix (a full matrix) or a sparse matrix. If checked, it displays a textbox for the user to specify the matrix resolution.	| unchecked| 
+| Specify Resolution	| It is visible only if Is SquareMatrix? is checked. It allows user specify resolution for the input matrix.| 	NA| 
+| Input contact file	| A text file containing a contact matrix in any of the format described above.	| NA| 
+| Title| Allows user to specify the title of the heatmap	| Heatmap Display| 
+| X-Axis Title	| Allows user to specify the X-Axis title for the  heatmap	| Genome bin Resolution (bp)| 
+| Y-Axis Title	| Allows user to specify the Y-Axis title for the  heatmap	| Genome bin Resolution (bp)| 
+| X min| 	It allows the user to specify the minimum X-axis Tick for the heatmap	| 0| 
+| X max	| It allows the user to specify the maximum X-axis Tick for the heatmap	| 200| 
+| Y min	| It allows the user to specify the minimum Y-axis Tick for the heatmap	| 0| 
+| Y max	| It allows the user to specify the maximum Y-axis Tick for the heatmap	| 200| 
+| X min [Genome Location Equivalent]| 	It shows the genomic position equivalent for the minimum X-axis Tick for the heatmap	| 0| 
+| X max[Genome Location Equivalent]	| It shows the genomic position equivalent for the maximum X-axis Tick for the heatmap| 	8000000| 
+| Y min [Genome Location Equivalent]	|  It shows the genomic position equivalent for the minimum Y-axis Tick for the heatmap	| 0| 
+| Y [Genome Location Equivalent]	| It shows the genomic position equivalent for the maximum Y-axis Tick for the heatmap	| 8000000| 
+| Number of Units detected| 	It shows the number of regions found in the input matrix	| 200| 
+| Number of Missing Units	| It shows the number of gaps or missing regions noted from the input matrix| 	0| 
+| Resolution detected	| It displays the resolution of the input matrix	| 40000| 
+| Initial Start Position	| It shows the minimum genome position observed from the  input matrix| 	0| 
+| Initial End Position	| It shows the maximum genome position  observed from the  input matrix| 	8000000| 
+| Gradient	| An array of Color used as a gradient. One color is used as the bottom gradient and another color is used as the top gradient. Hence, it produces a gradient from one color to the other. The Gradient Colors are explained below	| HOT| 
+| GRADIENT_BLACK_TO_WHITE	| Produces a gradient from black (low) to white (high)	| | 
+| GRADIENT_BLUE_TO_RED	| Produces a gradient from blue (low) to red (high)	| | 
+| GRADIENT_HEAT	| Produces a different gradient for hot things (black, brown, orange, white)| | 	
+| GRADIENT_HOT	| Produces a gradient for hot things (black, red, orange, yellow, white)| | 	
+| GRADIENT_MAROON_TO_GOLD| 	Produces a gradient from maroon (low) to gold (high)	| | 
+| GRADIENT_RAINBOW	| Produces a gradient through the rainbow: violet, blue, green, yellow, orange, red	| | 
+| GRADIENT_RED_TO_GREEN	| Produces a gradient from red (low) to green (high)	| | 
+| GRADIENT_ROY	| Produces a gradient through red, orange, yellow	| | 
+| Data Type	| It determines the type of data to be displayed. The types available are the raw input data, a Tanh of input data, a Pearson correlation of input data, and a Spearman correlation of  the input data.| 	TANH| 
+
 # Identify TAD
 **A .Purpose**\
 To identify Topological Associated domains(TAD) from input contact matrix.
@@ -127,6 +166,17 @@ Access the function from the menu toolbar: `2D-Functions/Identify TAD`.
 **E. Identify TAD GUI**
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/IdentifyTAD.png)
+
+| Field	|  Description	| Default |
+| --- | --- |--- |
+| Input contact file 	| An input file in any of the format described above| 	NA| 
+| Output folder	| Directory to output the comparison report	| NA| 
+| Is SquareMatrix?(Input contact file)	| Allows the user to specify if the input is a Square matrix (a full matrix) or a sparse matrix. If checked, it displays a textbox for the user to specify the matrix resolution.	| unchecked| 
+| Data Resolution	| It is visible only if Is SquareMatrix? is checked. It allows user specify resolution for the input matrix.	| 40000| 
+| Chromosome (optional)	| Allows user to specify the chromosome data	| X| 
+| Run ClusterTAD Algorithm	| The default algorithm used for TAD identification from the input contact Matrix	checked| 
+| Run	| To start the identification process. A progress bar is displayed to show the steps taken by the TAD identification algorithm,.| 	NA| 
+| Stop	| During the identification, if this button is pressed, the program will stop.	| NA| 
 
 
 # Check TAD consistency between two TADs from different methods
