@@ -22,7 +22,7 @@ Access the function from the menu toolbar: `3D-Functions/LorDG-3D Modeller`
 
 | Field	|  Description	|Default|
 | --- | --- | --- |
-| Conversion Factor	| α in the formula d(i,j)=1/(IF(ij)^α), where IF_ij is interaction frequency between i and j. When the field is left blank, the program will search for the best value in the range [0.1-3.0] with a step size of 0.1. Users can also specify a range to search by put 2 numbers separated by a hyphen (e.g. 0.5-1.0). During the searching, the right-top corner of the main screen displays information about the current value being tested. | 	0.5| 
+| Conversion Factor	| α in the formula d(i,j)=1/(IF(ij)^α), where IF(i,j) is interaction frequency between i and j. When the field is left blank, the program will search for the best value in the range [0.1-3.0] with a step size of 0.1. Users can also specify a range to search by put 2 numbers separated by a hyphen (e.g. 0.5-1.0). During the searching, the right-top corner of the main screen displays information about the current value being tested. | 	0.5| 
 | Initial Learning Rate	| Initial learning rate of the optimization. Higher learning rate can speed up the reconstruction process but can cause the process to fail as well	| 1.0| 
 | Max number of Iteration | 	Maximum number of iterations for the optimization| 	2000| 
 | Chromosome	| Chromosome name of the contact matrix in the input. If the input contains contact matrix of the whole genome, leave this field blank.	| X| 
@@ -53,7 +53,7 @@ Access the function from the menu toolbar: `3D-Functions/3DMax-3D Modeller`
 
 | Field	|  Description	|Default|
 | --- | --- | --- |
-| Conversion Factor	| α in the formula d(i,j)=1/(IF(ij)^α), where IF_ij is interaction frequency between i and j. When the field is left blank, the program will search for the best value in the range [0.1-2.0] with a step size of 0.1. Users can also specify a range to search by put 2 numbers separated by a hyphen (e.g. 0.5-1.0). During the searching, the right-top corner of the main screen displays information about the current value being tested. | 	0.5| 
+| Conversion Factor	| α in the formula d(i,j)=1/(IF(ij)^α), where IF(i,j)is interaction frequency between i and j. When the field is left blank, the program will search for the best value in the range [0.1-2.0] with a step size of 0.1. Users can also specify a range to search by put 2 numbers separated by a hyphen (e.g. 0.5-1.0). During the searching, the right-top corner of the main screen displays information about the current value being tested. | 	0.5| 
 | Initial Learning Rate	| Initial learning rate of the optimization. Higher learning rate can speed up the reconstruction process but can cause the process to fail as well	| 1.0| 
 | Max number of Iteration | 	Maximum number of iterations for the optimization| 	2000| 
 | Chromosome	| Chromosome name of the contact matrix in the input. If the input contains contact matrix of the whole genome, leave this field blank.	| X| 
