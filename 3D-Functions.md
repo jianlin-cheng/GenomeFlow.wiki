@@ -20,6 +20,19 @@ Access the function from the menu toolbar: `3D-Functions/LorDG-3D Modeller`
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Lordg.png)
 
+| Field	|  Description	|Default|
+| --- | --- | --- |
+| Conversion Factor	| α in the formula d(i,j)=1/(IF(ij)^α), where IF_ij is interaction frequency between i and j. When the field is left blank, the program will search for the best value in the range [0.1-3.0] with a step size of 0.1. Users can also specify a range to search by put 2 numbers separated by a hyphen (e.g. 0.5-1.0). During the searching, the right-top corner of the main screen displays information about the current value being tested. | 	0.5| 
+| Initial Learning Rate	| Initial learning rate of the optimization. Higher learning rate can speed up the reconstruction process but can cause the process to fail as well	| 1.0| 
+| Max number of Iteration | 	Maximum number of iterations for the optimization| 	2000| 
+| Chromosome	| Chromosome name of the contact matrix in the input. If the input contains contact matrix of the whole genome, leave this field blank.	| X| 
+| Genome ID	| Genome version of the contact matrix in the input.	| hg19| 
+| Is Multiple-Chromosomes Structure?	| if the input contains both inter-and intra-chromosomal contacts data, this checkbox should be checked.	| unchecked | 
+| Length of Chromosomes	| This field contains a list of lengths of chromosomes in increasing order of chromosome names and separated by commas, if “Is Multiple-Chromosomes Structure” is checked. Please note that these lengths should not contain omitted regions (e.g. centromeres) in the input of chromosomes.	| | 
+| Run	| To start the reconstruction process. The main screen displays how models are being formed from initially random models. The information about the reconstruction is displayed in the top-right corner of the main screen. The conversion factor is being used to build model and the current value of the objective function (higher is better). After the reconstruction is finished, the score of the model is displayed in the top-right corner of the main screen (the lower the value is, the better the model is).	| NA| 
+| Stop	| During the reconstruction, if this button is pressed, the program will stop and output the currently best structure. If the program is searching for the best conversion factor, it will stop the searching and use the best-found conversion factor to build models.	| NA| 
+
+
 # 3D model reconstruction by 3DMax
 **A. Purpose**\
 To build 3D chromosomes and genome models
@@ -36,6 +49,20 @@ Access the function from the menu toolbar: `3D-Functions/3DMax-3D Modeller`
 **E. 3DMax GUI**
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/3DMax.png)
+
+
+| Field	|  Description	|Default|
+| --- | --- | --- |
+| Conversion Factor	| α in the formula d(i,j)=1/(IF(ij)^α), where IF_ij is interaction frequency between i and j. When the field is left blank, the program will search for the best value in the range [0.1-2.0] with a step size of 0.1. Users can also specify a range to search by put 2 numbers separated by a hyphen (e.g. 0.5-1.0). During the searching, the right-top corner of the main screen displays information about the current value being tested. | 	0.5| 
+| Initial Learning Rate	| Initial learning rate of the optimization. Higher learning rate can speed up the reconstruction process but can cause the process to fail as well	| 1.0| 
+| Max number of Iteration | 	Maximum number of iterations for the optimization| 	2000| 
+| Chromosome	| Chromosome name of the contact matrix in the input. If the input contains contact matrix of the whole genome, leave this field blank.	| X| 
+| Genome ID	| Genome version of the contact matrix in the input.	| hg19| 
+| Is Multiple-Chromosomes Structure?	| if the input contains both inter-and intra-chromosomal contacts data, this checkbox should be checked.	| unchecked | 
+| Length of Chromosomes	| This field contains a list of lengths of chromosomes in increasing order of chromosome names and separated by commas, if “Is Multiple-Chromosomes Structure” is checked. Please note that these lengths should not contain omitted regions (e.g. centromeres) in the input of chromosomes.	| | 
+| Run	| To start the reconstruction process. The main screen displays how models are being formed from initially random models. The information about the reconstruction is displayed in the top-right corner of the main screen. The conversion factor is being used to build model and the current value of the objective function (higher is better). After the reconstruction is finished, the score of the model is displayed in the top-right corner of the main screen (the lower the value is, the better the model is).	| NA| 
+| Stop	| During the reconstruction, if this button is pressed, the program will stop and output the currently best structure. If the program is searching for the best conversion factor, it will stop the searching and use the best-found conversion factor to build models.	| NA| 
+
 
 # Chromatin loop identification
 **A. Purpose**\
@@ -70,6 +97,16 @@ Access the function from the menu toolbar: `3D-Functions/Model Annotation`
 **E. Model annotation GUI**
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Annotate.png)
+
+| Field	|  Description	|Default|
+| --- | --- | --- |
+| Track file| 	A file in bed format (see executable/track_files for example) to annotate the model	| NA| 
+| Track name	| A unique name associated with the above input file | 	Name of track file| 
+| Is domain or loop?	| Indicate if the track file contains domains or loops. Adjacent domains/loops will be colored in red/blue alternatively. 	| Unchecked| 
+| Choose color| 	To pick a color to label annotation and points overlapped by genomic elements in the track file.| 	Random| 
+| Change color| 	To change color of the corresponding track	| NA| 
+| 	| Checking corresponding track names will display or hidden the content of tracks.	| | 
+
 
 # Gene expression data visualization (a special case of model annotation)
 **A. Purpose**\
