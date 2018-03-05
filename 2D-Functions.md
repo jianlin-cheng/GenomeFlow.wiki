@@ -191,12 +191,13 @@ Method-2 = `/executable/sample_data/TAD_annotation/mESC_TAD_bed/ DI /chr17.bed`.
 
 **C. Output**\
 A report of the consistency of the Method-1 with Method-2. The output reports the following cases:
+
 | Field	|  Description	|
 | --- | --- |
-|Case 1 | The number of Exact TADs found in both Method-1 and Method-2|
-|Case 2 | The number of Sub-TADs that exist between Method-1 and Method-2|
-|Case 3 | The number of Conflicting TADs.|
-|Case 4 | The number of TADs in Method-1 but not found in Method-2|
+| Case 1 | The number of Exact TADs found in both Method-1 and Method-2|
+| Case 2 | The number of Sub-TADs that exist between Method-1 and Method-2|
+| Case 3 | The number of Conflicting TADs.|
+| Case 4 | The number of TADs in Method-1 but not found in Method-2|
 
 **D. Running**\
 Access the function from the menu toolbar: `2D-Functions/Check TAD Consistency`.
@@ -204,5 +205,12 @@ Access the function from the menu toolbar: `2D-Functions/Check TAD Consistency`.
 **E. Check TAD consistency GUI**
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/CheckTAD.png)
+
 | Field	|  Description	|Default|
-| --- | --- |---|
+| --- | --- | --- |
+| Input Method-1 TAD file(.bed) | Browse the .bed format file containing the TADs identified by Method-1 | NA| 
+| Input Method-2 TAD file(.bed)	| Browse the .bed format file containing the TADs identified by Method-2 | NA| 
+| Data Resolution	| The Resolution of the dataset the TADs were identified from.  | 40000 | 
+| Output folder | Directory to output the comparison report	| NA | 
+| Create Report	| Once this button is pressed, a progress bar is displayed to show the steps taken by the TAD identification algorithm,.	| NA | 
+| Stop	| During the check, if this button is pressed, the program will stop.	| NA| 
