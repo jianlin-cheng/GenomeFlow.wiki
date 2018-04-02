@@ -1,7 +1,7 @@
 # Quick Start
 1. Verify that you have installed the [basic dependencies](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation/#basic-dependencies).
 2. (Optional) To use the 1D-Function that provides reference genome indexing, alignment of fastq files and filtering of alignment files, [follow the instructions here for the dependencies download and installation](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation/#1d-functions-dependencies).
-3. Download the latest [GenomeFlow Tools jar]()
+3. Download the latest [GenomeFlow Tools jar](https://github.com/jianlin-cheng/GenomeFlow/releases)
 4. Run GenomeFlow:
    * Windows OS:  Double-Click on the genomeflow.bat script
    * Linux/UNIX based OS:  Execute the script, genomeflow.sh
