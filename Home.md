@@ -1,5 +1,5 @@
 # Welcome to the GenomeFlow wiki!
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/gflow_pipeline.JPG)
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/gf_pipeline_75p.png)
 
 ## What is GenomeFlow?
 
@@ -15,7 +15,9 @@ A **comprehensive graphical tool** to facilitate the entire process of  3D genom
 * Analyze 3D models and integrating them with functional genomics data. 
 
 
-Follow the Tutorial to get started with GenomeFlow
+Follow the links below to get started with GenomeFlow
+* [Installation]
+  * Basic Dependencies
 * [1D-Functions](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions)
   * [Dependencies](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation#1d-functions-dependencies)
 * [2D-Functions](https://github.com/jianlin-cheng/GenomeFlow/wiki/2D-Functions)
