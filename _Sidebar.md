@@ -1,7 +1,9 @@
 # **GenomeFlow**
+* [Introduction](https://github.com/jianlin-cheng/GenomeFlow/wiki#what-is-genomeflow)
+* [Quick Start]
 * [Installation](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation)
 * [Download](https://github.com/jianlin-cheng/GenomeFlow/releases)
-* [Introduction](https://github.com/jianlin-cheng/GenomeFlow/wiki#what-is-genomeflow)
+
 
 # 1D Functions
 * [Create reference genome index ](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions#create-an-index-for-a-reference-genome)
