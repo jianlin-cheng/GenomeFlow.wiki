@@ -3,8 +3,8 @@
 2. (Optional) To use the 1D-Function that provides reference genome indexing, alignment of fastq files and filtering of alignment files, [follow the instructions here for the dependencies download and installation](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation/#1d-functions-dependencies).
 3. Download the latest [GenomeFlow Tools jar](https://github.com/jianlin-cheng/GenomeFlow/releases)
 4. Run GenomeFlow:
-   * Windows OS:  Double-Click on the genomeflow.bat script
-   * Linux/UNIX based OS:  Execute the script, genomeflow.sh
+   * Windows OS:  Double-Click on the `genomeflow.bat` script
+   * Linux/UNIX based OS:  Execute the script, `genomeflow.sh`
 
 # Basic dependencies
 Java 1.7 or 1.8 JDK. (Alternative link for Ubuntu/LinuxMint). Minimum system requirements for running Java can be found at http://java.com/en/download/help/sysreq.xml .<br>
