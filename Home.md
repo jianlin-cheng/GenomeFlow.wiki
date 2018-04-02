@@ -19,4 +19,7 @@ Follow the links below to get started with GenomeFlow
 * [Quick Start](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation#quick-start)
 * [Installation](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation)
   * [Basic Dependencies](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation#basic-dependencies)
-
+*Usage
+ * [1D-Functions](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions)
+ * [2D-Functions](https://github.com/jianlin-cheng/GenomeFlow/wiki/2D-Functions)
+ * [3D-Functions](https://github.com/jianlin-cheng/GenomeFlow/wiki/3D-Functions)
