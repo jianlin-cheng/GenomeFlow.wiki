@@ -1,5 +1,5 @@
 # **GenomeFlow**
-* [Installation](https://github.com/jianlin-cheng/GenomeFlow/wiki/Dependencies)
+* [Installation](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation)
 * [Download](https://github.com/jianlin-cheng/GenomeFlow/releases)
 * [Introduction](https://github.com/jianlin-cheng/GenomeFlow/wiki#what-is-genomeflow)
 
