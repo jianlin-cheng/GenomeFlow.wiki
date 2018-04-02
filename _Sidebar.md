@@ -1,6 +1,6 @@
 # **GenomeFlow**
 * [Introduction](https://github.com/jianlin-cheng/GenomeFlow/wiki#what-is-genomeflow)
-* [Quick Start]
+* [Quick Start](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation#quick-start)
 * [Installation](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation)
 * [Download](https://github.com/jianlin-cheng/GenomeFlow/releases)
 
