@@ -1,27 +1,68 @@
-Please note that GenomeFlow  requires Java: [download Java here](https://java.com/en/download/)
+# Quick Start
+1. Verify that you have installed the [basic dependencies](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation/#basic-dependencies).
+2. (Optional) To use the 1D-Function that provides reference genome indexing, alignment of fastq files and filtering of alignment files, [follow the instructions here for the dependencies download and installation](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation/#1d-functions-dependencies).
+3. Download the latest [GenomeFlow Tools jar]()
+4. Run GenomeFlow:
+   * Windows OS:  Double-Click on the genomeflow.bat script
+   * Linux/UNIX based OS:  Execute the script, genomeflow.sh
 
-#  Installing Java 1.8 JDK
-For Windows/Mac/Linux, the Java 1.8 JDK can be installed from here:
+# Basic dependencies
+Java 1.7 or 1.8 JDK. (Alternative link for Ubuntu/LinuxMint). Minimum system requirements for running Java can be found at http://java.com/en/download/help/sysreq.xml .<br>
+These dependencies support only the `2D-Functions `and `3D-Functions` Tools.
 
-http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+# 1D-Functions Dependencies
+## Operating System (OS)
+The Linux, UNIX, or Mac OS X environment is required in this 1D-Function protocol. <br>
 
-(Alternative) For Ubuntu/Linux
+It is strongly recommended to work under a Mac OS X or a Linux/UNIX-based operating system, such as Ubuntu, Centos/Red Hat, Solaris. <br>
 
-http://tecadmin.net/install-oracle-java-8-jdk-8-ubuntu-via-ppa/
+If you are using a Windows operating system, install Cygwin first. Cygwin is a free software that provides a UNIX-like environment on Windows. The Cygwin install package can be found [here](http://www.cygwin.com/).Once Cygwin is installed, place your work in the Cygwin directory.
 
-# 1D Functions Dependencies
-* The UNIX environment is required in this protocol.
-* It is strongly recommended to work under a UNIX-based operating system, such as Ubuntu, Centos/Red Hat, Solaris, or 
-Mac OS X. 
-* If you are using a Windows operating system, install [Cygwin](http://www.cygwin.com/) first. Cygwin is a free software that provides a UNIX-like environment on Windows. The Cygwin install package can be found [here](http://www.cygwin.com/). Once Cygwin is installed, Place your work in the Cygwin directory
-* Install [Bowtie2](http://bowtie-bio.sourceforge.net/index.shtml) or Install [BWA](http://bio-bwa.sourceforge.net/)
-* Install [Samtools](http://samtools.sourceforge.net/)
-* Pick the specific tool for your OS, and follow the installation instructions for each one of them.
-* We tested on the following versions for each one of the tools: bowtie2-2.3.4-*, bwa-0.7.17, and samtools-1.6
-* You can also download the installation files these tools from this [link](http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/External_Tools/)
-* **Bowtie2 and Cygwin/MinGW**: To use Bowtie2 in Cygwin/MinGW, the absolute path to the input file generated from GenomeFlow might produce a Warning: Could not open read file for some users. Use a relative path to the input file to locate the file by editing the generated GenomeFlow script.
+## Download External Tools
 
+* Download [Bowtie2](http://bowtie-bio.sourceforge.net/index.shtml) **OR** [BWA](http://bio-bwa.sourceforge.net/) for indexing and  alignment creation. 
+* Bowtie2 supports multiple OS, download the version for your OS. That is:
+  * Download bowtie2- version number-macos-x86_64 for MacOS
+  * Download bowtie2- version number- linux-x86_64 for Linux
+  * Download bowtie2- version number- mingw-x86_64 for Mingw/Cygwin
+* Download Samtools (http://samtools.sourceforge.net/)
+* We tested on the following versions for each one of the tools: bowtie2-2.3.4-*, bwa-0.7.17, and samtools-1.6.
+* You can also download the installation files for these tools from [here](http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/External_Tools/)
 
+## Installing External Tools
 
+### Bowtie2
+* Open a Unix Terminal
+* Change directory to the downloaded Bowtie2-* directory. For example:
+  * `cd bowtie2-2.3.4-linux-x86_64`
+* Give executable permission to the binary file. For example:
+  * In Unix based Operating system/ Cygwin/Mingw: `chmod +x bowtie2*`
 
+### BWA
+* Open a Unix Terminal
+* Change directory to the downloaded bwa-* directory. For example:
+  *` cd bwa-0.7.17`
+* Type `make` once you are inside the bwa directory. For example:
+  * `make`
+* This operation produces a binary file: **bwa**
+  * In Unix based Operating system: **bwa**
+  * In Cygwin/Mingw: **bwa.exe**
+* Give executable permission to the binary file. For example:
+  * In Unix based Operating system: `chmod +x bwa`
+  * In Cygwin/Mingw: `chmod +x bwa.exe`
+
+### Samtools
+* Open a Unix Terminal
+* Change directory to the downloaded samtools-* directory. For example:
+  * `cd samtools-1.7`
+* Type `./configure `once you are inside the samtools directory. For example:
+  * `./configure`
+* After configuration is completed, type `make`. For example:
+  * `make`
+* This operation produces a binary file: **samtools**
+  * In Unix based Operating system: **samtools**
+  * In Cygwin/Mingw: **samtools.exe**
+* Give executable permission to the binary file. For example:
+  * In Unix based Operating system: `chmod +x samtools`
+  * In Cygwin/Mingw: `chmod +x samtools.exe`
 
