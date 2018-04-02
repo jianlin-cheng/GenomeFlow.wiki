@@ -34,14 +34,14 @@ If you are using a Windows operating system, install Cygwin first. Cygwin is a f
 ### Bowtie2
 * Open a Unix Terminal
 * Change directory to the downloaded Bowtie2-* directory. For example:
-  * `cd bowtie2-2.3.4-linux-x86_64`
+  * `cd bowtie2-2.3.4-linux-x86_64/`
 * Give executable permission to the binary file. For example:
   * In Unix based Operating system/ Cygwin/Mingw: `chmod +x bowtie2*`
 
 ### BWA
 * Open a Unix Terminal
 * Change directory to the downloaded bwa-* directory. For example:
-  * `cd bwa-0.7.17`
+  * `cd bwa-0.7.17/`
 * Type `make` once you are inside the bwa directory. For example:
   * `make`
 * This operation produces a binary file: **bwa**
@@ -54,7 +54,7 @@ If you are using a Windows operating system, install Cygwin first. Cygwin is a f
 ### Samtools
 * Open a Unix Terminal
 * Change directory to the downloaded samtools-* directory. For example:
-  * `cd samtools-1.7`
+  * `cd samtools-1.7/`
 * Type `./configure `once you are inside the samtools directory. For example:
   * `./configure`
 * After configuration is completed, type `make`. For example:
