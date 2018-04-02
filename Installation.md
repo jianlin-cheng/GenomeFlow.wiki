@@ -1,6 +1,6 @@
 # **Quick Start**
 1. Verify that you have installed the [basic dependencies](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation/#basic-dependencies).
-2. To use the 1D-Function that provides reference genome indexing, alignment of fastq files and filtering of alignment files, [follow the instructions here for the dependencies download and installation](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation/#1d-functions-dependencies). **NOTE: _This step is required only for the 1D-Function tools._**
+2. To use the 1D-Function that provides reference genome indexing, alignment of fastq files and filtering of alignment files, [follow the instructions here for the dependencies download and installation](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation/#1d-functions-dependencies). **NOTE: _This step is required only for the `1D-Functions` tools._**
 3. Download the latest [GenomeFlow Tools jar](https://github.com/jianlin-cheng/GenomeFlow/releases)
 4. Run [GenomeFlow](https://github.com/jianlin-cheng/GenomeFlow/wiki):
    * Windows OS:  double-click the `genomeflow.bat` script
