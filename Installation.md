@@ -16,7 +16,7 @@ A Linux, UNIX, or Mac OS X environment is required to use the 1D-Functions. <br>
 
 It is strongly recommended to work under a Mac OS X or a Linux/UNIX-based operating system, such as Ubuntu, Centos/Red Hat, Solaris. <br>
 
-If you are using a Windows operating system, install Cygwin first. Cygwin is a free software that provides a UNIX-like environment on Windows. The Cygwin install package can be found [here](http://www.cygwin.com/).Once Cygwin is installed, place your work in the Cygwin directory.
+If you are using a Windows operating system, install Cygwin first. Cygwin is a free software that provides a UNIX-like environment on Windows. The Cygwin install package can be found [here](http://www.cygwin.com/). Once Cygwin is installed, place your work in the Cygwin directory.
 
 ## Download External Tools
 
