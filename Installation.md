@@ -1,16 +1,16 @@
-# Quick Start
+# **Quick Start**
 1. Verify that you have installed the [basic dependencies](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation/#basic-dependencies).
-2. To use the 1D-Function that provides reference genome indexing, alignment of fastq files and filtering of alignment files, [follow the instructions here for the dependencies download and installation](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation/#1d-functions-dependencies). (_Optional for other functions_) 
+2. To use the 1D-Function that provides reference genome indexing, alignment of fastq files and filtering of alignment files, [follow the instructions here for the dependencies download and installation](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation/#1d-functions-dependencies). **NOTE: _This step is required only for the 1D-Function tools._**
 3. Download the latest [GenomeFlow Tools jar](https://github.com/jianlin-cheng/GenomeFlow/releases)
 4. Run [GenomeFlow](https://github.com/jianlin-cheng/GenomeFlow/wiki):
    * Windows OS:  double-click the `genomeflow.bat` script
    * Linux/UNIX based OS:  execute the script, `genomeflow.sh`
 
-# Basic dependencies
+# **Basic dependencies**
 Java 1.7 or 1.8 JDK. (Alternative link for Ubuntu/LinuxMint). Minimum system requirements for running Java can be found at http://java.com/en/download/help/sysreq.xml .<br>
 These dependencies support only the `2D-Functions `and `3D-Functions` Tools.
 
-# 1D-Functions Dependencies
+# **1D-Functions Dependencies**
 ## Operating System (OS)
 A Linux, UNIX, or Mac OS X environment is required to use the 1D-Functions. <br>
 
