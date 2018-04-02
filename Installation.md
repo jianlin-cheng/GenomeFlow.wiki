@@ -41,7 +41,7 @@ If you are using a Windows operating system, install Cygwin first. Cygwin is a f
 ### BWA
 * Open a Unix Terminal
 * Change directory to the downloaded bwa-* directory. For example:
-  *` cd bwa-0.7.17`
+  * `cd bwa-0.7.17`
 * Type `make` once you are inside the bwa directory. For example:
   * `make`
 * This operation produces a binary file: **bwa**
