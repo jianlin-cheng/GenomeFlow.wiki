@@ -220,12 +220,20 @@ A medium input file format with 11 columns that can be used to create a .hic fil
 The generated input medium file format file for the input test datasets can be downloaded from the link below:
 
 1. MiSeq GM12878 in-situ files:
-* Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/GenomeFlow_Miseq_formatted.bowtie2.input
-* Bwa:http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/GenomeFlow_Miseq_formatted.bwa.input
+* Bowtie2: <br>
+  * Go to http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/
+  * Download/Save the GenomeFlow_Miseq_formatted.bowtie2.input file
+* Bwa:
+  * Go to http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/
+  * Download/Save the GenomeFlow_Miseq_formatted.bwa.input file
 
 2. GM06990 Cell line:
-* Bowtie2:http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GenomeFlow_formatted.bowtie2.input
-* Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GenomeFlow_formatted.bwa.input
+* Bowtie2:
+  * Go to http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/
+  * Download/Save the GenomeFlow_formatted.bowtie2.input
+* Bwa: 
+  * Go to http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/
+  * Download/Save the GenomeFlow_formatted.bwa.input
 
 **G. Running**
 
@@ -278,12 +286,20 @@ An input [Medium file format](https://github.com/jianlin-cheng/GenomeFlow/wiki/D
 The generated input medium file format file for the input  test datasets can be downloaded from the link below:
 
 1. MiSeq GM12878 in-situ files:
-* Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/GenomeFlow_Miseq_formatted.bowtie2.input
-* Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/GenomeFlow_Miseq_formatted.bwa.input
+* Bowtie2: <br>
+  * Go to http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/
+  * Download/Save the GenomeFlow_Miseq_formatted.bowtie2.input file
+* Bwa:
+  * Go to http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/
+  * Download/Save the GenomeFlow_Miseq_formatted.bwa.input file
 
 2. GM06990 Cell line:
-* Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GenomeFlow_formatted.bowtie2.input
-* Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GenomeFlow_formatted.bwa.input
+* Bowtie2:
+  * Go to http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/
+  * Download/Save the GenomeFlow_formatted.bowtie2.input
+* Bwa: 
+  * Go to http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/
+  * Download/Save the GenomeFlow_formatted.bwa.input
 
 **G. Running**
 
