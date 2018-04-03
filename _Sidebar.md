@@ -5,14 +5,14 @@
 * [Download](https://github.com/jianlin-cheng/GenomeFlow/releases)
 
 
-# 1D Functions
+# 1D Functions tools
 * [Create reference genome index ](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions#create-an-index-for-a-reference-genome)
  * [Mapping the raw  FASTQ files](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions#mapping-the-raw-single-or-pair-read-fastq-files)
 * [Filter a BAM alignment file](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions#filter-a-bam-alignment-file)
 * [Convert a BAM file to Medium file format](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions#convert-a-bam-file-to-a-hic-input-file-medium-file-format)
 * [HiC-Express](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions#hic-express)
 
-# 2D-Functions
+# 2D-Functions tools
 * [Convert mapped Hi-C reads to .hic file](https://github.com/jianlin-cheng/GenomeFlow/wiki/2D-Functions#convert-mapped-hi-c-reads-to-hic-file)
 * [Extract contact matrices from .hic file](https://github.com/jianlin-cheng/GenomeFlow/wiki/2D-Functions#extract-contact-matrices-from-a-hic-file)
 * [Normalize a contact matrices](https://github.com/jianlin-cheng/GenomeFlow/wiki/2D-Functions#normalize-an-unnormalized-hic-contact-matrices)
@@ -21,7 +21,7 @@
 * [Check TAD consistency](https://github.com/jianlin-cheng/GenomeFlow/wiki/2D-Functions#check-tad-consistency-between-two-tads-from-different-methods)
 
 
-# 3D-Functions
+# 3D-Functions tools
 * [3D model reconstruction by LorDG](https://github.com/jianlin-cheng/GenomeFlow/wiki/3D-Functions#3d-model-reconstruction-by-lordg)
 * [3D model reconstruction by 3DMax](https://github.com/jianlin-cheng/GenomeFlow/wiki/3D-Functions#3d-model-reconstruction-by-3dmax)
 * [Chromatin loop identification](https://github.com/jianlin-cheng/GenomeFlow/wiki/3D-Functions#chromatin-loop-identification)
