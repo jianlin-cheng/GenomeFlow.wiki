@@ -2,7 +2,7 @@
   <img src="http://sysbio.rnet.missouri.edu/bdm_download/github/Gflow_splash.jpg">
 </p>
 
-# 3D model reconstruction by LorDG
+# **3D model reconstruction by LorDG**
 
 **A. Purpose**\
 To build 3D chromosomes and genome models
@@ -33,7 +33,7 @@ Access the function from the menu toolbar: `3D-Functions/LorDG-3D Modeler`
 | Stop	| During the reconstruction, if this button is pressed, the program will stop and output the currently best structure. If the program is searching for the best conversion factor, it will stop the searching and use the best-found conversion factor to build models.	| NA| 
 
 
-# 3D model reconstruction by 3DMax
+# **3D model reconstruction by 3DMax**
 **A. Purpose**\
 To build 3D chromosomes and genome models
 
@@ -64,15 +64,15 @@ Access the function from the menu toolbar: `3D-Functions/3DMax-3D Modeler`
 | Stop	| During the reconstruction, if this button is pressed, the program will stop and output the currently best structure. If the program is searching for the best conversion factor, it will stop the searching and use the best-found conversion factor to build models.	| NA| 
 
 
-# Chromatin loop identification
+# **Chromatin loop identification**
 **A. Purpose**\
 To identify chromatin loop in 3D models
 
 **B. Input**\
-A 3D model in .gss format.
+A 3D model in [.gss format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#genome-scale-system-gss-file-format).
 
 **C. Output**\
-A list of chromatin loops in a bed format file (optional) and highlighted in the 3D model
+A list of chromatin loops in a `_.bed_ format file` (optional) and highlighted in the 3D model
 
 **D. Running**\
 Access the function from the menu toolbar: 3D-Functions/Loop Detection
@@ -81,15 +81,15 @@ Access the function from the menu toolbar: 3D-Functions/Loop Detection
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Loop.png)
 
-# Model annotation
+# **Model annotation**
 **A. Purpose**\
 To annotate 3D models with genomic elements
 
 **B. Input**\
-A 3D model (e.g. in `executable/sample_data/models`) and genomic elements in bed format files (e.g. in executable/track_files)
+A 3D model (e.g. in `executable/sample_data/models`) and genomic elements in _.bed_ format files (e.g. in executable/track_files)
 
 **C. Output**\
-3D model is annotated with data from bed format files
+3D model is annotated with data from _.bed_ format files
 
 **D. Running**\
 Access the function from the menu toolbar: `3D-Functions/Model Annotation`
@@ -108,7 +108,12 @@ Access the function from the menu toolbar: `3D-Functions/Model Annotation`
 | 	| Checking corresponding track names will display or hidden the content of tracks.	| | 
 
 
-# Gene expression data visualization (a special case of model annotation)
+**E. Model annotation GUI**
+
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/GeneExpression.png)
+
+
+# **Gene expression data visualization (a special case of model annotation)**
 **A. Purpose**\
 To display gene expression level along a 3D model
 
@@ -127,17 +132,13 @@ Expression levels of genes/probes are annotated in the 3D model. Usually, the GC
 **D. Running**\
 Access the function from the menu toolbar: `3D-Functions/Model Annotation`. A GCT file must be filled in the “Track File” field.
 
-**E. Model annotation GUI**
 
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/GeneExpression.png)
-
-
-# Comparing 2 models
+# **Comparing 2 models**
 **A. Purpose**\
 To superimpose and compare two 3D-models in [GSS format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#genome-scale-system-gss-file-format).
 
 **B. Input**\
-Two chromosome models in GSS format. 
+Two chromosome models in [GSS format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#genome-scale-system-gss-file-format). 
 
 **C. Output**\
 The two models are scaled, superimposed and visualized. Spearman’s correlation and RMSE between pairwise distances of the two models are calculated.
