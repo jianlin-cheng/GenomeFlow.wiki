@@ -2,20 +2,24 @@
   <img src="http://sysbio.rnet.missouri.edu/bdm_download/github/Gflow_splash.jpg">
 </p>
 
-# Convert mapped Hi-C reads to .hic file
+# **Convert mapped Hi-C reads to .hic file**
 
 **A. Purpose** \
 To create a binary [hic](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#hic-file) format file containing contact matrices at different resolutions and normalized by different methods from a text file describing mapped Hi-C reads
 
 **B.Test Data**\
-Five formats are acceptable: short format, short format with score, medium format, long format and 4DN DCIC format. These formats are described [here](). <br><br>
+Five formats are acceptable: short format, short format with score, medium format, long format and 4DN DCIC format. These formats are described [here](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format). <br><br>
 A sample file is:  `executable/sample_data/GSM1551688_HIC143_merged_nodups.zip` (unzip it before use).<br>
 Another set of test data is the GM06990 cell line data. This can be downloaded from the link below:
 
 1. GM06990 Cell line:
 
-* Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GenomeFlow_formatted.bowtie2.input
-* Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GenomeFlow_formatted.bwa.input
+* Bowtie2: 
+  * Go to http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/
+  * Download/Save the GenomeFlow_formatted.bowtie2.input file
+* Bwa: 
+  * Go to http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/
+  * Download/Save the GenomeFlow_formatted.bwa.input file
 
 **C. Output**\
 A binary [.hic](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#hic-file) file containing contact matrices 
@@ -25,20 +29,20 @@ Access the function from the menu toolbar: `2D-Functions/Convert to HiC`
 
 **E. Convert mapped Hi-C reads to .hic file GUI**
 
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/CreateHic.png)
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/CreateHic1.png)
 
 | Field	|  Description	| Default |
 | --- | --- |--- |
-| Input file |	A text file describes mapped Hi-C reads (format described above) |	NA |
+| Input file |	A text file that contains the mapped Hi-C reads (format described above) |	NA |
 | Genome ID |	Version genome of Hi-C data	| hg19 |
-| Output File |	 A name of the output hic format file |	NA |
+| Output Directory |	The output directory path to output the generated hic format file.  An example output filename is **GenomeFlow_Convert_1521343280452.hic** |	NA |
 | Contact Threshold	| Number of interaction threshold for contacts to be used in creating contact matrices. |  0 |
 | MAPQ Score Threshold	| Mapping quality score threshold for reads to be considered in creating contact matrices.| 0 |
 | Chromosomes	| Chromosomes for which their contact matrices need to be created. When left blank, all chromosomes will be considered. Chromosomes must be separated by a comma (,).	| All (when left blank)  |
 | Resolutions	| List of resolutions of contact matrices to be created. Resolutions are separated by a comma (,)	| 2500000, 1000000, 500000, 250000, 100000, 50000, 25000,10000,5000 |
 | Restriction Site File |	Each line starts with a chromosome number followed by positions of restriction sites on that chromosome, in numeric order, and ending with the size of the chromosome. When provided, 8 additional fragment-delimited resolutions are added: 500f, 250f, 100f, 50f, 20f, 5f, 2f, 1f	| blank |
 
-# Extract contact matrices from a hic file
+#** Extract contact matrices from a hic file**
 
 **A. Purpose**\
 To extract a contact matrix from a [hic file ](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#hic-file) into a [sparse matrix format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sparse-contact-matrix) in a text file.
