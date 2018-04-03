@@ -115,7 +115,7 @@ The generated bowtie2 and bwa alignment BAM file can be downloaded from the link
 | Choose tool to use	 | Two options are made available for indexing. Select [bwa ](http://bio-bwa.sourceforge.net/)or [ Bowtie2](http://bowtie-bio.sourceforge.net/index.shtml).   <br> **Important** : Only select the tool which was used to generate the reference genome Index. bwa can only be used to map generated bwa index files, and bowtie2 can only be used to map generated bowtie2 index files. |	bwa |
 | Binary file	| Browse and select the binary file for the chosen tool. <br>`Bwa`: Select the `bwa` binary you compiled from bwa-* directory. <br> `Bowtie2`: Select the `bowtie2` binary file to align from the bowtie2-* directory 	| NA |
 | Number of threads	| This Option is available only for the bowtie2-biuild indexer, Specify the number of threads to use for this task. More threads means less processing time taken. |	8 |
-| Samtools binary file	| SAMtools is a collection of tools for manipulating and analyzing SAM and BAM alignment files. Using these tools together allows you to get from alignments in SAM format. <br> Browse and select the `samtools` binary file | 	NA |
+| Samtools binary file	| SAMtools is a collection of tools for manipulating and analyzing SAM and BAM alignment files. Using these tools together allows you to get from alignments in SAM format. <br> Browse and select the `samtools` binary file from the samtools-* directory. | 	NA |
 | Generate Scripts	| This button generates a shell script (.sh) that can be executed in a UNIX terminal by the user.  | |	
 
 
@@ -155,7 +155,7 @@ A BAM binary format (. bam) named bowtie2_mapped.filtered.bam for bowtie2 and bw
 
 **F. Test Data Output**
 
-The generated filtered bowtie2 and bwa alignment BAM file can be downloaded from the link below for the MiSeq GM12878 in-situ test data
+The generated filtered bowtie2 and bwa alignment BAM file can be downloaded from the link below for the MiSeq GM12878 in-situ and GM06990 Cell line test datasets
 
 1. MiSeq GM12878 in-situ files:
 * Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bowtie2_Miseq_mapped.filtered.bam
@@ -180,25 +180,25 @@ The generated filtered bowtie2 and bwa alignment BAM file can be downloaded from
 | --- | --- |--- |
 | Created .bam file | Select the BAM file generated using either [bwa ](http://bio-bwa.sourceforge.net/)or [ Bowtie2](http://bowtie-bio.sourceforge.net/index.shtml). Select the BAM file named bwa_mapped.bam for bwa and BAM file named bowtie2_mapped.bam for bowtie2 |	NA |
 | Output Directory	| The output directory path to output the script	 | NA |
-| Samtools binary file | [Samtools](http://samtools.sourceforge.net/) is a collection of tools for manipulating and analyzing [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) and [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) alignment files. Using these tools together allows you to get from alignments in [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) format. Browse and select the samtools binary file |	NA |
-| [Samtools](http://samtools.sourceforge.net/)  Flag (-F)	| samtools allows you to sort based on certain flags that are specified on [page 5 on the SAM format specification](http://samtools.github.io/hts-specs/SAMv1.pdf) | 0x4 |
-| [Samtools](http://samtools.sourceforge.net/) MAPQ (-q) |	An integer value to Skip alignments with MAPQ smaller than INT. The lowest score is a mapping quality of zero, or mq0 for short. The reads map to multiple places on the genome, and we can't be sure of where the reads originated. To improve the quality of our data, we can remove these low quality reads. Generally, we select reads with MAPQ > 1.|	1 |
+| Samtools binary file | [`Samtools`](http://samtools.sourceforge.net/) is a collection of tools for manipulating and analyzing [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) and [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) alignment files. Using these tools together allows you to get from alignments in [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) format. <br>Browse and select the `samtools` binary file from the samtools-* directory.|	NA |
+| [Samtools](http://samtools.sourceforge.net/)  Flag (-F)	| `samtools` allows you to sort based on certain flags that are specified on [page 5 on the SAM format specification](http://samtools.github.io/hts-specs/SAMv1.pdf) | 0x4 |
+| [Samtools](http://samtools.sourceforge.net/) MAPQ (-q) |	An integer value to Skip alignments with MAPQ smaller than _INT_. The lowest score is a mapping quality of zero, or **mq0 **for short. The reads map to multiple places on the genome, and we can't be sure of where the reads originated. To improve the quality of our data, we can remove these low quality reads.<br> **Generally, we select reads with MAPQ > 1**.|	1 |
 | Generate Scripts	| This button generates a shell script (.sh) that can be executed in a UNIX terminal by the user.  This script contains the  basic parameters required by each tool for filtering. | |	
 
 
 ***
 
-# Convert a BAM file to a HiC input file (Medium file format)
+# **Convert a BAM file to a HiC input file**
 
 **A. Purpose**
-To generate a [medium file format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#medium-format) , a text file describing mapped Hi-C reads that can be used as input to create a [.hic](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#hic-file) file. A hic format file is a binary file containing contact matrices at different resolutions and normalized by different methods. 
+To generate a HiC input file format in  [medium file format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#medium-format) , a text file describing mapped Hi-C reads that can be used as input to create a [_.hic_](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#hic-file) file. A hic format file is a binary file containing contact matrices at different resolutions and normalized by different methods. 
 
 **B. Input**
 A filtered [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) alignment file. e.g bwa_mapped.filtered.bam
 
 **C. Test Data**
 
-The generated filtered bowtie2 and bwa alignment BAM file for the MiSeq GM12878 in-situ test data can be downloaded from the link below: 
+The generated filtered bowtie2 and bwa alignment BAM file for the MiSeq GM12878 in-situ and GM06990 Cell line test datasets can be downloaded from the link below: 
 
 1.MiSeq GM12878 in-situ files:
 * Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/MiSeq_GM12878/bowtie2_Miseq_mapped.filtered.bam
@@ -240,9 +240,9 @@ The generated input medium file format file for the input test datasets can be d
 
 | Field	|  Description	| Default |
 | --- | --- |--- |
-| Created .bam file |	Select the [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) file generated from the filtering. By default, bwa filtered [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file)file is named bwa_mapped.filtered.bam and bowtie2 filtered BAM file is named bowtie2_mapped.filtered.bam	| NA |
+| Created .bam file |	Select the [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) file generated from the filtering.<br><br> By default, bwa filtered [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file)file is named _bwa_mapped.filtered.bam_ and bowtie2 filtered BAM file is named _bowtie2_mapped.filtered.bam_	| NA |
 | Output Directory |	The output directory path to output the script	| NA |
-| Samtools binary file | [Samtools](http://samtools.sourceforge.net/) is a collection of tools for manipulating and analyzing [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) and [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) alignment files. Using these tools together allows you to get from alignments in [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) format. Browse and select the samtools binary file |	NA |
+| Samtools binary file | [`Samtools`](http://samtools.sourceforge.net/) is a collection of tools for manipulating and analyzing [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) and [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) alignment files. Using these tools together allows you to get from alignments in [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) format. <br>Browse and select the `samtools` binary file from the samtools-* directory |	NA |
 | Generate Scripts	| This button generates a shell script (.sh) that can be executed in a UNIX terminal by the user. | |	
 
 ***
