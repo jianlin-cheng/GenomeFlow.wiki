@@ -14,7 +14,7 @@ A contact matrix in[ sparse matrix format](https://github.com/jianlin-cheng/Geno
 3D models in [.gss](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#genome-scale-system-gss-file-format) format file and [.pdb](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#protein-data-bank-pdb-file-format) format file
 
 **D. Running**
-Access the function from the menu toolbar: `3D-Functions/LorDG-3D Modeller`
+Access the function from the menu toolbar: `3D-Functions/LorDG-3D Modeler`
 
 **E. LorDG GUI**
 
@@ -22,14 +22,14 @@ Access the function from the menu toolbar: `3D-Functions/LorDG-3D Modeller`
 
 | Field	|  Description	|Default|
 | --- | --- | --- |
-| Conversion Factor	| α in the formula d(i,j)=1/(IF(ij)^α), where IF(i,j) is interaction frequency between i and j. When the field is left blank, the program will search for the best value in the range [0.1-3.0] with a step size of 0.1. Users can also specify a range to search by put 2 numbers separated by a hyphen (e.g. 0.5-1.0). During the searching, the right-top corner of the main screen displays information about the current value being tested. | 	0.5| 
+| Conversion Factor	| α in the formula d(i,j)=1/(IF(ij)^α), where IF(i,j) is interaction frequency between i and j. When the field is left blank, the program will search for the best value in the range [0.1-3.0]with a step size of 0.1. Users can also specify a range to search for by putting two numbers separated  by a hyphen (e.g. 0.5-1.0). During the searching, the right-top corner of the main screen displays information about the current value being tested. | 	0.5| 
 | Initial Learning Rate	| Initial learning rate of the optimization. Higher learning rate can speed up the reconstruction process but can cause the process to fail as well	| 1.0| 
-| Max number of Iteration | 	Maximum number of iterations for the optimization| 	2000| 
+| Max Number of Iterations | 	Maximum number of iterations for the optimization| 	2000| 
 | Chromosome	| Chromosome name of the contact matrix in the input. If the input contains contact matrix of the whole genome, leave this field blank.	| X| 
 | Genome ID	| Genome version of the contact matrix in the input.	| hg19| 
 | Is Multiple-Chromosomes Structure?	| if the input contains both inter-and intra-chromosomal contacts data, this checkbox should be checked.	| unchecked | 
 | Length of Chromosomes	| This field contains a list of lengths of chromosomes in increasing order of chromosome names and separated by commas, if “Is Multiple-Chromosomes Structure” is checked. Please note that these lengths should not contain omitted regions (e.g. centromeres) in the input of chromosomes.	| | 
-| Run	| To start the reconstruction process. The main screen displays how models are being formed from initially random models. The information about the reconstruction is displayed in the top-right corner of the main screen. The conversion factor is being used to build model and the current value of the objective function (higher is better). After the reconstruction is finished, the score of the model is displayed in the top-right corner of the main screen (the lower the value is, the better the model is).	| NA| 
+| Run	| To start the reconstruction process. The main screen displays how new models are being formed from initially random models. The information about the reconstruction is displayed in the top-right corner of the main screen. The conversion factor is being used to build the model and the current value of the objective function (higher is better). After the reconstruction is finished, the score of the model is displayed in the top-right corner of the main screen (the lower the value is, the better the model is).	| NA| 
 | Stop	| During the reconstruction, if this button is pressed, the program will stop and output the currently best structure. If the program is searching for the best conversion factor, it will stop the searching and use the best-found conversion factor to build models.	| NA| 
 
 
@@ -44,7 +44,7 @@ A contact matrix in[ sparse matrix format](https://github.com/jianlin-cheng/Geno
 3D models in [.gss](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#genome-scale-system-gss-file-format) format file and [.pdb](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#protein-data-bank-pdb-file-format) format file
 
 **D Running**\
-Access the function from the menu toolbar: `3D-Functions/3DMax-3D Modeller`
+Access the function from the menu toolbar: `3D-Functions/3DMax-3D Modeler`
 
 **E. 3DMax GUI**
 
@@ -53,14 +53,14 @@ Access the function from the menu toolbar: `3D-Functions/3DMax-3D Modeller`
 
 | Field	|  Description	|Default|
 | --- | --- | --- |
-| Conversion Factor	| α in the formula d(i,j)=1/(IF(ij)^α), where IF(i,j)is interaction frequency between i and j. When the field is left blank, the program will search for the best value in the range [0.1-2.0] with a step size of 0.1. Users can also specify a range to search by put 2 numbers separated by a hyphen (e.g. 0.5-1.0). During the searching, the right-top corner of the main screen displays information about the current value being tested. | 	0.5| 
+| Conversion Factor	| α in the formula d(i,j)=1/(IF(ij)^α), where IF(i,j)is interaction frequency between i and j. When the field is left blank, the program will search for the best value in the range [0.1-2.0] with a step size of 0.1. Users can also specify a range to search for by putting two numbers separated by a hyphen (e.g. 0.5-1.0). During the search, the right-top corner of the main screen displays information about the current value being tested. | 	0.5| 
 | Initial Learning Rate	| Initial learning rate of the optimization. Higher learning rate can speed up the reconstruction process but can cause the process to fail as well	| 1.0| 
-| Max number of Iteration | 	Maximum number of iterations for the optimization| 	2000| 
+| Max Number of Iterations | 	Maximum number of iterations for the optimization| 	2000| 
 | Chromosome	| Chromosome name of the contact matrix in the input. If the input contains contact matrix of the whole genome, leave this field blank.	| X| 
 | Genome ID	| Genome version of the contact matrix in the input.	| hg19| 
 | Is Multiple-Chromosomes Structure?	| if the input contains both inter-and intra-chromosomal contacts data, this checkbox should be checked.	| unchecked | 
 | Length of Chromosomes	| This field contains a list of lengths of chromosomes in increasing order of chromosome names and separated by commas, if “Is Multiple-Chromosomes Structure” is checked. Please note that these lengths should not contain omitted regions (e.g. centromeres) in the input of chromosomes.	| | 
-| Run	| To start the reconstruction process. The main screen displays how models are being formed from initially random models. The information about the reconstruction is displayed in the top-right corner of the main screen. The conversion factor is being used to build model and the current value of the objective function (higher is better). After the reconstruction is finished, the score of the model is displayed in the top-right corner of the main screen (the lower the value is, the better the model is).	| NA| 
+| Run	| To start the reconstruction process. The main screen displays how new models are being formed from initially random models. The information about the reconstruction is displayed in the top-right corner of the main screen. The conversion factor being used to build model and the current value of the objective function (higher is better). After the reconstruction is finished, the score of the model is displayed in the top-right corner of the main screen (the lower the value is, the better the model is).	| NA| 
 | Stop	| During the reconstruction, if this button is pressed, the program will stop and output the currently best structure. If the program is searching for the best conversion factor, it will stop the searching and use the best-found conversion factor to build models.	| NA| 
 
 
@@ -69,7 +69,7 @@ Access the function from the menu toolbar: `3D-Functions/3DMax-3D Modeller`
 To identify chromatin loop in 3D models
 
 **B. Input**\
-A 3D model to visualize
+A 3D model in .gss format.
 
 **C. Output**\
 A list of chromatin loops in a bed format file (optional) and highlighted in the 3D model
