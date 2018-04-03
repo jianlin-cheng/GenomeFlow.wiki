@@ -7,7 +7,7 @@
 
 # 1D Functions tools
 * [Create reference genome index ](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions#create-an-index-for-a-reference-genome)
- * [Map raw  FASTQ files](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions#mapping-the-raw-single-or-pair-read-fastq-files)
+ * [Mapping raw  FASTQ files](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions#mapping-the-raw-single-or-pair-read-fastq-files)
 * [Filter a BAM alignment file](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions#filter-a-bam-alignment-file)
 * [Convert a BAM file to Medium file format](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions#convert-a-bam-file-to-a-hic-input-file-medium-file-format)
 * [HiC-Express](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions#hic-express)
