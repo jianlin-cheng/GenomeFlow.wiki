@@ -42,7 +42,8 @@ Access the function from the menu toolbar: `2D-Functions/Convert to HiC`
 | Resolutions	| List of resolutions of contact matrices to be created. Resolutions are separated by a comma (,)	| 2500000, 1000000, 500000, 250000, 100000, 50000, 25000,10000,5000 |
 | Restriction Site File |	Each line starts with a chromosome number followed by positions of restriction sites on that chromosome, in numeric order, and ending with the size of the chromosome. When provided, 8 additional fragment-delimited resolutions are added: 500f, 250f, 100f, 50f, 20f, 5f, 2f, 1f	| blank |
 
-#** Extract contact matrices from a hic file**
+
+# **Extract contact matrices from a hic file**
 
 **A. Purpose**\
 To extract a contact matrix from a [hic file ](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#hic-file) into a [sparse matrix format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sparse-contact-matrix) in a text file.
@@ -58,7 +59,7 @@ Access the function from the menu toolbar: `2D-Functions/Extract HiC`
 
 **E. Extract contact matrices from a hic file GUI**
 
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/Extractfile.png)
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/Extractfile1.png)
 
 | Field	|  Description	| Default |
 | --- | --- |--- |
@@ -70,11 +71,12 @@ Access the function from the menu toolbar: `2D-Functions/Extract HiC`
 | To	| End of a fragment (to extract its contact matrix). When From and To are left blank, the whole chromosome is considered.|	Blank|
 | Resolution	| List of resolutions of contact matrices in the hic file |	NA |
 |Normalization|	List of normalization methods used to normalize contact matrices	|NA|
-|Extract Contac Data|	Click this button to initiate extracting contact data|	NA|
+|Output Directory | The output directory path to output the extracted data. An example filename for the generated file is **GenomeFlow_Extract_1521577159643.txt** | |
+|Extract Contact Data|	Click this button to initiate extracting contact data|	NA|
 
 
 
-# Normalize an unnormalized HiC contact matrices 
+# **Normalize an unnormalized HiC contact matrices** 
 **A. Purpose**\
 To normalize a un-normalized contact matrices in sparse matrix format.
 
@@ -84,7 +86,7 @@ A contact matrix in [sparse matrix format](https://github.com/jianlin-cheng/Geno
 **C. Output**\
 A normalized contact matrix in sparse matrix format. The matrix is normalized by the Iterative Correction and Eigenvector decomposition (ICE) method 
 
-**D. Running**\ 
+**D. Running** <br> 
 Access the function from the menu toolbar: `2D-Functions/Normalized HiC Data`
 
 **E. Normalize an unnormalized HiC contact matrices GUI**
@@ -117,43 +119,63 @@ Access the function from the menu toolbar: 2D-Functions/Visualize Dataset.
 
 | Field	|  Description	| Default |
 | --- | --- |--- |
-| Draw Title	| It shows or hides the Heatmap title	| checked| 
-| Draw Legend| 	It shows or hides the color legend	| checked| 
-| Draw X-Axis Title	| It shows or hides the X-axis title label on the 2D display window	| checked| 
-| Draw X-Axis Ticks	| It shows or hides the X-axis ticks label on the 2D display window| 	checked| 
-| Draw Y-Axis Title| 	It shows or hides the Y-axis title label on the 2D display window| 	checked| 
-| Draw Y-Axis Ticks	| It shows or hides the Y-axis ticks label on the 2D display window| 	checked| 
-| Heatmap Direction(Left/Right)	| It changes the Y-axis origin of the heatmap matrix from the Bottom-Left to Top-Left and vice versa	| checked| 
-| Enable Zoom Mode	| It allows the user to zoom in/out of the heat map matrix| 	unchecked| 
-| Is Square Matrix?(Input contact file)	| Allows the user to specify if the input is a Square matrix (a full matrix) or a sparse matrix. If checked, it displays a textbox for the user to specify the matrix resolution.	| unchecked| 
-| Specify Resolution	| It is visible only if Is SquareMatrix? is checked. It allows user specify resolution for the input matrix.| 	NA| 
+| Draw Title	| Shows or hides the Heatmap title	| checked| 
+| Draw Legend| 	Shows or hides the color legend	| checked| 
+| Draw X-Axis Title	| Shows or hides the X-axis title label on the 2D display window	| checked| 
+| Draw X-Axis Ticks	| Shows or hides the X-axis ticks label on the 2D display window| 	checked| 
+| Draw Y-Axis Title| Shows or Hides the Y-axis title label on the 2D display window| 	checked| 
+| Draw Y-Axis Ticks	|  Shows or Hides the Y-axis ticks label on the 2D display window| 	checked| 
+| Heatmap Direction(Left/Right)	| Changes the Y-axis origin of the heatmap matrix from the Bottom-Left to Top-Left and vice versa	| checked| 
+| Enable Zoom Mode	| Allows the user to zoom in/out of the heat map matrix| 	unchecked| 
+| Is Square Matrix?(Input contact file)	| Allows the user to specify if the input is a Square matrix (a full matrix) or a sparse matrix. If checked, Displays a textbox for the user to specify the matrix resolution.	| unchecked| 
+| Specify Resolution	| Visible only if Is SquareMatrix? is checked. It allows user specify resolution for the input matrix.| 	NA| 
 | Input contact file	| A text file containing a contact matrix in any of the format described above.	| NA| 
 | Title| Allows user to specify the title of the heatmap	| Heatmap Display| 
 | X-Axis Title	| Allows user to specify the X-Axis title for the  heatmap	| Genome bin Resolution (bp)| 
 | Y-Axis Title	| Allows user to specify the Y-Axis title for the  heatmap	| Genome bin Resolution (bp)| 
 | X min| 	It allows the user to specify the minimum X-axis Tick for the heatmap	| 0| 
-| X max	| It allows the user to specify the maximum X-axis Tick for the heatmap	| 200| 
-| Y min	| It allows the user to specify the minimum Y-axis Tick for the heatmap	| 0| 
-| Y max	| It allows the user to specify the maximum Y-axis Tick for the heatmap	| 200| 
-| X min [Genome Location Equivalent]| 	It shows the genomic position equivalent for the minimum X-axis Tick for the heatmap	| 0| 
-| X max[Genome Location Equivalent]	| It shows the genomic position equivalent for the maximum X-axis Tick for the heatmap| 	8000000| 
-| Y min [Genome Location Equivalent]	|  It shows the genomic position equivalent for the minimum Y-axis Tick for the heatmap	| 0| 
-| Y [Genome Location Equivalent]	| It shows the genomic position equivalent for the maximum Y-axis Tick for the heatmap	| 8000000| 
-| Number of Units detected| 	It shows the number of regions found in the input matrix	| 200| 
-| Number of Missing Units	| It shows the number of gaps or missing regions noted from the input matrix| 	0| 
-| Resolution detected	| It displays the resolution of the input matrix	| 40000| 
-| Initial Start Position	| It shows the minimum genome position observed from the  input matrix| 	0| 
-| Initial End Position	| It shows the maximum genome position  observed from the  input matrix| 	8000000| 
+| X max	| Allows the user to specify the maximum X-axis Tick for the heatmap	| 200| 
+| Y min	| Allows the user to specify the minimum Y-axis Tick for the heatmap	| 0| 
+| Y max	| Allows the user to specify the maximum Y-axis Tick for the heatmap	| 200| 
+| X min [Genome Location Equivalent]| 	Shows the genomic position equivalent for the minimum X-axis Tick for the heatmap	| 0| 
+| X max[Genome Location Equivalent]	| Shows the genomic position equivalent for the maximum X-axis Tick for the heatmap| 	8000000| 
+| Y min [Genome Location Equivalent]	|  Shows the genomic position equivalent for the minimum Y-axis Tick for the heatmap	| 0| 
+| Y [Genome Location Equivalent]	| Shows the genomic position equivalent for the maximum Y-axis Tick for the heatmap	| 8000000| 
+| Number of Units detected| Shows the number of regions found in the input matrix	| 200| 
+| Number of Missing Units	| Shows the number of gaps or missing regions noted from the input matrix| 	0| 
+| Resolution detected	| Displays the resolution of the input matrix	| 40000| 
+| Initial Start Position	| Shows the minimum genome position observed from the  input matrix| 	0| 
+| Initial End Position	| Shows the maximum genome position  observed from the  input matrix| 	8000000| 
 | Gradient	| An array of Color used as a gradient. One color is used as the bottom gradient and another color is used as the top gradient. Hence, it produces a gradient from one color to the other. The Gradient Colors are explained below	| HOT| 
 | GRADIENT_BLACK_TO_WHITE	| Produces a gradient from black (low) to white (high)	| | 
 | GRADIENT_BLUE_TO_RED	| Produces a gradient from blue (low) to red (high)	| | 
-| GRADIENT_HEAT	| Produces a different gradient for hot things (black, brown, orange, white)| | 	
-| GRADIENT_HOT	| Produces a gradient for hot things (black, red, orange, yellow, white)| | 	
+| GRADIENT_HEAT	| Produces a gradient using the colors black, brown, orange, white| | 	
+| GRADIENT_HOT	| Produces a gradient using the colors black, red, orange, and  yellow to white| | 	
 | GRADIENT_MAROON_TO_GOLD| 	Produces a gradient from maroon (low) to gold (high)	| | 
-| GRADIENT_RAINBOW	| Produces a gradient through the rainbow: violet, blue, green, yellow, orange, red	| | 
+| GRADIENT_RAINBOW	| Produces a gradient with the colors violet, blue, green, yellow, orange, and red	| | 
 | GRADIENT_RED_TO_GREEN	| Produces a gradient from red (low) to green (high)	| | 
 | GRADIENT_ROY	| Produces a gradient through red, orange, yellow	| | 
-| Data Type	| It determines the type of data to be displayed. The types available are the raw input data, a Tanh of input data, a Pearson correlation of input data, and a Spearman correlation of  the input data.| 	TANH| 
+| Data Type	| Determines the type of data to be displayed. The types available are the raw input data, a TANH of input data, a Pearson correlation of input data, and a Spearman correlation of  the input data.| 	TANH| 
+
+**F. TAD Annotation** <br>
+The description of the display controls on the display window for TAD annotation is given below. 
+| Field	|  Description	| Default |
+| --- | --- |--- |
+|Load TAD file |Browse and Load a .bed format file containing the TADs identified for the input matrix|NA|
+|Identified TAD|It shows the TADs in the input file|NA|
+|Show TAD on Heatmap|It marks the boundary of the TADs identified on the displayed heatmap  ||
+|Display Multiple TADs|Once checked, allows TADs from different method to be overlapped on the same display window. This function is useful for comparing TADs identified by different methods for a dataset|unchecked|
+|Choose Display Color|Choose the color for the TAD boundary marks|Color 1|
+
+**F. Demonstration** <br>
+The figure below shows the TAD annotation for the TADs identified by two TAD identification algorithms (ClusterTAD and DI) for mESC Chromosome 17 from [Ren Lab](http://chromosome.sdsc.edu/mouse/hi-c/download.html).
+**Step 1**: <br>
+To run this demonstration, load a sample square matrix as the input contact file.
+ The example file can be found here: `/executable/sample_data/ contact_matrices/square_matrices/mESC_nij.chr17`.   
+ Resolution for the square matrix = 40000
+Load the contact file as instructed here:  Visualizing Dataset in 2D format
+**Step 2**:<br>
+Modify the highlighted fields on the display window. The table below shows the values set for each field in the display control.
 
 # Identify TAD
 **A .Purpose**\
