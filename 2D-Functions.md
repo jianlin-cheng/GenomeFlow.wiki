@@ -158,7 +158,8 @@ Access the function from the menu toolbar: 2D-Functions/Visualize Dataset.
 | Data Type	| Determines the type of data to be displayed. The types available are the raw input data, a TANH of input data, a Pearson correlation of input data, and a Spearman correlation of  the input data.| 	TANH| 
 
 **F. TAD Annotation** <br>
-The description of the display controls on the display window for TAD annotation is given below. 
+The description of the display controls on the display window for TAD annotation is given below.
+ 
 | Field	|  Description	| Default |
 | --- | --- |--- |
 |Load TAD file |Browse and Load a .bed format file containing the TADs identified for the input matrix|NA|
@@ -167,17 +168,50 @@ The description of the display controls on the display window for TAD annotation
 |Display Multiple TADs|Once checked, allows TADs from different method to be overlapped on the same display window. This function is useful for comparing TADs identified by different methods for a dataset|unchecked|
 |Choose Display Color|Choose the color for the TAD boundary marks|Color 1|
 
-**F. Demonstration** <br>
-The figure below shows the TAD annotation for the TADs identified by two TAD identification algorithms (ClusterTAD and DI) for mESC Chromosome 17 from [Ren Lab](http://chromosome.sdsc.edu/mouse/hi-c/download.html).
+**G. Demonstration** <br>
+The figure below shows the TAD annotation for the TADs identified by two TAD identification algorithms (ClusterTAD and DI) for mESC Chromosome 17 from [Ren Lab](http://chromosome.sdsc.edu/mouse/hi-c/download.html).<br>
 **Step 1**: <br>
-To run this demonstration, load a sample square matrix as the input contact file.
- The example file can be found here: `/executable/sample_data/ contact_matrices/square_matrices/mESC_nij.chr17`.   
- Resolution for the square matrix = 40000
-Load the contact file as instructed here:  Visualizing Dataset in 2D format
+To run this demonstration, 
+ (1) load a sample square matrix as the input contact file.
+     The example file can be found here: `/executable/sample_data/ contact_matrices/square_matrices/mESC_nij.chr17`.  <br> 
+     Resolution for the square matrix = 40000
+ (2) Load the contact file as instructed here:  [Visualizing Dataset in 2D format](https://github.com/jianlin-cheng/GenomeFlow/wiki/2D-Functions#visualizing-dataset-in-2d-format) <br>
 **Step 2**:<br>
 Modify the highlighted fields on the display window. The table below shows the values set for each field in the display control.
 
-# Identify TAD
+| Field	| Value|
+| Draw Title|	checked|
+|Draw Legend|	checked|
+|Draw X-Axis Title|	checked|
+|Draw X-Axis Ticks|	checked|
+|Draw Y-Axis Title|	checked|
+Draw Y-Axis Ticks	checked
+Heatmap Direction(Left/Right)	checked
+Enable Zoom Mode	unchecked
+Is SquareMatrix?(Input contact file)	checked
+Specify Resolution	40000
+Input contact file	Path/to/chr17/inputfile
+Title	HeatMap Display
+X-Axis Title	Number of Bins
+Y-Axis Title	Number of Bins
+X min	500
+X max	700
+Y min	500
+Y max	700
+X min [Genome Location Equivalent]	20000000
+X max[Genome Location Equivalent]	28000000
+Y min [Genome Location Equivalent]	20000000
+Y [Genome Location Equivalent]	28000000
+Number of Units detected	2382
+Number of Missing Units	0
+Resolution detected	40000
+Initial Start Position	0
+Initial End Position	95240000
+Gradient	HOT
+Data Type	TANH
+
+
+# **Identify TAD**
 **A .Purpose**\
 To identify Topological Associated domains(TAD) from input contact matrix.
 
