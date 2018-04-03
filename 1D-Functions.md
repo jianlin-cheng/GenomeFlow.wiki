@@ -3,7 +3,7 @@
 </p>
 
 
-# Create an index for a reference genome
+# **Create an index for a reference genome**
 **A. Purpose**
 
 To build index for the reference genome data. Indexing the reference genome makes querying fast, and can also compress the size of the genome data.
@@ -14,7 +14,7 @@ The reference input [FASTA](https://github.com/jianlin-cheng/GenomeFlow/wiki/Dat
 
 **C. Test Data**
 
-The human hg19 genome data (.fa) can be downloaded from here: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/hg19_genome/hg19_genome_FASTA/
+The human hg19 genome data (hg19.fa) can be downloaded from here: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/hg19_genome/hg19_genome_FASTA/
 
 
 **D. Output**
@@ -47,14 +47,14 @@ Generated index for the hg19 human genome by bowtie2 and bwa tools can be downlo
 | Input Reference Genome file |	A reference genome file having extension. fa, .mfa, .fna or similar. For example human genome(GRCh37/hg19) | NA |
 |Output Directory |	The output directory path to output the script	| NA |
 |Choose tool to use | Two options are made available for indexing. Select `bwa- Burrows-Wheeler alignment` or `Bowtie2`.|bwa |
-|Binary file |	Browse and select the binary file for the chosen tool,<br> `bwa`: Select the bwa binary you compiled from bwa-* directory.<br> `Bowtie2`: Select the bowtie2-biuild indexer from the bowtie2-* directory|NA |
+|Binary file |	Browse and select the binary file for the chosen tool,<br> `bwa`: Select the `bwa` binary you compiled from bwa-* directory.<br> `Bowtie2`: Select the` bowtie2-biuild` indexer from the bowtie2-* directory|NA |
 |Number of threads |	This Option is available only for the bowtie2-biuild indexer. Specify the number of threads to use for this task. More threads means less processing time taken.|	8 |
 |Generate Scripts |	This button generates a shell script (.sh) that can be executed in a UNIX terminal by the user. | |	
 
 
 
 ***
-# Mapping the raw single or pair read FASTQ files
+# **Mapping the raw single or pair read FASTQ files**
 
 **A. Purpose**
 
@@ -99,28 +99,30 @@ The generated bowtie2 and bwa alignment BAM file can be downloaded from the link
 * Open a Unix Terminal
 * Execute `Mapper_script_bowtie2.sh` or `Mapper_script_bwa.sh` in a Unix Terminal
 
+* _Note to Bowtie2 and Cygwin/MinGW Users_: To use Bowtie2 in Cygwin/MinGW, the absolute path to the input file generated from GenomeFlow might produce “Warning: Could not open read file” for some users. Use a relative path to the input file to locate the file by editing the generated GenomeFlow script.
+
 **H. Mapping the raw FASTQ files GUI**
 
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/Mapper1.png)
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/Mapper.png)
 
 | Field	|  Description	| Default |
 | --- | --- |--- |
-| Created Index Directory |	A path to the index created using bwa or bowtie2 | NA |
+| Index Directory |	A path to the index created using bwa or bowtie2 | NA |
 | Output Directory | The output directory path to output the script	| NA |
-| Load Read-1(.fastq) |	The file containing mate 1, or file for a single read e.g HIC003_S2_L001_R1_001.fastq |	NA |
-| Load Read-2(.fastq) |	The file containing mate 2 e.g HIC003_S2_L001_R2_001.fastq |	NA |
+| Load Read-1(.fastq) |	The file containing mate 1, or file for a single read e.g **HIC003_S2_L001_R1_001.fastq** |	NA |
+| Load Read-2(.fastq) |	The file containing mate 2 e.g **HIC003_S2_L001_R2_001.fastq** |	NA |
 | Is Pair-End Read |	Check if the data is a pair end read data	| unchecked |
-| Choose tool to use	 | Two options are made available for indexing. Select [bwa ](http://bio-bwa.sourceforge.net/)or [ Bowtie2](http://bowtie-bio.sourceforge.net/index.shtml).   **IMPORTANT** : Only select the tool which was used to generated the reference genome Index. bwa can only be used to Map bwa index, and bowtie2 can only be used to map bowtie2 index. |	bwa |
-| Binary file	| Browse and select the binary file for the chosen tool. `Bwa`: Select the bwa binary you compiled from the dependency section. `Bowtie2`: Select the bowtie2 file to align 	| NA |
+| Choose tool to use	 | Two options are made available for indexing. Select [bwa ](http://bio-bwa.sourceforge.net/)or [ Bowtie2](http://bowtie-bio.sourceforge.net/index.shtml).   <br> **Important** : Only select the tool which was used to generate the reference genome Index. bwa can only be used to map generated bwa index files, and bowtie2 can only be used to map generated bowtie2 index files. |	bwa |
+| Binary file	| Browse and select the binary file for the chosen tool. <br>`Bwa`: Select the `bwa` binary you compiled from bwa-* directory. <br> `Bowtie2`: Select the `bowtie2` binary file to align from the bowtie2-* directory 	| NA |
 | Number of threads	| This Option is available only for the bowtie2-biuild indexer, Specify the number of threads to use for this task. More threads means less processing time taken. |	8 |
-| Samtools binary file	| SAMtools is a collection of tools for manipulating and analyzing SAM and BAM alignment files. Using these tools together allows you to get from alignments in SAM format. Browse and select the samtools binary file | 	NA |
+| Samtools binary file	| SAMtools is a collection of tools for manipulating and analyzing SAM and BAM alignment files. Using these tools together allows you to get from alignments in SAM format. <br> Browse and select the `samtools` binary file | 	NA |
 | Generate Scripts	| This button generates a shell script (.sh) that can be executed in a UNIX terminal by the user.  | |	
 
 
 
 ***
 
-# Filter a BAM alignment file
+# **Filter a BAM alignment file**
 
 **A. Purpose**
 
