@@ -8,7 +8,7 @@
 
 # **Basic dependencies**
 [Java 1.7 or 1.8 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). ([Alternative link](https://tecadmin.net/install-oracle-java-8-ubuntu-via-ppa/) for Ubuntu/LinuxMint). Minimum system requirements for running Java can be found at http://java.com/en/download/help/sysreq.xml .<br>
-These dependencies support only the `2D-Functions `and `3D-Functions` Tools.
+These dependencies support only the `[2D-Functions](https://github.com/jianlin-cheng/GenomeFlow/wiki/2D-Functions) `and `[3D-Functions](https://github.com/jianlin-cheng/GenomeFlow/wiki/3D-Functions)` Tools.
 
 # **1D-Functions Dependencies**
 ## Operating System (OS)
