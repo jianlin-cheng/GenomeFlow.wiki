@@ -172,43 +172,56 @@ The description of the display controls on the display window for TAD annotation
 The figure below shows the TAD annotation for the TADs identified by two TAD identification algorithms (ClusterTAD and DI) for mESC Chromosome 17 from [Ren Lab](http://chromosome.sdsc.edu/mouse/hi-c/download.html).<br>
 **Step 1**: <br>
 To run this demonstration, 
- (1) load a sample square matrix as the input contact file.
-     The example file can be found here: `/executable/sample_data/ contact_matrices/square_matrices/mESC_nij.chr17`.  <br> 
-     Resolution for the square matrix = 40000
- (2) Load the contact file as instructed here:  [Visualizing Dataset in 2D format](https://github.com/jianlin-cheng/GenomeFlow/wiki/2D-Functions#visualizing-dataset-in-2d-format) <br>
+  (1) load a sample square matrix as the input contact file.
+      The example file can be found here: `/executable/sample_data/ contact_matrices/square_matrices/mESC_nij.chr17`.  <br> Resolution for the square matrix = 40000 <br>
+  (2) Load the contact file as instructed here:  [Visualizing Dataset in 2D format](https://github.com/jianlin-cheng/GenomeFlow/wiki/2D-Functions#visualizing-dataset-in-2d-format) <br>
 **Step 2**:<br>
 Modify the highlighted fields on the display window. The table below shows the values set for each field in the display control.
 
 | Field	| Value|
+| --- | --- |
 | Draw Title|	checked|
 |Draw Legend|	checked|
 |Draw X-Axis Title|	checked|
 |Draw X-Axis Ticks|	checked|
 |Draw Y-Axis Title|	checked|
-Draw Y-Axis Ticks	checked
-Heatmap Direction(Left/Right)	checked
-Enable Zoom Mode	unchecked
-Is SquareMatrix?(Input contact file)	checked
-Specify Resolution	40000
-Input contact file	Path/to/chr17/inputfile
-Title	HeatMap Display
-X-Axis Title	Number of Bins
-Y-Axis Title	Number of Bins
-X min	500
-X max	700
-Y min	500
-Y max	700
-X min [Genome Location Equivalent]	20000000
-X max[Genome Location Equivalent]	28000000
-Y min [Genome Location Equivalent]	20000000
-Y [Genome Location Equivalent]	28000000
-Number of Units detected	2382
-Number of Missing Units	0
-Resolution detected	40000
-Initial Start Position	0
-Initial End Position	95240000
-Gradient	HOT
-Data Type	TANH
+|Draw Y-Axis Ticks 	|checked|
+|Heatmap Direction(Left/Right)	|checked|
+|Enable Zoom Mode|	unchecked|
+|`Is SquareMatrix?(Input contact file)`|	`checked`|
+|`Specify Resolution`|	`40000`|
+|`Input contact file`|	`Path/to/chr17/inputfil`e|
+|Title	|HeatMap Display|
+|X-Axis Title	|Number of Bins|
+|Y-Axis Title	|Number of Bins|
+|`X min`	|`500`|
+|`X max`	|`700`|
+|`Y min`	|`500`|
+|`Y max`	|`700`|
+|X min [Genome Location Equivalent]|	20000000|
+|X max[Genome Location Equivalent]|	28000000|
+|Y min [Genome Location Equivalent]|	20000000|
+|Y [Genome Location Equivalent]	|28000000|
+|Number of Units detected	|2382|
+|Number of Missing Units|	0|
+|Resolution detected	|40000|
+|Initial Start Position|	0|
+|Initial End Position	|95240000|
+|Gradient	|HOT|
+|Data Type	|TANH|
+
+**Step 3**:
+* Browse & Load the ClusterTAD file found here: <br>
+`ClusterTAD: /executable/sample_data/TAD_annotation/mESC_TAD_bed/ ClusterTAD /chr17.bed`. <br>
+* Select a Unique from Color 1 to 4. (Ex: Color 1 for ClusterTAD and Color 2 for DI) <br>
+* Click the Show TAD on Heatmap button. <br>
+<br>
+**Step 4:**
+To display multiple TADs on the Heatmap: 
+*  Mark/Check the Display Multiple TADs then 
+* Repeat **Step 3** above with the DI file found here: `DI: /executable/sample_data/TAD_annotation/mESC_TAD_bed/ DI /chr17.bed  `
+
+![Demonstration of TAD Annotation on 2D Heatmap](http://sysbio.rnet.missouri.edu/bdm_download/github/Demonstation_75p.png)
 
 
 # **Identify TAD**
@@ -221,7 +234,7 @@ An example sparse matrix file can be found here:
 `/executable/sample_data/ contact_matrices/ chr11_10kb_gm12878_list_125mb_135mb.txt`
 
 **C. Output**\
-A TAD with the best quality will be generated prefixed with BestTAD_ in bed format. This file will be found here: `/Selected_output_directory_from_GUI/Output/TADs/`.
+A TAD with the best quality will be generated prefixed with **_BestTAD_**_ in bed format. This file will be found here: `/Selected_output_directory_from_GUI/Output/TADs/`.
 
 **D. Running**\
 Access the function from the menu toolbar: `2D-Functions/Identify TAD`.
@@ -242,7 +255,7 @@ Access the function from the menu toolbar: `2D-Functions/Identify TAD`.
 | Stop	| During the identification, if this button is pressed, the program will stop.	| NA| 
 
 
-# Check TAD consistency between two TADs from different methods
+# **Check TAD consistency between two TADs from different methods**
 **A. Purpose**\
 To compare two TADs from two different Topological Associated domains(TAD) identification method.
 
