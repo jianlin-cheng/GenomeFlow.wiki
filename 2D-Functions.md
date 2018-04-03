@@ -8,8 +8,10 @@
 To create a binary [hic](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#hic-file) format file containing contact matrices at different resolutions and normalized by different methods from a text file describing mapped Hi-C reads
 
 **B.Test Data**\
-A sample file is `executable/sample_data/GSM1551688_HIC143_merged_nodups.zip` (unzip it before use). \
-Another test data is the GM06990 cell line data, that can be downloaded from link below:
+Five formats are acceptable: short format, short format with score, medium format, long format and 4DN DCIC format. These formats are described [here](). <br><br>
+A sample file is:  `executable/sample_data/GSM1551688_HIC143_merged_nodups.zip` (unzip it before use).<br>
+Another set of test data is the GM06990 cell line data. This can be downloaded from the link below:
+
 1. GM06990 Cell line:
 
 * Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/GenomeFlow_formatted.bowtie2.input
