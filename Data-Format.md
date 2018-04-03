@@ -77,7 +77,7 @@ The .hic file is a binary file containing  compressed contact matrices at many r
 To create an hic file, [Convert mapped Hi-C reads to .hic file](https://github.com/jianlin-cheng/GenomeFlow/wiki/2D-Functions#convert-mapped-hi-c-reads-to-hic-file)
 
 # Sparse contact matrix
-A contact matrix in sparse matrix format contains 3 column of data. Each row line represents a contact by three numbers: position1, postion2, interaction frequency
+A contact matrix in sparse matrix format contains 3 column of data. Each row line represents a contact by three numbers separated by whitespaces: <position1> <postion2> <interaction frequency>
 
 # Square contact matrix
 A N by N contact matrix derived from Hi-C data, where N is the number of equal-sized regions of a chromosome. A full matrix representing all the contact regions.
