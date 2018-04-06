@@ -107,7 +107,7 @@ To create a two dimensional (2D) graphical representation of a contact matrix fr
 Note: Resolution for square matrices = 40000
 
 **C. Output**\
-A Heatmap which is a graphical representation of contact data where numeric values in the input contact matrix are represented as colors based according to a selected color gradient.
+A heatmap which is a graphical representation of contact data where numeric values in the input contact matrix are represented as colors based according to a selected color gradient.
 
 **D. Running**\
 Access the function from the menu toolbar: 2D-Functions/Visualize Dataset.
@@ -119,7 +119,7 @@ Access the function from the menu toolbar: 2D-Functions/Visualize Dataset.
 
 | Field	|  Description	| Default |
 | --- | --- |--- |
-| Draw Title	| Shows or hides the Heatmap title	| checked| 
+| Draw Title	| Shows or hides the heatmap title	| checked| 
 | Draw Legend| 	Shows or hides the color legend	| checked| 
 | Draw X-Axis Title	| Shows or hides the X-axis title label on the 2D display window	| checked| 
 | Draw X-Axis Ticks	| Shows or hides the X-axis ticks label on the 2D display window| 	checked| 
