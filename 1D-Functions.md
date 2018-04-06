@@ -36,7 +36,6 @@ Generated index for the hg19 human genome by bowtie2 and bwa tools can be downlo
 * Open a Unix Terminal
 * Execute `Indexer_script.sh` in a Unix Terminal
 
-* _Note to Bowtie2 and Cygwin/MinGW Users_: To use Bowtie2 in Cygwin/MinGW, the absolute path to the input file generated from GenomeFlow might produce “Warning: Could not open read file” for some users. Use a relative path to the input file to locate the file by editing the generated GenomeFlow script.
 
 **H. Creating an index for a reference genome GUI**
 
@@ -99,7 +98,7 @@ The generated bowtie2 and bwa alignment BAM file can be downloaded from the link
 * Open a Unix Terminal
 * Execute `Mapper_script_bowtie2.sh` or `Mapper_script_bwa.sh` in a Unix Terminal
 
-* _Note to Bowtie2 and Cygwin/MinGW Users_: To use Bowtie2 in Cygwin/MinGW, the absolute path to the input file generated from GenomeFlow might produce “Warning: Could not open read file” for some users. Use a relative path to the input file to locate the file by editing the generated GenomeFlow script.
+
 
 **H. Mapping the raw FASTQ files GUI**
 
@@ -112,10 +111,10 @@ The generated bowtie2 and bwa alignment BAM file can be downloaded from the link
 | Load Read-1(.fastq) |	The file containing mate 1, or file for a single read e.g **HIC003_S2_L001_R1_001.fastq** |	NA |
 | Load Read-2(.fastq) |	The file containing mate 2 e.g **HIC003_S2_L001_R2_001.fastq** |	NA |
 | Is Pair-End Read |	Check if the data is a pair end read data	| unchecked |
-| Choose tool to use	 | Two options are made available for indexing. Select [bwa ](http://bio-bwa.sourceforge.net/)or [ Bowtie2](http://bowtie-bio.sourceforge.net/index.shtml).   <br> **Important** : Only select the tool which was used to generate the reference genome Index. bwa can only be used to map generated bwa index files, and bowtie2 can only be used to map generated bowtie2 index files. |	bwa |
+| Choose tool to use	 | Two options are made available for indexing. Select [bwa ](http://bio-bwa.sourceforge.net/)or [ Bowtie2](http://bowtie-bio.sourceforge.net/index.shtml).   <br> **Important** : Select the tool which was used to generate the reference genome Index. bwa can only be used to map generated bwa index files, and bowtie2 can only be used to map generated bowtie2 index files. |	bwa |
 | Binary file	| Browse and select the binary file for the chosen tool. <br>`Bwa`: Select the `bwa` binary you compiled from bwa-* directory. <br> `Bowtie2`: Select the `bowtie2` binary file to align from the bowtie2-* directory 	| NA |
 | Number of threads	| This Option is available only for the bowtie2-biuild indexer, Specify the number of threads to use for this task. More threads means less processing time taken. |	8 |
-| Samtools binary file	| SAMtools is a collection of tools for manipulating and analyzing SAM and BAM alignment files. Using these tools together allows you to get alignments in SAM format. <br> Browse and select the `samtools` binary file from the samtools-* directory. | 	NA |
+| Samtools binary file	| SAMtools is a collection of tools for manipulating and analyzing SAM and BAM alignment files. This tool allows you to get alignments in SAM format. <br> Browse and select the `samtools` binary file from the samtools-* directory. | 	NA |
 | Generate Scripts	| This button generates a shell script (.sh) that can be executed in a UNIX terminal by the user.  | |	
 
 
@@ -126,7 +125,7 @@ The generated bowtie2 and bwa alignment BAM file can be downloaded from the link
 
 **A. Purpose**
 
-To perform filtering of a [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) file to remove low quality map reads, and unmapped reads among others.
+To perform filtering of a [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) file to remove low- quality map reads, and unmapped reads among others.
 
 **B. Input**
 
@@ -180,9 +179,9 @@ The generated filtered bowtie2 and bwa alignment BAM file can be downloaded from
 | --- | --- |--- |
 | Created .bam file | Select the BAM file generated using either [bwa ](http://bio-bwa.sourceforge.net/)or [ Bowtie2](http://bowtie-bio.sourceforge.net/index.shtml). Select the BAM file named bwa_mapped.bam for bwa and BAM file named bowtie2_mapped.bam for bowtie2 |	NA |
 | Output Directory	| The output directory path to output the script	 | NA |
-| Samtools binary file | [`Samtools`](http://samtools.sourceforge.net/) is a collection of tools for manipulating and analyzing [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) and [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) alignment files. Using these tools together allows you to get alignments in [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) format. <br>Browse and select the `samtools` binary file from the samtools-* directory.|	NA |
+| Samtools binary file | [`Samtools`](http://samtools.sourceforge.net/) is a collection of tools for manipulating and analyzing [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) and [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) alignment files. This tool allows you to get alignments in [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) format. <br>Browse and select the `samtools` binary file from the samtools-* directory.|	NA |
 | [Samtools](http://samtools.sourceforge.net/)  Flag (-F)	| `samtools` allows you to sort based on certain flags that are specified on [page 5 on the SAM format specification](http://samtools.github.io/hts-specs/SAMv1.pdf) | 0x4 |
-| [Samtools](http://samtools.sourceforge.net/) MAPQ (-q) |	An integer value to Skip alignments with MAPQ smaller than _INT_. The lowest score is a mapping quality of zero, or **mq0 **for short. The reads map to multiple places on the genome, and we can't be sure of where the reads originated. To improve the quality of our data, we can remove these low quality reads.<br> **Generally, we select reads with MAPQ > 1**.|	1 |
+| [Samtools](http://samtools.sourceforge.net/) MAPQ (-q) |	An integer value to Skip alignments with MAPQ smaller than _INT_. The lowest score is a mapping quality of zero, or **mq0 **for short. The reads map to multiple places on the genome, and we can't be sure of where the reads originated. To improve the quality of our data, we can remove these low-quality reads.<br> **Generally, we select reads with MAPQ > 1**.|	1 |
 | Generate Scripts	| This button generates a shell script (.sh) that can be executed in a UNIX terminal by the user.  This script contains the  basic parameters required by each tool for filtering. | |	
 
 
@@ -250,7 +249,7 @@ The generated input medium file format file for the input test datasets can be d
 | --- | --- |--- |
 | Created .bam file |	Select the [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) file generated from the filtering.<br><br> By default, bwa filtered [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file)file is named _bwa_mapped.filtered.bam_ and bowtie2 filtered BAM file is named _bowtie2_mapped.filtered.bam_	| NA |
 | Output Directory |	The output directory path to output the script	| NA |
-| Samtools binary file | [`Samtools`](http://samtools.sourceforge.net/) is a collection of tools for manipulating and analyzing [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) and [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) alignment files. Using these tools together allows you to get alignments in [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) format. <br>Browse and select the `samtools` binary file from the samtools-* directory |	NA |
+| Samtools binary file | [`Samtools`](http://samtools.sourceforge.net/) is a collection of tools for manipulating and analyzing [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) and [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) alignment files. This  tool allows you to get alignments in [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) format. <br>Browse and select the `samtools` binary file from the samtools-* directory |	NA |
 | Generate Scripts	| This button generates a shell script (.sh) that can be executed in a UNIX terminal by the user. | |	
 
 ***
@@ -278,7 +277,7 @@ It generates a shell script with name `HiC-Express.sh`
 
 **E. Output of the script:**
 
-An input [Medium file format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#medium-format) with 11 columns that can be used to create a [.hic](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#hic-file) file. 
+An input [medium file format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#medium-format) with 11 columns that can be used to create a [.hic](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#hic-file) file. 
 
 
 **F. Test Data Output**
@@ -321,10 +320,10 @@ The generated input medium file format file for the input  test datasets can be 
 | Load Read-1(.fastq) |	The file containing mate 1, or file for a single read e.g **HIC003_S2_L001_R1_001.fastq** |	NA |
 | Load Read-2(.fastq) |	The file containing mate 2 e.g **HIC003_S2_L001_R2_001.fastq** |	NA |
 | Is Pair-End Read |	Check if the data is a pair end read data	| unchecked |
-| Choose tool to use	 | Two options are made available for indexing. <br>Select [`bwa` ](http://bio-bwa.sourceforge.net/)or [ `Bowtie2`](http://bowtie-bio.sourceforge.net/index.shtml). <br> **Important** : Only select the tool which was used to create the reference genome Index. _bwa can only be used to map bwa index, and bowtie2 can only be used to map bowtie2 index._ |	bwa |
+| Choose tool to use	 | Two options are made available for indexing. <br>Select [`bwa` ](http://bio-bwa.sourceforge.net/)or [ `Bowtie2`](http://bowtie-bio.sourceforge.net/index.shtml). <br> **Important** : Select the tool which was used to create the reference genome Index. _bwa can only be used to map bwa index, and bowtie2 can only be used to map bowtie2 index._ |	bwa |
 | Binary file	| Browse and select the binary file for the chosen tool. <br> `bwa`: Select the bwa binary you compiled from bwa-* directory. <br> `Bowtie2`: Select the bowtie2 binary file to align from the bowtie2-* directory 	| NA |
 | Number of threads	| This option is available only for the bowtie2-biuild indexer, Specify the number of threads to use for this task. More threads means less processing time taken. |	8 |
-| Samtools binary file	| `samtools` is a collection of tools for manipulating and analyzing SAM and BAM alignment files. Using these tools together allows you to get alignments in SAM format. <br> Browse and select the `samtools` binary file | 	NA |
+| Samtools binary file	| `samtools` is a collection of tools for manipulating and analyzing SAM and BAM alignment files. This tool allows you to get alignments in SAM format. <br> Browse and select the `samtools` binary file | 	NA |
 | [Samtools](http://samtools.sourceforge.net/)  Flag (-F)	| `samtools` allows you to sort based on certain flags that are specified on [page 5 on the SAM format specification](http://samtools.github.io/hts-specs/SAMv1.pdf) | 0x4 |
-| [Samtools](http://samtools.sourceforge.net/) MAPQ (-q) |	An integer value to Skip alignments with MAPQ smaller than _INT_. The lowest score is a mapping quality of zero, or mq0 for short. The reads map to multiple places on the genome, and we can't be sure of where the reads originated. To improve the quality of our data, we can remove these low quality reads.<br> **Generally, we select reads with MAPQ > 1**.|	1 |
+| [Samtools](http://samtools.sourceforge.net/) MAPQ (-q) |	An integer value to Skip alignments with MAPQ smaller than _INT_. The lowest score is a mapping quality of zero, or mq0 for short. The reads map to multiple places on the genome, and we can't be sure of where the reads originated. To improve the quality of our data, we can remove these low-quality reads.<br> **Generally, we select reads with MAPQ > 1**.|	1 |
 | Generate Scripts |	This button generates a shell script (.sh) that can be executed in a UNIX terminal by the user. | |
