@@ -114,7 +114,7 @@ Access the function from the menu toolbar: 2D-Functions/Visualize Dataset.
 
 **E. Visualization GUI**
 
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/Visualize.png)
+
 
 
 | Field	|  Description	| Default |
@@ -127,6 +127,7 @@ Access the function from the menu toolbar: 2D-Functions/Visualize Dataset.
 | Draw Y-Axis Ticks	|  Shows or Hides the Y-axis ticks label on the 2D display window| 	checked| 
 | Heatmap Direction(Left/Right)	| Changes the Y-axis origin of the heatmap matrix from the Bottom-Left to Top-Left and vice versa	| checked| 
 | Enable Zoom Mode	| Allows the user to zoom in/out of the heat map matrix| 	unchecked| 
+| Save HeatMap	| A Button to save the current State of the HeatMap. Saves in .png format| 	NA| 
 | Is Square Matrix?(Input contact file)	| Allows the user to specify if the input is a Square matrix (a full matrix) or a sparse matrix. If checked, Displays a textbox for the user to specify the matrix resolution.	| unchecked| 
 | Specify Resolution	| Visible only if Is SquareMatrix? is checked. It allows user specify resolution for the input matrix.| 	NA| 
 | Input contact file	| A text file containing a contact matrix in any of the format described above.	| NA| 
