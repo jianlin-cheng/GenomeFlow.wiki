@@ -113,7 +113,7 @@ A heatmap which is a graphical representation of contact data where numeric valu
 Access the function from the menu toolbar: 2D-Functions/Visualize Dataset.
 
 **E. Visualization GUI**
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/Visualize.png)
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/visualize.png)
 
 
 | Field	|  Description	| Default |
