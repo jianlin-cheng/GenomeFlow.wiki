@@ -46,8 +46,8 @@ Generated index for the hg19 human genome by bowtie2 and bwa tools can be downlo
 | Input Reference Genome file |	A reference genome file having extension. fa, .mfa, .fna or similar. For example human genome(GRCh37/hg19) | NA |
 |Output Directory |	The output directory path to output the script	| NA |
 |Choose tool to use | Two options are made available for indexing. Select `bwa- Burrows-Wheeler alignment` or `Bowtie2`.|bwa |
-|Binary file |	Browse and select the binary file for the chosen tool,<br> `bwa`: Select the `bwa` binary you compiled from bwa-* directory.<br> `Bowtie2`: Select the` bowtie2-biuild` indexer from the bowtie2-* directory|NA |
-|Number of threads |	Specify the number of cores to use for multithreading. <br> This Option is available only for the bowtie2-biuild indexer. Specify the number of threads to use for this task. More threads means less processing time taken.|	3 |
+|Binary file |	Browse and select the binary file for the chosen tool,<br> `bwa`: Select the `bwa` binary you compiled from bwa-* directory.<br> `Bowtie2`: Select the` bowtie2-build` indexer from the bowtie2-* directory|NA |
+|Number of threads |	Specify the number of cores to use for multithreading. <br> This Option is available only for the bowtie2-build indexer. Specify the number of threads to use for this task. More threads means less processing time taken.|	3 |
 |Generate Scripts |	This button generates a shell script (.sh) that can be executed in a UNIX terminal by the user. | |	
 
 
@@ -113,7 +113,7 @@ The generated bowtie2 and bwa alignment BAM file can be downloaded from the link
 | Is Pair-End Read |	Check if the data is a pair end read data	| unchecked |
 | Choose tool to use	 | Two options are made available for indexing. Select [bwa ](http://bio-bwa.sourceforge.net/)or [ Bowtie2](http://bowtie-bio.sourceforge.net/index.shtml).   <br> **Important** : Select the tool which was used to generate the reference genome Index. bwa can only be used to map generated bwa index files, and bowtie2 can only be used to map generated bowtie2 index files. |	bwa |
 | Binary file	| Browse and select the binary file for the chosen tool. <br>`Bwa`: Select the `bwa` binary you compiled from bwa-* directory. <br> `Bowtie2`: Select the `bowtie2` binary file to align from the bowtie2-* directory 	| NA |
-| Number of threads	| Specify the number of cores to use for multithreading. <br>This Option is available only for the bowtie2-biuild indexer, Specify the number of threads to use for this task. More threads means less processing time taken. |	3 |
+| Number of threads	| Specify the number of cores to use for multithreading. <br>This Option is available only for the bowtie2-build indexer, Specify the number of threads to use for this task. More threads means less processing time taken. |	3 |
 | Samtools binary file	| SAMtools is a collection of tools for manipulating and analyzing SAM and BAM alignment files. This tool allows you to get alignments in SAM format. <br> Browse and select the `samtools` binary file from the samtools-* directory. | 	NA |
 | Generate Scripts	| This button generates a shell script (.sh) that can be executed in a UNIX terminal by the user.  | |	
 
@@ -322,7 +322,7 @@ The generated input medium file format file for the input  test datasets can be 
 | Is Pair-End Read |	Check if the data is a pair end read data	| unchecked |
 | Choose tool to use	 | Two options are made available for indexing. <br>Select [`bwa` ](http://bio-bwa.sourceforge.net/)or [ `Bowtie2`](http://bowtie-bio.sourceforge.net/index.shtml). <br> **Important** : Select the tool which was used to create the reference genome Index. _bwa can only be used to map bwa index, and bowtie2 can only be used to map bowtie2 index._ |	bwa |
 | Binary file	| Browse and select the binary file for the chosen tool. <br> `bwa`: Select the bwa binary you compiled from bwa-* directory. <br> `Bowtie2`: Select the bowtie2 binary file to align from the bowtie2-* directory 	| NA |
-| Number of threads	| Specify the number of cores to use for multithreading. <br> This option is available only for the bowtie2-biuild indexer, Specify the number of threads to use for this task. More threads means less processing time taken. |	3 |
+| Number of threads	| Specify the number of cores to use for multithreading. <br> This option is available only for the bowtie2-build indexer, Specify the number of threads to use for this task. More threads means less processing time taken. |	3 |
 | Samtools binary file	| `samtools` is a collection of tools for manipulating and analyzing SAM and BAM alignment files. This tool allows you to get alignments in SAM format. <br> Browse and select the `samtools` binary file | 	NA |
 | [Samtools](http://samtools.sourceforge.net/)  Flag (-F)	| `samtools` allows you to sort based on certain flags that are specified on [page 5 on the SAM format specification](http://samtools.github.io/hts-specs/SAMv1.pdf) | 0x4 |
 | [Samtools](http://samtools.sourceforge.net/) MAPQ (-q) |	An integer value to Skip alignments with MAPQ smaller than _INT_. The lowest score is a mapping quality of zero, or mq0 for short. The reads map to multiple places on the genome, and we can't be sure of where the reads originated. To improve the quality of our data, we can remove these low-quality reads.<br> **Generally, we select reads with MAPQ > 1**.|	1 |
