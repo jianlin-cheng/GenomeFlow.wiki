@@ -72,7 +72,7 @@ To identify chromatin loop in 3D models
 A 3D model in [.gss format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#genome-scale-system-gss-file-format).
 
 **C. Output**\
-A list of chromatin loops in a `_.bed_ format file` (optional) and highlighted in the 3D model
+A list of chromatin loops in a _.bed_ `format file` (optional) and highlighted in the 3D model
 
 **D. Running**\
 Access the function from the menu toolbar: 3D-Functions/Loop Detection
