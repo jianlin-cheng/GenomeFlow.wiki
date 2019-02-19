@@ -121,6 +121,7 @@ To display gene expression level along a 3D model
 * A 3D model in [GSS format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#genome-scale-system-gss-file-format)t to visualize. An sample file can be found here `executable/sample_data/models/chr11_10kb_gm12878_list_60mb_70mb_1514493462531.gss`)
 * A gene expression data file in GCT format ( http://software.broadinstitute.org/cancer/software/genepattern/file-formats-guide#GCT ), an example file is `executable/sample_data/gene_expression/allaml.dataset.gct` .
 * And a text file to specify genomic coordinates of probes/genes in the GCT format file (each line consists of 4 elements separated by space or tab, e.g.: probe_or_gene_name    chr_number    start     end). A sample is `executable/sample_data/gene_expression/probe_coordinates.txt `.\
+\
 These following 3 files are prepared for demo:
 * `executable/sample_data/models/ chr11_10kb_gm12878_list_60mb_70mb_1514493462531.gss  `
 * `executable/sample_data/gene_expression/allaml.dataset.gct `
