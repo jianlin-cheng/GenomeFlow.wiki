@@ -71,5 +71,5 @@ If you are using a Windows operating system, install Cygwin first. Cygwin is a f
 * Install gawk
 * For Linux Users
   * Type `sudo apt-get install gawk`
-* Mac OSX  directory. For example:
+* For Mac OSX Users:
   * Follow the instructions here: http://macappstore.org/gawk/
