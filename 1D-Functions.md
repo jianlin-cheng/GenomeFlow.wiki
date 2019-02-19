@@ -83,14 +83,10 @@ Test datasets can be found here:
 
 **D. Output**
 
-It generates a shell script with name `Mapper_script_bowtie2.sh for bowtie2` tool and `Mapper_script_bwa.sh` for bwa tool.
-
-**E. Output of script**
-
 The output will be found in a folder bowtie2_align for bowtie2 and bwa_align for bwa. By default, the output [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) file is named bwa_mapped.bam for bwa and named bowtie2_mapped.bam for bowtie2.
 
 
-**F. Test data Output**
+**E. Test data Output**
 
 The generated bowtie2 and bwa alignment BAM file can be downloaded from the link below for each test data:
 
@@ -102,16 +98,27 @@ The generated bowtie2 and bwa alignment BAM file can be downloaded from the link
 * Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bowtie2_align/
 * Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bwa_align/
 
-**G. Running**
+**F. Running**
 
 * Access the function from the menu toolbar: 1D-Functions/Map the raw [FASTQ](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#fastq-file) files
-* Generate a script called `Mapper_script_bowtie2.sh` or `Mapper_script_bwa.sh `
-* Open a Unix Terminal
-* Execute `Mapper_script_bowtie2.sh` or `Mapper_script_bwa.sh` in a Unix Terminal
+* Select the appropriate input following the instruction in the Table below. 
+* Click on the Execute button
+  * It will generate a shell script file.
+     * **bowtie2 binary**: `Mapper_script_bowtie2.sh`
+     * **bwa binary**: `Mapper_script_bwa.sh` 
+* **Linux/Mac OS User**: The mapping operation will start automatically in background.
+* **Cygwin/Mingw User**: Manually execute the script
+   * Open the Unix terminal
+   * Change directory to the directory containing the shell script file. For example:
+      * `cd path/to/directory`
+    * Give executable permission to the script file. For example:
+       * `chmod +x Mapper_script_bowtie2.sh`
+    * Execute the shell script: For example:
+       * `./ Mapper_script_bowtie2.sh`
 
 
 
-**H. Mapping the raw FASTQ files GUI**
+**G. Mapping the raw FASTQ files GUI**
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Mapper.png)
 
@@ -126,7 +133,7 @@ The generated bowtie2 and bwa alignment BAM file can be downloaded from the link
 | Binary file	| Browse and select the binary file for the chosen tool. <br>`Bwa`: Select the `bwa` binary you compiled from bwa-* directory. <br> `Bowtie2`: Select the `bowtie2` binary file to align from the bowtie2-* directory 	| NA |
 | Number of threads	| Specify the number of cores to use for multithreading. <br>This Option is available only for the bowtie2-build indexer, Specify the number of threads to use for this task. More threads means less processing time taken. |	3 |
 | Samtools binary file	| SAMtools is a collection of tools for manipulating and analyzing SAM and BAM alignment files. This tool allows you to get alignments in SAM format. <br> Browse and select the `samtools` binary file from the samtools-* directory. | 	NA |
-| Generate Scripts	| This button generates a shell script (.sh) that can be executed in a UNIX terminal by the user.  | |	
+| Execute	| This button generates a shell script (.sh) that is executed automatically for Linux/Mac OS users.  | |	
 
 
 
@@ -157,13 +164,9 @@ The generated bowtie2 alignment BAM file can be downloaded from the link below f
 
 **D. Output**
 
-It generates a shell script with name `Filter_script_samtools.sh`
-
-**E. Output of the script**
-
 A BAM binary format (. bam) named bowtie2_mapped.filtered.bam for bowtie2 and bwa_mapped.filtered.bam for bwa
 
-**F. Test Data Output**
+**E. Test Data Output**
 
 The generated filtered bowtie2 and bwa alignment BAM file can be downloaded from the link below for the MiSeq GM12878 in-situ and GM06990 Cell line test datasets
 
@@ -175,14 +178,24 @@ The generated filtered bowtie2 and bwa alignment BAM file can be downloaded from
 * Bowtie2: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bowtie2_mapped.filtered.bam
 * Bwa: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/bwa_mapped.filtered.bam
 
-**G. Running**
+**F. Running**
 
 * Access the function from the menu toolbar: 1D-Functions/Filter a BAM alignment file
-* Generate a script called `Filter_script_samtools.sh `
-* Open a Unix Terminal
-* Run `Filter_script_samtools.sh` in a Unix Terminal
+* Select the appropriate input following the instruction in Table below. 
+* Click on the Execute button
+  * It will generate a shell script file, `Filter_script_samtools.sh`  
+* **Linux/Mac OS User**: The filtering operation will start automatically in background.
+* **Cygwin/Mingw User**: Manually execute the script
+    * Open the Unix terminal
+    * Change directory to the directory containing the shell script file. For example:
+      * `cd path/to/directory`
+    * Give executable permission to the script file. For example:
+      * `chmod +x Filter_script_samtools.sh`
+    * Execute the shell script: For example:
+      * `./Filter_script_samtools.sh` 
 
-**H. Filter a BAM alignment file GUI**
+
+**G. Filter a BAM alignment file GUI**
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Filter1.png)
 
@@ -193,12 +206,12 @@ The generated filtered bowtie2 and bwa alignment BAM file can be downloaded from
 | Samtools binary file | [`Samtools`](http://samtools.sourceforge.net/) is a collection of tools for manipulating and analyzing [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) and [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) alignment files. This tool allows you to get alignments in [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) format. <br>Browse and select the `samtools` binary file from the samtools-* directory.|	NA |
 | [Samtools](http://samtools.sourceforge.net/)  Flag (-F)	| `samtools` allows you to sort based on certain flags that are specified on [page 5 on the SAM format specification](http://samtools.github.io/hts-specs/SAMv1.pdf) | 0x4 |
 | [Samtools](http://samtools.sourceforge.net/) MAPQ (-q) |	An integer value to Skip alignments with MAPQ smaller than _INT_. The lowest score is a mapping quality of zero, or **mq0 **for short. The reads map to multiple places on the genome, and we can't be sure of where the reads originated. To improve the quality of our data, we can remove these low-quality reads.<br> **Generally, we select reads with MAPQ > 1**.|	1 |
-| Generate Scripts	| This button generates a shell script (.sh) that can be executed in a UNIX terminal by the user.  This script contains the  basic parameters required by each tool for filtering. | |	
+| Execute	| This button generates a shell script (.sh) that is executed automatically for Linux/Mac OS users. This script contains the  basic parameters required by each tool for filtering. | |	
 
 
 ***
 
-# **Convert a BAM file to a HiC input file**
+# **Convert a BAM file to a HiC input file format**
 
 **A. Purpose**
 To generate a HiC input file format in  [medium file format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#medium-format) , a text file describing mapped Hi-C reads that can be used as input to create a [_.hic_](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#hic-file) file. A hic format file is a binary file containing contact matrices at different resolutions and normalized by different methods. 
