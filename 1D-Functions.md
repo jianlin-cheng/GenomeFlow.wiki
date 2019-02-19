@@ -19,22 +19,18 @@ The human hg19 genome data (hg19.fa) can be downloaded from here: http://sysbio.
 
 **D. Output**
 
- It generates a shell script with the name `Indexer_script.sh`.  
-
-**E. Output of script**
-
 A list of index files. This varies depending on the tool selected for indexing. BWA output 5 files (NAME.amb, NAME. ann, NAME. bwt, NAME .pac, and NAME.sa), where NAME is a prefix string, and Bowtie outputs 6 files (NAME.1.bt2, NAME.2.bt2, NAME.3.bt2, NAME.4.bt2, NAME.rev.1.bt2, and NAME.rev.2.bt2) where NAME is <bt2_base>. 
 
-**F. Test Data Output**
+**E. Test Data Output**
 
 Generated index for the hg19 human genome by bowtie2 and bwa tools can be downloaded from here: http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/hg19_genome/
 
-**G. Running**
+**F. Running**
 
 * Access the function from the menu toolbar: 1D-Functions/Build index for reference genome
 * Select the appropriate input following the instruction in Table below. 
 * Click on the Execute button
-  * It will generate a shell script file, `Indexer_script.sh`
+  * It will generate a shell script file,  **Indexer_script.sh**
 
 * **Linux/Mac OS User**: The indexing operation will start automatically in background.
 * **Cygwin/Mingw User**:  Manually execute the script
@@ -48,7 +44,7 @@ Generated index for the hg19 human genome by bowtie2 and bwa tools can be downlo
 
 
 
-**H. Creating an index for a reference genome GUI**
+**G. Creating an index for a reference genome GUI**
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Index1.png)
 
@@ -183,7 +179,8 @@ The generated filtered bowtie2 and bwa alignment BAM file can be downloaded from
 * Access the function from the menu toolbar: 1D-Functions/Filter a BAM alignment file
 * Select the appropriate input following the instruction in Table below. 
 * Click on the Execute button
-  * It will generate a shell script file, `Filter_script_samtools.sh`  
+  * It will generate a shell script file, 
+ **Filter_script_samtools.sh**  
 * **Linux/Mac OS User**: The filtering operation will start automatically in background.
 * **Cygwin/Mingw User**: Manually execute the script
     * Open the Unix terminal
@@ -233,13 +230,9 @@ The generated filtered bowtie2 and bwa alignment BAM file for the MiSeq GM12878 
 
 **D. Output**
 
-It generates a shell script with name `Format_script_samtools.sh`
-
-**E. Output of the script**
-
 A medium input file format with 11 columns that can be used to create a .hic file This file format is explained in details [here](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#medium-format).
 
-**F. Test Data Output**
+**E. Test Data Output**
 The generated input medium file format file for the input test datasets can be downloaded from the link below:
 
 1. MiSeq GM12878 in-situ files:
@@ -258,14 +251,25 @@ The generated input medium file format file for the input test datasets can be d
   * Go to http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/
   * Download/Save the GenomeFlow_formatted.bwa.input
 
-**G. Running**
+**F. Running**
 
 * Access the function from the menu toolbar: 1D-Functions/Convert a BAM file to a [HiC input file format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#medium-format)
-* Generate a script called `Format_script_samtools.sh `
-* Open a Unix Terminal
-* Execute `Format_script_samtools.sh` in a Unix Terminal
+* Select the appropriate input following the instruction in Table below. 
+* Click on the Execute button
+  * It will generate a shell script file, 
+ **Format_script_samtools.sh**
+* **Linux/Mac OS User**: The formatting operation will start automatically in background.
+* **Cygwin/Mingw User**: Manually execute the script
+    * Open the Unix terminal
+    * Change directory to the directory containing the shell script file. For example:
+       * `cd path/to/directory`
+    * Give executable permission to the script file. For example:
+       * `chmod +x Filter_script_samtools.sh` 
+    * Execute the shell script: For example: 
+       * `./Filter_script_samtools.sh`
 
-**H. Convert to HiC Input File Format GUI**
+
+**G. Convert to HiC Input File Format GUI**
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/Format1.png)
 
@@ -274,7 +278,7 @@ The generated input medium file format file for the input test datasets can be d
 | Created .bam file |	Select the [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) file generated from the filtering.<br><br> By default, bwa filtered [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file)file is named _bwa_mapped.filtered.bam_ and bowtie2 filtered BAM file is named _bowtie2_mapped.filtered.bam_	| NA |
 | Output Directory |	The output directory path to output the script	| NA |
 | Samtools binary file | [`Samtools`](http://samtools.sourceforge.net/) is a collection of tools for manipulating and analyzing [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) and [BAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#bam-file) alignment files. This  tool allows you to get alignments in [SAM](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#sam-file) format. <br>Browse and select the `samtools` binary file from the samtools-* directory |	NA |
-| Generate Scripts	| This button generates a shell script (.sh) that can be executed in a UNIX terminal by the user. | |	
+| Generate Scripts	|This button generates a shell script (.sh) that is executed automatically for Linux/Mac OS users. | |	
 
 ***
 
@@ -297,14 +301,10 @@ Test datasets can be found here:
 
 **D. Output**
 
-It generates a shell script with name `HiC-Express.sh`
-
-**E. Output of the script:**
-
 An input [medium file format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#medium-format) with 11 columns that can be used to create a [.hic](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#hic-file) file. 
 
 
-**F. Test Data Output**
+**E. Test Data Output**
 
 The generated input medium file format file for the input  test datasets can be downloaded from the link below:
 
@@ -324,16 +324,24 @@ The generated input medium file format file for the input  test datasets can be 
   * Go to http://sysbio.rnet.missouri.edu/bdm_download/GenomeFlow/GM06990/
   * Download/Save the GenomeFlow_formatted.bwa.input
 
-**G. Running**
+**F. Running**
 
 * Access the function from the menu toolbar: 1D-Functions/HiC-Express
-* Generate a script called `HiC-Express.sh `
-* Open a Unix Terminal
-* Execute `HiC-Express.sh` in a Unix Terminal.
+* Select the appropriate input following the instruction in Table below. 
+* Click on the Execute button
+  * It will generate a shell script file, **HiC-Express.sh** 
+* **Linux/Mac OS User**: The HiC Express operation will start automatically in background.
+* **Cygwin/Mingw User**: Manually execute the script
+  * Open the Unix terminal
+  * Change directory to the directory containing the shell script file. For example:
+     * `cd path/to/directory`
+     *  Give executable permission to the script file. For example:
+        * `chmod +x HiC-Express.sh`
+     * Execute the shell script: For example:
+        * `./ HiC-Express.sh`
 
-* _Note to Bowtie2 and Cygwin/MinGW Users_: To use Bowtie2 in Cygwin/MinGW, the absolute path to the input file generated from GenomeFlow might produce a Warning: Could not open read file for some users. Use a relative path to the input file to locate the file by editing the generated GenomeFlow script.
 
-**H. HiC-Express GUI**
+**G. HiC-Express GUI**
 
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/HicExpress1.png)
 
@@ -350,4 +358,4 @@ The generated input medium file format file for the input  test datasets can be 
 | Samtools binary file	| `samtools` is a collection of tools for manipulating and analyzing SAM and BAM alignment files. This tool allows you to get alignments in SAM format. <br> Browse and select the `samtools` binary file | 	NA |
 | [Samtools](http://samtools.sourceforge.net/)  Flag (-F)	| `samtools` allows you to sort based on certain flags that are specified on [page 5 on the SAM format specification](http://samtools.github.io/hts-specs/SAMv1.pdf) | 0x4 |
 | [Samtools](http://samtools.sourceforge.net/) MAPQ (-q) |	An integer value to Skip alignments with MAPQ smaller than _INT_. The lowest score is a mapping quality of zero, or mq0 for short. The reads map to multiple places on the genome, and we can't be sure of where the reads originated. To improve the quality of our data, we can remove these low-quality reads.<br> **Generally, we select reads with MAPQ > 1**.|	1 |
-| Generate Scripts |	This button generates a shell script (.sh) that can be executed in a UNIX terminal by the user. | |
+| Generate Scripts |	This button generates a shell script (.sh) that is executed automatically for Linux/Mac OS users. | |
