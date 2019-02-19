@@ -32,9 +32,20 @@ Generated index for the hg19 human genome by bowtie2 and bwa tools can be downlo
 **G. Running**
 
 * Access the function from the menu toolbar: 1D-Functions/Build index for reference genome
-* Generate a script called `Indexer_script.sh`
-* Open a Unix Terminal
-* Execute `Indexer_script.sh` in a Unix Terminal
+* Select the appropriate input following the instruction in Table below. 
+* Click on the Execute button
+  * It will generate a shell script file, `Indexer_script.sh`
+
+* **Linux/Mac OS User**: The indexing operation will start automatically in background.
+* **Cygwin/Mingw User**:  Manually execute the script
+  * Open the Unix terminal
+  * Change directory to the directory containing the shell script file. For example:
+       * `cd path/to/directory`
+   * Give executable permission to the script file. For example:
+       * `chmod +x Indexer_script.sh`
+    * Execute the shell script: For example:
+       * `./Indexer_script.sh`
+
 
 
 **H. Creating an index for a reference genome GUI**
@@ -48,7 +59,7 @@ Generated index for the hg19 human genome by bowtie2 and bwa tools can be downlo
 |Choose tool to use | Two options are made available for indexing. Select `bwa- Burrows-Wheeler alignment` or `Bowtie2`.|bwa |
 |Binary file |	Browse and select the binary file for the chosen tool,<br> `bwa`: Select the `bwa` binary you compiled from bwa-* directory.<br> `Bowtie2`: Select the` bowtie2-build` indexer from the bowtie2-* directory|NA |
 |Number of threads |	Specify the number of cores to use for multithreading. <br> This Option is available only for the bowtie2-build indexer. Specify the number of threads to use for this task. More threads means less processing time taken.|	3 |
-|Generate Scripts |	This button generates a shell script (.sh) that can be executed in a UNIX terminal by the user. | |	
+|Execute |	This button generates a shell script (.sh) that is executed automatically for Linux/Mac OS users.. | |	
 
 
 
