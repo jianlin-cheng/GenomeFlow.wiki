@@ -86,7 +86,7 @@ Access the function from the menu toolbar: 3D-Functions/Loop Detection
 To annotate 3D models with genomic elements
 
 **B. Input**\
-A 3D model (e.g. in `executable/sample_data/models`) and genomic elements in _.bed_ format files (e.g. in executable/track_files)
+A 3D model (e.g. in `executable/sample_data/models`) and genomic elements in _.bed format files_ (e.g. in executable/track_files)
 
 **C. Output**\
 3D model is annotated with data from _.bed_ format files
