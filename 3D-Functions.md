@@ -127,6 +127,7 @@ Expression levels of genes/probes are annotated in the 3D model. Usually, the GC
 
 **D. Running**\
 Access the function from the menu toolbar: `3D-Functions/Model Annotation`. A GCT file must be filled in the “Track File” field.
+
 **E. Gene Expression Model annotation GUI**\
 ![](http://sysbio.rnet.missouri.edu/bdm_download/github/GeneExpression.png)
 
