@@ -134,7 +134,7 @@ Expression levels of genes/probes are annotated in the 3D model. Usually, the GC
 Access the function from the menu toolbar: `3D-Functions/Model Annotation`. A GCT file must be filled in the “Track File” field.
 
 
-# **Comparing 2 models**
+# **Comparing 2D models**
 **A. Purpose**\
 To superimpose and compare two 3D-models in [GSS format](https://github.com/jianlin-cheng/GenomeFlow/wiki/Data-Format#genome-scale-system-gss-file-format).
 
