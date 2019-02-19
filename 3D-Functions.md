@@ -108,11 +108,6 @@ Access the function from the menu toolbar: `3D-Functions/Model Annotation`
 | 	| Checking corresponding track names will display or hidden the content of tracks.	| | 
 
 
-**E. Model annotation GUI**
-
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/GeneExpression.png)
-
-
 # **Gene expression data visualization (a special case of model annotation)**
 **A. Purpose**\
 To display gene expression level along a 3D model
@@ -132,7 +127,8 @@ Expression levels of genes/probes are annotated in the 3D model. Usually, the GC
 
 **D. Running**\
 Access the function from the menu toolbar: `3D-Functions/Model Annotation`. A GCT file must be filled in the “Track File” field.
-
+**E. Gene Expression Model annotation GUI**\
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/GeneExpression.png)
 
 # **Comparing 2 models**
 **A. Purpose**\
