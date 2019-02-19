@@ -66,3 +66,10 @@ If you are using a Windows operating system, install Cygwin first. Cygwin is a f
   * In Unix based Operating system: `chmod +x samtools`
   * In Cygwin/Mingw: `chmod +x samtools.exe`
 
+### Gawk
+* Open a Unix Terminal
+* Install gawk
+* For Linux Users
+  * Type `sudo apt-get install gawk`
+* Mac OSX  directory. For example:
+  * Follow the instructions here: http://macappstore.org/gawk/
