@@ -116,7 +116,7 @@ The generated bowtie2 and bwa alignment BAM file can be downloaded from the link
 
 **G. Mapping the raw FASTQ files GUI**
 
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/Mapper.png)
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/map.png)
 
 | Field	|  Description	| Default |
 | --- | --- |--- |
@@ -194,7 +194,7 @@ The generated filtered bowtie2 and bwa alignment BAM file can be downloaded from
 
 **G. Filter a BAM alignment file GUI**
 
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/Filter1.png)
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/filter.png)
 
 | Field	|  Description	| Default |
 | --- | --- |--- |
@@ -271,7 +271,7 @@ The generated input medium file format file for the input test datasets can be d
 
 **G. Convert to HiC Input File Format GUI**
 
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/Format1.png)
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/format.png)
 
 | Field	|  Description	| Default |
 | --- | --- |--- |
@@ -343,7 +343,7 @@ The generated input medium file format file for the input  test datasets can be 
 
 **G. HiC-Express GUI**
 
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/HicExpress1.png)
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/Hi-CExpress.png)
 
 | Field	|  Description	| Default |
 | --- | --- |--- |
