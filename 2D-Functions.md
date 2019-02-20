@@ -71,8 +71,8 @@ Access the function from the menu toolbar: `2D-Functions/Extract HiC`
 |From	| Start of a fragment (to extract its contact matrix). When From and To are left blank, the whole chromosome is considered.	| Blank |
 | To	| End of a fragment (to extract its contact matrix). When From and To are left blank, the whole chromosome is considered.|	Blank|
 | Resolution	| List of resolutions of contact matrices in the hic file |	NA |
-|Normalization|	List of normalization methods used to normalize contact matrices	|NA|
-|Output Directory | The output directory path to output the extracted data. An example filename for the generated file is **GenomeFlow_Extract_1521577159643.txt** | |
+|Normalization|	List of normalization methods used to normalize contact matrices. None means unnormalized.	|NA|
+|Output Directory | The output directory path to output the extracted data. An example filename for the generated file is **GenomeFlow_Extract_hg19_chr_1_res_BP_2500000_norm_None.txt** | |
 |Extract Contact Data|	Click this button to initiate extracting contact data|	NA|
 
 
