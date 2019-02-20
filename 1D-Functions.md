@@ -46,7 +46,7 @@ Generated index for the hg19 human genome by bowtie2 and bwa tools can be downlo
 
 **G. Creating an index for a reference genome GUI**
 
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/Index1.png)
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/index.png)
 
 | Field	|  Description	| Default |
 | --- | --- |--- |
