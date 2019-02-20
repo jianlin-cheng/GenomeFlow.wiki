@@ -79,9 +79,9 @@ If you are using a Windows operating system, install Cygwin first. Cygwin is a f
      * `wget`  https://ftp.gnu.org/gnu/gawk/gawk-4.2.1.tar.gz
   * Unzip the gawk-4.2.1.tar.gz
      * `tar -xvpzf gawk-4.2.1.tar.gz`
-  * Change directory to the gawk-4.2.1 directory
+  * Change directory to the **gawk-4.2.1** directory
      * `cd gawk-4.2.1`
-  * Type `./configure` once you are inside the gawk-4.2.1 directory. 
+  * Type **./configure** once you are inside the gawk-4.2.1 directory. 
      * `./configure`
   * After configuration is completed, type make. For example:
      * `make && make check`
