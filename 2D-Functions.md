@@ -35,6 +35,7 @@ Access the function from the menu toolbar: `2D-Functions/Convert to HiC`
 | --- | --- |--- |
 | Input file |	A text file that contains the mapped Hi-C reads (format described above) |	NA |
 | Genome ID |	Version genome of Hi-C data	| hg19 |
+|Genome ID (If Not listed above) |Enter a unique Genome ID for the data, if it is not provided in the dropdown list above.| NA | 
 | Output Directory |	The output directory path to output the generated hic format file.  An example output filename is **GenomeFlow_Convert_1521343280452.hic** |	NA |
 | Contact Threshold	| Number of interaction threshold for contacts to be used in creating contact matrices. |  0 |
 | MAPQ Score Threshold	| Mapping quality score threshold for reads to be considered in creating contact matrices.| 0 |
