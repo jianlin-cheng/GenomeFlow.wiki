@@ -29,7 +29,7 @@ Access the function from the menu toolbar: `2D-Functions/Convert to HiC`
 
 **E. Convert mapped Hi-C reads to .hic file GUI**
 
-![](http://sysbio.rnet.missouri.edu/bdm_download/github/CreateHic1.png)
+![](http://sysbio.rnet.missouri.edu/bdm_download/github/convert2hic.png)
 
 | Field	|  Description	| Default |
 | --- | --- |--- |
