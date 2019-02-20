@@ -76,7 +76,7 @@ If you are using a Windows operating system, install Cygwin first. Cygwin is a f
 * For Cygwin/Mingw Users:
   * Open a Unix terminal
   * Download gawk-4.2.1.tar.gz
-     * `wget  https://ftp.gnu.org/gnu/gawk/gawk-4.2.1.tar.gz`
+     * `wget`  https://ftp.gnu.org/gnu/gawk/gawk-4.2.1.tar.gz
   * Unzip the gawk-4.2.1.tar.gz
      * `tar -xvpzf gawk-4.2.1.tar.gz`
   * Change directory to the gawk-4.2.1 directory
