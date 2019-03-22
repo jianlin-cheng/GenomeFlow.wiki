@@ -7,10 +7,10 @@ Yes. In this updated Genomeflow, you can now supply a Genome ID if you can't fin
 * **Can GenomeFlow show rotating/spinning 3D structure in the GUI?**\
 **Answer** \
 Yes. Follow the instructions below enable rotating 3D structure in GenomeFlow GUI
-1) Load the 3D structure to the GenomeFlow GUI
-2) Right Click on the GUI, you will see the Spin option.
-3) Browse over the Spin option and you will see a  on option. 
-4) Click on the on option and the 3D structure will start rotating.
+1) **Load** the 3D structure to the GenomeFlow GUI
+2) Right Click on the GUI, you will see the **Spin** option.
+3) Browse over the Spin option and you will see **on and off** options. 
+4) Click on the **on** option and the 3D structure will start rotating.
 ***
 * **How to save the 3D structures as rotating animations?**\
 **Answer**\
