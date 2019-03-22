@@ -23,3 +23,5 @@ Follow the links below to get started with GenomeFlow
   * [1D-Functions](https://github.com/jianlin-cheng/GenomeFlow/wiki/1D-Functions)
   * [2D-Functions](https://github.com/jianlin-cheng/GenomeFlow/wiki/2D-Functions)
   * [3D-Functions](https://github.com/jianlin-cheng/GenomeFlow/wiki/3D-Functions)
+
+Cite: Trieu T, Oluwadare O, Wopata J, Cheng J. GenomeFlow: a comprehensive graphical tool for modeling and analyzing 3D genome structure. Bioinformatics. 2018 Sep 12.
