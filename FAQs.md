@@ -18,8 +18,8 @@ Currently, GenomeFlow can display a rotating animation 3D structure on the GUI b
 ***
 * **How to save a video/animation showing the process of generating the 3D structure from the Hi-C data.?**\
 **Answer**\
-Currently, GenomeFlow cannot save the real time video of the structure generation to file. 
- My suggestion is, as a temporary but effective solution, you can record the real-time 3D structure generation by using one of the downloadable screen recording software available. The video in the link below was generated using a free Desktop screen recording software called "Free Cam " to capture the  structure generation process as a video/animation file. \
+Currently, GenomeFlow cannot save the real time video of the structure generation to file. \
+ My suggestion is, as a temporary but effective solution, you can record the real-time 3D structure generation by using one of the downloadable screen recording software available. The video in the link below was generated using a free Desktop screen recording software called "Free Cam" to capture the  structure generation process as a video/animation file. \
 [Click on link to watch video](https://youtu.be/TTkYiwm-lQM)
 ***
 * **Why is the contact matrix file I extracted from .hic data file empty?**\
