@@ -22,3 +22,8 @@ Currently, GenomeFlow cannot save the real time video of the structure generatio
  My suggestion is, as a temporary but effective solution, you can record the real-time 3D structure generation by using one of the downloadable screen recording software available. The video in the link below was generated using a free Desktop screen recording software called "Free Cam " to capture the  structure generation process as a video/animation file. \
 [Click on link to watch video](https://youtu.be/TTkYiwm-lQM)
 ***
+* **Why is the contact matrix file I extracted from .hic data file empty?**\
+**Answer**\
+If this happens, the likely issue might be that there is no data for the normalization option selected, so it returns an empty file. *Note: An important characteristic of .hic format is that it allows multiple data normalization and resolution to be stored in it*.\
+The solution is to select a different normalization option, and perform the extraction again
+
