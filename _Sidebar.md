@@ -3,6 +3,7 @@
 * [Quick Start](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation#quick-start)
 * [Installation](https://github.com/jianlin-cheng/GenomeFlow/wiki/Installation)
 * [Download](https://github.com/jianlin-cheng/GenomeFlow/releases)
+* [FAQs](https://github.com/jianlin-cheng/GenomeFlow/wiki/FAQs)
 
 
 # 1D Functions tools
